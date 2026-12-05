@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and local settings
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Study outputs you generate locally (may contain API answers)
+answers*.csv
+annotation*.csv
+results*.md
+!tests/answers_template.csv
+!tests/demo_*.csv
+!tests/demo_results.md
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,6 @@
+streamlit>=1.40
+requests
+scikit-learn
+matplotlib
+pypdf
+python-docx

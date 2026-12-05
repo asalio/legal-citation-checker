@@ -1,0 +1,18 @@
+{
+  "_about": "Provisions commonly read together in Regulation (EU) 2024/1689 (final numbering). Suggested reading only: check the official text.",
+  "4": [[26, "deployers' duties that AI literacy supports"]],
+  "6": [[7, "how Annex III can be amended"], [26, "duties once a system is high-risk"], [27, "impact assessment for high-risk systems"]],
+  "12": [[26, "deployers must keep the logs"], [14, "oversight relies on the logs"]],
+  "13": [[14, "oversight needs the provider's information"], [26, "deployers must follow the instructions"]],
+  "14": [[26, "deployers assign oversight to competent people"], [13, "information the overseer needs"], [4, "AI literacy of the overseers"]],
+  "26": [[14, "human oversight"], [27, "fundamental rights impact assessment"], [12, "record-keeping and logs"], [86, "right to explanation"], [4, "AI literacy"]],
+  "27": [[26, "deployers' obligations"], [6, "when a system is high-risk"]],
+  "50": [[4, "AI literacy of staff using these systems"], [99, "penalties for breaches"]],
+  "57": [[58, "how sandboxes work"], [59, "personal data in sandboxes"], [60, "testing in real-world conditions"]],
+  "58": [[57, "the sandbox duty itself"]],
+  "60": [[57, "regulatory sandboxes"]],
+  "72": [[73, "reporting serious incidents"]],
+  "73": [[72, "post-market monitoring"]],
+  "86": [[26, "deployers' obligations"], [27, "impact assessment"]],
+  "99": [[100, "fines on EU institutions"], [101, "fines for general-purpose AI model providers"]]
+}

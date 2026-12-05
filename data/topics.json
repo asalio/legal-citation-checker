@@ -1,0 +1,447 @@
+{
+ "_about": "Hand-written topic vocabulary per article of the final AI Act (English and Portuguese). Each entry is a word or phrase; words match by prefix (e.g. 'penalt' matches 'penalties'). Longer phrases weigh more. Extend this file to improve matching.",
+ "1": [
+  "subject matter",
+  "purpose of the regulation",
+  "objective of the act"
+ ],
+ "2": [
+  "scope",
+  "territorial scope",
+  "extraterritorial",
+  "military",
+  "national security",
+  "research exemption",
+  "apply to providers placing",
+  "âmbito"
+ ],
+ "3": [
+  "definition",
+  "defines",
+  "meaning of",
+  "definição",
+  "definições"
+ ],
+ "4": [
+  "ai literacy",
+  "literacy",
+  "sufficient level of ai literacy",
+  "training of staff",
+  "literacia"
+ ],
+ "5": [
+  "prohibit",
+  "banned",
+  "ban$",
+  "unacceptable risk",
+  "social scoring",
+  "subliminal",
+  "manipulat",
+  "exploit vulnerabilit",
+  "emotion recognition in the workplace",
+  "emotion recognition in education",
+  "real-time remote biometric identification",
+  "untargeted scraping",
+  "facial recognition database",
+  "predictive policing",
+  "biometric categorisation",
+  "práticas proibidas",
+  "proibid"
+ ],
+ "6": [
+  "classification rules",
+  "classified as high-risk",
+  "classification as high-risk",
+  "safety component",
+  "annex iii",
+  "listed in annex iii",
+  "filter",
+  "narrow procedural task",
+  "classificação"
+ ],
+ "7": [
+  "amend annex iii",
+  "amendments to annex iii",
+  "delegated acts to amend annex iii"
+ ],
+ "8": [
+  "compliance with the requirements",
+  "requirements for high-risk"
+ ],
+ "9": [
+  "risk management system",
+  "risk management",
+  "gestão de riscos"
+ ],
+ "10": [
+  "data governance",
+  "training data",
+  "validation data",
+  "testing data",
+  "data sets",
+  "datasets",
+  "bias",
+  "governação de dados"
+ ],
+ "11": [
+  "technical documentation",
+  "documentação técnica"
+ ],
+ "12": [
+  "record-keeping",
+  "record keeping",
+  "automatic recording of events",
+  "logging capabilities",
+  "logging",
+  "manutenção de registos"
+ ],
+ "13": [
+  "instructions for use",
+  "information to deployers",
+  "transparency towards deployers",
+  "provision of information to deployers",
+  "instruções de utilização"
+ ],
+ "14": [
+  "human oversight",
+  "oversight",
+  "human in the loop",
+  "override",
+  "stop button",
+  "automation bias",
+  "supervisão humana"
+ ],
+ "15": [
+  "accuracy",
+  "robustness",
+  "cybersecurity",
+  "exatidão",
+  "solidez",
+  "cibersegurança"
+ ],
+ "16": [
+  "obligations of providers of high-risk",
+  "provider obligations",
+  "providers of high-risk ai systems shall",
+  "obrigações dos prestadores"
+ ],
+ "17": [
+  "quality management system",
+  "quality management",
+  "sistema de gestão da qualidade"
+ ],
+ "18": [
+  "documentation keeping",
+  "keep the documentation",
+  "10 years",
+  "conservação de documentação"
+ ],
+ "19": [
+  "automatically generated logs",
+  "keep the logs",
+  "logs generated",
+  "registos gerados automaticamente"
+ ],
+ "20": [
+  "corrective action",
+  "withdraw",
+  "recall",
+  "duty of information",
+  "medidas corretivas"
+ ],
+ "21": [
+  "cooperation with competent authorities",
+  "request of a competent authority"
+ ],
+ "22": [
+  "authorised representative of providers of high-risk",
+  "authorised representative",
+  "mandatário"
+ ],
+ "23": [
+  "importer",
+  "importador"
+ ],
+ "24": [
+  "distributor",
+  "distribuidor"
+ ],
+ "25": [
+  "value chain",
+  "substantial modification",
+  "considered to be a provider",
+  "becomes a provider",
+  "cadeia de valor"
+ ],
+ "26": [
+  "obligations of deployers",
+  "deployer",
+  "deployers of high-risk",
+  "user obligations",
+  "obligations of users",
+  "monitor the operation",
+  "inform workers",
+  "workers' representatives",
+  "assign human oversight",
+  "responsáveis pela implantação",
+  "obrigações dos responsáveis",
+  "users of high-risk",
+  "user of a high-risk",
+  "users of a high-risk",
+  "utilizadores de sistemas de ia de risco elevado"
+ ],
+ "27": [
+  "fundamental rights impact assessment",
+  "fria$",
+  "impact assessment on fundamental rights",
+  "avaliação de impacto sobre os direitos fundamentais",
+  "avaliação de impacto"
+ ],
+ "28": [
+  "notifying authorit"
+ ],
+ "31": [
+  "requirements relating to notified bodies",
+  "notified bod"
+ ],
+ "40": [
+  "harmonised standard",
+  "standardisation"
+ ],
+ "41": [
+  "common specification"
+ ],
+ "43": [
+  "conformity assessment",
+  "third-party conformity",
+  "internal control",
+  "avaliação da conformidade"
+ ],
+ "44": [
+  "certificate"
+ ],
+ "47": [
+  "eu declaration of conformity",
+  "declaration of conformity",
+  "declaração de conformidade"
+ ],
+ "48": [
+  "ce marking",
+  "marcação ce"
+ ],
+ "49": [
+  "registration",
+  "register in the eu database",
+  "registo"
+ ],
+ "50": [
+  "transparency obligations",
+  "chatbot",
+  "interact with an ai system",
+  "interacting with an ai",
+  "informed that they are interacting",
+  "deepfake",
+  "deep fake",
+  "synthetic content",
+  "ai-generated content",
+  "machine-readable",
+  "watermark",
+  "label",
+  "disclose",
+  "emotion recognition system",
+  "transparência",
+  "conteúdos falsos",
+  "ultrafalsificações"
+ ],
+ "51": [
+  "systemic risk classification",
+  "classified as a general-purpose ai model with systemic risk",
+  "high-impact capabilities",
+  "10^25",
+  "flops"
+ ],
+ "53": [
+  "obligations for providers of general-purpose ai models",
+  "general-purpose ai model",
+  "gpai",
+  "copyright policy",
+  "summary of the content used for training",
+  "training content summary",
+  "modelos de ia de finalidade geral"
+ ],
+ "55": [
+  "obligations of providers of general-purpose ai models with systemic risk",
+  "systemic risk",
+  "adversarial testing",
+  "model evaluation",
+  "risco sistémico"
+ ],
+ "56": [
+  "codes of practice",
+  "code of practice",
+  "códigos de práticas"
+ ],
+ "57": [
+  "regulatory sandbox",
+  "sandbox",
+  "ambientes de testagem da regulamentação"
+ ],
+ "59": [
+  "further processing of personal data",
+  "personal data in the sandbox"
+ ],
+ "60": [
+  "testing in real world conditions",
+  "real-world testing",
+  "real world testing"
+ ],
+ "61": [
+  "informed consent to participate in testing"
+ ],
+ "62": [
+  "sme$",
+  "smes",
+  "start-up",
+  "startup",
+  "small and medium",
+  "pme$",
+  "small-scale provider"
+ ],
+ "64": [
+  "ai office",
+  "serviço para a ia"
+ ],
+ "65": [
+  "european artificial intelligence board",
+  "ai board",
+  "comité europeu para a inteligência artificial"
+ ],
+ "66": [
+  "tasks of the board"
+ ],
+ "67": [
+  "advisory forum"
+ ],
+ "68": [
+  "scientific panel"
+ ],
+ "70": [
+  "national competent authorit",
+  "single point of contact",
+  "autoridades nacionais competentes"
+ ],
+ "71": [
+  "eu database",
+  "base de dados da ue"
+ ],
+ "72": [
+  "post-market monitoring",
+  "acompanhamento pós-comercialização"
+ ],
+ "73": [
+  "serious incident",
+  "incidente grave"
+ ],
+ "74": [
+  "market surveillance",
+  "fiscalização do mercado"
+ ],
+ "77": [
+  "authorities protecting fundamental rights"
+ ],
+ "78": [
+  "confidentiality",
+  "confidencialidade"
+ ],
+ "79": [
+  "ai systems presenting a risk",
+  "procedure at national level"
+ ],
+ "85": [
+  "lodge a complaint",
+  "complaint",
+  "queixa",
+  "reclamação"
+ ],
+ "86": [
+  "right to explanation",
+  "explanation of individual decision",
+  "clear and meaningful explanation",
+  "direito a explicação",
+  "explicação",
+  "right to an explanation",
+  "right to obtain an explanation"
+ ],
+ "87": [
+  "whistleblow",
+  "reporting of infringements",
+  "protection of reporting persons",
+  "denunciante"
+ ],
+ "88": [
+  "enforcement of the obligations of providers of general-purpose"
+ ],
+ "95": [
+  "codes of conduct",
+  "voluntary application",
+  "códigos de conduta"
+ ],
+ "96": [
+  "guidelines from the commission",
+  "commission guidelines",
+  "orientações da comissão"
+ ],
+ "97": [
+  "exercise of the delegation",
+  "delegated act"
+ ],
+ "98": [
+  "committee procedure",
+  "implementing act"
+ ],
+ "99": [
+  "penalt",
+  "fine$",
+  "sanction",
+  "35 000 000",
+  "35 million",
+  "15 million",
+  "7 %",
+  "7%",
+  "coima",
+  "sanções",
+  "fines$",
+  "fined$"
+ ],
+ "100": [
+  "fines on union institutions",
+  "european data protection supervisor"
+ ],
+ "101": [
+  "fines for providers of general-purpose",
+  "fines on providers of general-purpose"
+ ],
+ "111": [
+  "already placed on the market",
+  "already put into service",
+  "legacy system",
+  "transitional",
+  "grandfather",
+  "legacy"
+ ],
+ "112": [
+  "evaluation and review",
+  "review of the regulation"
+ ],
+ "113": [
+  "entry into force",
+  "date of application",
+  "applies from",
+  "shall apply from",
+  "2 august 2026",
+  "2 august 2025",
+  "2 february 2025",
+  "entrada em vigor",
+  "aplicação"
+ ]
+}

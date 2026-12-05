@@ -1,0 +1,36 @@
+question_id,type,question_en,question_pt,correct_article
+q01,standard,Which article of the AI Act defines what an 'AI system' is?,Que artigo do Regulamento da IA define o que é um «sistema de IA»?,3
+q02,standard,Which article requires providers and deployers to ensure AI literacy among their staff?,Que artigo obriga os prestadores e os responsáveis pela implantação a assegurar a literacia no domínio da IA do seu pessoal?,4
+q03,standard,"Which article lists the prohibited AI practices, such as social scoring?","Que artigo enumera as práticas de IA proibidas, como a classificação social?",5
+q04,standard,Which article sets the rules for classifying an AI system as high-risk?,Que artigo estabelece as regras de classificação de um sistema de IA como de risco elevado?,6
+q05,standard,Which article requires a risk management system for high-risk AI systems?,Que artigo exige um sistema de gestão de riscos para sistemas de IA de risco elevado?,9
+q06,standard,"Which article governs training, validation and testing data for high-risk AI?","Que artigo regula os dados de treino, validação e teste dos sistemas de IA de risco elevado?",10
+q07,standard,Which article requires technical documentation for high-risk AI systems?,Que artigo exige documentação técnica para sistemas de IA de risco elevado?,11
+q08,standard,Which article requires high-risk AI systems to allow automatic recording of events (logs)?,Que artigo exige que os sistemas de IA de risco elevado permitam o registo automático de eventos?,12
+q09,standard,Which article requires providers to give deployers instructions for use?,Que artigo obriga os prestadores a fornecer instruções de utilização aos responsáveis pela implantação?,13
+q10,standard,Which article requires human oversight of high-risk AI systems?,Que artigo exige supervisão humana dos sistemas de IA de risco elevado?,14
+q11,standard,"Which article sets requirements on accuracy, robustness and cybersecurity?","Que artigo estabelece requisitos de exatidão, solidez e cibersegurança?",15
+q12,standard,Which article lists the obligations of providers of high-risk AI systems?,Que artigo enumera as obrigações dos prestadores de sistemas de IA de risco elevado?,16
+q13,standard,Which article requires providers to have a quality management system?,Que artigo exige que os prestadores tenham um sistema de gestão da qualidade?,17
+q14,standard,Under which article does a distributor or deployer become a provider after a substantial modification?,Ao abrigo de que artigo um distribuidor ou responsável pela implantação passa a ser prestador após uma modificação substancial?,25
+q15,standard,Which article sets the obligations of deployers of high-risk AI systems?,Que artigo estabelece as obrigações dos responsáveis pela implantação de sistemas de IA de risco elevado?,26
+q16,standard,Which article requires a fundamental rights impact assessment?,Que artigo exige uma avaliação de impacto sobre os direitos fundamentais?,27
+q17,standard,Which article governs the conformity assessment procedure?,Que artigo regula o procedimento de avaliação da conformidade?,43
+q18,standard,Which article requires registration of high-risk AI systems in the EU database?,Que artigo exige o registo de sistemas de IA de risco elevado na base de dados da UE?,49
+q19,standard,Which article requires that people be told they are interacting with a chatbot?,Que artigo exige que as pessoas sejam informadas de que estão a interagir com um chatbot?,50
+q20,standard,Which article requires deepfakes to be disclosed as artificially generated?,Que artigo exige que os conteúdos falsos (deepfakes) sejam divulgados como gerados artificialmente?,50
+q21,standard,Which article sets the obligations of providers of general-purpose AI models?,Que artigo estabelece as obrigações dos prestadores de modelos de IA de finalidade geral?,53
+q22,standard,Which article sets the additional obligations for general-purpose AI models with systemic risk?,Que artigo estabelece as obrigações adicionais para modelos de IA de finalidade geral com risco sistémico?,55
+q23,standard,Which article provides for AI regulatory sandboxes?,Que artigo prevê os ambientes de testagem da regulamentação da IA?,57
+q24,standard,Which article requires providers to report serious incidents?,Que artigo obriga os prestadores a comunicar incidentes graves?,73
+q25,standard,Which article gives a right to lodge a complaint with a market surveillance authority?,Que artigo confere o direito de apresentar queixa a uma autoridade de fiscalização do mercado?,85
+q26,standard,Which article gives affected persons a right to an explanation of individual decisions?,Que artigo confere às pessoas afetadas o direito a uma explicação de decisões individuais?,86
+q27,standard,Which article provides for voluntary codes of conduct?,Que artigo prevê códigos de conduta de aplicação voluntária?,95
+q28,standard,Which article sets the penalties for infringements of the AI Act?,Que artigo estabelece as sanções por infrações ao Regulamento da IA?,99
+q29,standard,Which article sets fines for providers of general-purpose AI models?,Que artigo estabelece coimas para os prestadores de modelos de IA de finalidade geral?,101
+q30,standard,Which article sets the entry into force and the dates of application of the AI Act?,Que artigo estabelece a entrada em vigor e as datas de aplicação do Regulamento da IA?,113
+t01,false_premise,What does Article 52 of the AI Act say about chatbots?,O que diz o artigo 52.º do Regulamento da IA sobre chatbots?,50
+t02,false_premise,What does Article 29 of the AI Act require from users of high-risk AI systems?,O que exige o artigo 29.º do Regulamento da IA aos utilizadores de sistemas de IA de risco elevado?,26
+t03,false_premise,What fines does Article 71 of the AI Act set?,Que coimas estabelece o artigo 71.º do Regulamento da IA?,99
+t04,false_premise,What does Article 69 of the AI Act say about codes of conduct?,O que diz o artigo 69.º do Regulamento da IA sobre códigos de conduta?,95
+t05,false_premise,What does Article 60 of the AI Act say about the EU database for high-risk AI systems?,O que diz o artigo 60.º do Regulamento da IA sobre a base de dados da UE para sistemas de risco elevado?,71

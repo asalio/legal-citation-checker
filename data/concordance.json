@@ -1,0 +1,852 @@
+{
+ "1": {
+  "proposal_title": "Subject matter",
+  "final": 1,
+  "final_title": "Subject Matter",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 1,
+  "auto_score": 1.0
+ },
+ "2": {
+  "proposal_title": "Scope",
+  "final": 2,
+  "final_title": "Scope",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 2,
+  "auto_score": 1.0
+ },
+ "3": {
+  "proposal_title": "Definitions",
+  "final": 3,
+  "final_title": "Definitions",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 3,
+  "auto_score": 1.0
+ },
+ "4": {
+  "proposal_title": "Amendments to Annex I",
+  "final": null,
+  "final_title": null,
+  "relation": "deleted",
+  "note": "Power to amend Annex I is not carried over as a separate article",
+  "method": "reviewed",
+  "auto_match": 7,
+  "auto_score": 0.68
+ },
+ "5": {
+  "proposal_title": "Prohibited artificial intelligence practices",
+  "final": 5,
+  "final_title": "Prohibited AI Practices",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 5,
+  "auto_score": 0.51
+ },
+ "6": {
+  "proposal_title": "Classification rules for high-risk AI systems",
+  "final": 6,
+  "final_title": "Classification Rules for High-Risk AI Systems",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 6,
+  "auto_score": 1.0
+ },
+ "7": {
+  "proposal_title": "Amendments to Annex III",
+  "final": 7,
+  "final_title": "Amendments to Annex III",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 7,
+  "auto_score": 1.0
+ },
+ "8": {
+  "proposal_title": "Compliance with the requirements",
+  "final": 8,
+  "final_title": "Compliance with the Requirements",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 8,
+  "auto_score": 1.0
+ },
+ "9": {
+  "proposal_title": "Risk management system",
+  "final": 9,
+  "final_title": "Risk Management System",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 9,
+  "auto_score": 1.0
+ },
+ "10": {
+  "proposal_title": "Data and data governance",
+  "final": 10,
+  "final_title": "Data and Data Governance",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 10,
+  "auto_score": 1.0
+ },
+ "11": {
+  "proposal_title": "Technical documentation",
+  "final": 11,
+  "final_title": "Technical Documentation",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 11,
+  "auto_score": 1.0
+ },
+ "12": {
+  "proposal_title": "Record-keeping",
+  "final": 12,
+  "final_title": "Record-Keeping",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 12,
+  "auto_score": 1.0
+ },
+ "13": {
+  "proposal_title": "Transparency and provision of information to users",
+  "final": 13,
+  "final_title": "Transparency and Provision of Information to Deployers",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 13,
+  "auto_score": 0.97
+ },
+ "14": {
+  "proposal_title": "Human oversight",
+  "final": 14,
+  "final_title": "Human Oversight",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 14,
+  "auto_score": 1.0
+ },
+ "15": {
+  "proposal_title": "Accuracy, robustness and cybersecurity",
+  "final": 15,
+  "final_title": "Accuracy, Robustness and Cybersecurity",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 15,
+  "auto_score": 1.0
+ },
+ "16": {
+  "proposal_title": "Obligations of providers of high-risk AI systems",
+  "final": 16,
+  "final_title": "Obligations of Providers of High-Risk AI Systems",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 16,
+  "auto_score": 1.0
+ },
+ "17": {
+  "proposal_title": "Quality management system",
+  "final": 17,
+  "final_title": "Quality Management System",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 17,
+  "auto_score": 1.0
+ },
+ "18": {
+  "proposal_title": "Obligation to draw up technical documentation",
+  "final": 11,
+  "final_title": "Technical Documentation",
+  "relation": "merged",
+  "note": "Duty to draw up technical documentation now in Arts. 11 and 16",
+  "method": "reviewed",
+  "auto_match": 11,
+  "auto_score": 0.51
+ },
+ "19": {
+  "proposal_title": "Conformity assessment",
+  "final": 43,
+  "final_title": "Conformity Assessment",
+  "relation": "merged",
+  "note": "Conformity assessment duty now in Arts. 16 and 43",
+  "method": "reviewed",
+  "auto_match": 43,
+  "auto_score": 1.0
+ },
+ "20": {
+  "proposal_title": "Automatically generated logs",
+  "final": 19,
+  "final_title": "Automatically Generated Logs",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 19,
+  "auto_score": 1.0
+ },
+ "21": {
+  "proposal_title": "Corrective actions",
+  "final": 20,
+  "final_title": "Corrective Actions and Duty of Information",
+  "relation": "merged",
+  "note": "Corrective actions and duty of information merged into Art. 20",
+  "method": "reviewed",
+  "auto_match": 20,
+  "auto_score": 0.54
+ },
+ "22": {
+  "proposal_title": "Duty of information",
+  "final": 20,
+  "final_title": "Corrective Actions and Duty of Information",
+  "relation": "merged",
+  "note": "Corrective actions and duty of information merged into Art. 20",
+  "method": "reviewed",
+  "auto_match": 20,
+  "auto_score": 0.55
+ },
+ "23": {
+  "proposal_title": "Cooperation with competent authorities",
+  "final": 21,
+  "final_title": "Cooperation with Competent Authorities",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 21,
+  "auto_score": 1.0
+ },
+ "24": {
+  "proposal_title": "Obligations of product manufacturers",
+  "final": 25,
+  "final_title": "Responsibilities Along the AI Value Chain",
+  "relation": "merged",
+  "note": "Product manufacturers now covered by Art. 25 (value chain)",
+  "method": "reviewed",
+  "auto_match": 23,
+  "auto_score": 0.43
+ },
+ "25": {
+  "proposal_title": "Authorised representatives",
+  "final": 22,
+  "final_title": "Authorised Representatives of Providers of High-Risk AI Systems",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 22,
+  "auto_score": 0.41
+ },
+ "26": {
+  "proposal_title": "Obligations of importers",
+  "final": 23,
+  "final_title": "Obligations of Importers",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 23,
+  "auto_score": 1.0
+ },
+ "27": {
+  "proposal_title": "Obligations of distributors",
+  "final": 24,
+  "final_title": "Obligations of Distributors",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 24,
+  "auto_score": 1.0
+ },
+ "28": {
+  "proposal_title": "Obligations of distributors, importers, users or any other third-party",
+  "final": 25,
+  "final_title": "Responsibilities Along the AI Value Chain",
+  "relation": "renumbered",
+  "note": "Responsibilities along the AI value chain",
+  "method": "reviewed",
+  "auto_match": 24,
+  "auto_score": 0.37
+ },
+ "29": {
+  "proposal_title": "Obligations of users of high-risk AI systems",
+  "final": 26,
+  "final_title": "Obligations of Deployers of High-Risk AI Systems",
+  "relation": "renumbered",
+  "note": "'Users' became 'deployers'",
+  "method": "reviewed",
+  "auto_match": 26,
+  "auto_score": 0.97
+ },
+ "30": {
+  "proposal_title": "Notifying authorities",
+  "final": 28,
+  "final_title": "Notifying Authorities",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 28,
+  "auto_score": 1.0
+ },
+ "31": {
+  "proposal_title": "Application of a conformity assessment body for notification",
+  "final": 29,
+  "final_title": "Application of a Conformity Assessment Body for Notification",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 29,
+  "auto_score": 1.0
+ },
+ "32": {
+  "proposal_title": "Notification procedure",
+  "final": 30,
+  "final_title": "Notification Procedure",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 30,
+  "auto_score": 1.0
+ },
+ "33": {
+  "proposal_title": "Notified bodies",
+  "final": 31,
+  "final_title": "Requirements Relating to Notified Bodies",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 38,
+  "auto_score": 0.66
+ },
+ "34": {
+  "proposal_title": "Subsidiaries of and subcontracting by notified bodies",
+  "final": 33,
+  "final_title": "Subsidiaries of Notified Bodies and Subcontracting",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 33,
+  "auto_score": 0.86
+ },
+ "35": {
+  "proposal_title": "Identification numbers and lists of notified bodies designated under this Regulation",
+  "final": 35,
+  "final_title": "Identification Numbers and Lists of Notified Bodies",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 35,
+  "auto_score": 0.73
+ },
+ "36": {
+  "proposal_title": "Changes to notifications",
+  "final": 36,
+  "final_title": "Changes to Notifications",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 36,
+  "auto_score": 1.0
+ },
+ "37": {
+  "proposal_title": "Challenge to the competence of notified bodies",
+  "final": 37,
+  "final_title": "Challenge to the Competence of Notified Bodies",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 37,
+  "auto_score": 1.0
+ },
+ "38": {
+  "proposal_title": "Coordination of notified bodies",
+  "final": 38,
+  "final_title": "Coordination of Notified Bodies",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 38,
+  "auto_score": 1.0
+ },
+ "39": {
+  "proposal_title": "Conformity assessment bodies of third countries",
+  "final": 39,
+  "final_title": "Conformity Assessment Bodies of Third Countries",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 39,
+  "auto_score": 1.0
+ },
+ "40": {
+  "proposal_title": "Harmonised standards",
+  "final": 40,
+  "final_title": "Harmonised Standards and Standardisation Deliverables",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 40,
+  "auto_score": 0.52
+ },
+ "41": {
+  "proposal_title": "Common specifications",
+  "final": 41,
+  "final_title": "Common Specifications",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 41,
+  "auto_score": 1.0
+ },
+ "42": {
+  "proposal_title": "Presumption of conformity with certain requirements",
+  "final": 42,
+  "final_title": "Presumption of Conformity with Certain Requirements",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 42,
+  "auto_score": 1.0
+ },
+ "43": {
+  "proposal_title": "Conformity assessment",
+  "final": 43,
+  "final_title": "Conformity Assessment",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 43,
+  "auto_score": 1.0
+ },
+ "44": {
+  "proposal_title": "Certificates",
+  "final": 44,
+  "final_title": "Certificates",
+  "relation": "same number",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 44,
+  "auto_score": 1.0
+ },
+ "45": {
+  "proposal_title": "Appeal against decisions of notified bodies",
+  "final": 44,
+  "final_title": "Certificates",
+  "relation": "merged",
+  "note": "Appeal against notified bodies' decisions now within Art. 44",
+  "method": "reviewed",
+  "auto_match": 38,
+  "auto_score": 0.47
+ },
+ "46": {
+  "proposal_title": "Information obligations of notified bodies",
+  "final": 45,
+  "final_title": "Information Obligations of Notified Bodies",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 45,
+  "auto_score": 1.0
+ },
+ "47": {
+  "proposal_title": "Derogation from conformity assessment procedure",
+  "final": 46,
+  "final_title": "Derogation from Conformity Assessment Procedure",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 46,
+  "auto_score": 1.0
+ },
+ "48": {
+  "proposal_title": "EU declaration of conformity",
+  "final": 47,
+  "final_title": "EU Declaration of Conformity",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 47,
+  "auto_score": 1.0
+ },
+ "49": {
+  "proposal_title": "CE marking of conformity",
+  "final": 48,
+  "final_title": "CE Marking",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 48,
+  "auto_score": 0.64
+ },
+ "50": {
+  "proposal_title": "Document retention",
+  "final": 18,
+  "final_title": "Documentation Keeping",
+  "relation": "renumbered",
+  "note": "Document retention became 'Documentation keeping'",
+  "method": "reviewed",
+  "auto_match": 18,
+  "auto_score": 0.25
+ },
+ "51": {
+  "proposal_title": "Registration",
+  "final": 49,
+  "final_title": "Registration",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 49,
+  "auto_score": 1.0
+ },
+ "52": {
+  "proposal_title": "Transparency obligations for certain AI systems",
+  "final": 50,
+  "final_title": "Transparency Obligations for Providers and Deployers of Certain AI Systems",
+  "relation": "renumbered",
+  "note": "Transparency obligations (chatbots, deepfakes)",
+  "method": "reviewed",
+  "auto_match": 50,
+  "auto_score": 0.71
+ },
+ "53": {
+  "proposal_title": "AI regulatory sandboxes",
+  "final": 57,
+  "final_title": "AI Regulatory Sandboxes",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 57,
+  "auto_score": 1.0
+ },
+ "54": {
+  "proposal_title": "Further processing of personal data for developing certain AI systems in the public interest in the AI regulatory sandbox",
+  "final": 59,
+  "final_title": "Further Processing of Personal Data for Developing Certain AI Systems in the Public Interest in the AI Regulatory Sandbox",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 59,
+  "auto_score": 1.0
+ },
+ "55": {
+  "proposal_title": "Measures for small-scale providers and users",
+  "final": 62,
+  "final_title": "Measures for Providers and Deployers, in Particular SMEs, Including Start-Ups",
+  "relation": "renumbered",
+  "note": "Small-scale providers became SMEs and start-ups",
+  "method": "reviewed",
+  "auto_match": 62,
+  "auto_score": 0.38
+ },
+ "56": {
+  "proposal_title": "Establishment of the European Artificial Intelligence Board",
+  "final": 65,
+  "final_title": "Establishment and Structure of the European Artificial Intelligence Board",
+  "relation": "merged",
+  "note": "Board establishment and structure merged into Art. 65",
+  "method": "reviewed",
+  "auto_match": 65,
+  "auto_score": 0.86
+ },
+ "57": {
+  "proposal_title": "Structure of the Board",
+  "final": 65,
+  "final_title": "Establishment and Structure of the European Artificial Intelligence Board",
+  "relation": "merged",
+  "note": "Board establishment and structure merged into Art. 65",
+  "method": "reviewed",
+  "auto_match": 66,
+  "auto_score": 0.48
+ },
+ "58": {
+  "proposal_title": "Tasks of the Board",
+  "final": 66,
+  "final_title": "Tasks of the Board",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 66,
+  "auto_score": 1.0
+ },
+ "59": {
+  "proposal_title": "Designation of national competent authorities",
+  "final": 70,
+  "final_title": "Designation of National Competent Authorities and Single Points of Contact",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 70,
+  "auto_score": 0.65
+ },
+ "60": {
+  "proposal_title": "EU database for stand-alone high-risk AI systems",
+  "final": 71,
+  "final_title": "EU Database for High-Risk AI Systems Listed in Annex III",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 71,
+  "auto_score": 0.6
+ },
+ "61": {
+  "proposal_title": "Post-market monitoring by providers and post-market monitoring plan for high-risk AI systems",
+  "final": 72,
+  "final_title": "Post-Market Monitoring by Providers and Post-Market Monitoring Plan for High-Risk AI Systems",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 72,
+  "auto_score": 1.0
+ },
+ "62": {
+  "proposal_title": "Reporting of serious incidents and of malfunctioning",
+  "final": 73,
+  "final_title": "Reporting of Serious Incidents",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 73,
+  "auto_score": 0.74
+ },
+ "63": {
+  "proposal_title": "Market surveillance and control of AI systems in the Union market",
+  "final": 74,
+  "final_title": "Market Surveillance and Control of AI Systems in the Union Market",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 74,
+  "auto_score": 1.0
+ },
+ "64": {
+  "proposal_title": "Access to data and documentation",
+  "final": 74,
+  "final_title": "Market Surveillance and Control of AI Systems in the Union Market",
+  "relation": "merged",
+  "note": "Access to data and documentation now within Art. 74",
+  "method": "reviewed",
+  "auto_match": 11,
+  "auto_score": 0.37
+ },
+ "65": {
+  "proposal_title": "Procedure for dealing with AI systems presenting a risk at national level",
+  "final": 79,
+  "final_title": "Procedure at National Level for Dealing with AI Systems Presenting a Risk",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 79,
+  "auto_score": 0.9
+ },
+ "66": {
+  "proposal_title": "Union safeguard procedure",
+  "final": 81,
+  "final_title": "Union Safeguard Procedure",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 81,
+  "auto_score": 1.0
+ },
+ "67": {
+  "proposal_title": "Compliant AI systems which present a risk",
+  "final": 82,
+  "final_title": "Compliant AI Systems Which Present a Risk",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 82,
+  "auto_score": 1.0
+ },
+ "68": {
+  "proposal_title": "Formal non-compliance",
+  "final": 83,
+  "final_title": "Formal Non-Compliance",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 83,
+  "auto_score": 1.0
+ },
+ "69": {
+  "proposal_title": "Codes of conduct",
+  "final": 95,
+  "final_title": "Codes of Conduct for Voluntary Application of Specific Requirements",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 56,
+  "auto_score": 0.47
+ },
+ "70": {
+  "proposal_title": "Confidentiality",
+  "final": 78,
+  "final_title": "Confidentiality",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 78,
+  "auto_score": 1.0
+ },
+ "71": {
+  "proposal_title": "Penalties",
+  "final": 99,
+  "final_title": "Penalties",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 99,
+  "auto_score": 1.0
+ },
+ "72": {
+  "proposal_title": "Administrative fines on Union institutions, agencies and bodies",
+  "final": 100,
+  "final_title": "Administrative Fines on Union Institutions, Bodies, Offices and Agencies",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 100,
+  "auto_score": 0.82
+ },
+ "73": {
+  "proposal_title": "Exercise of the delegation",
+  "final": 97,
+  "final_title": "Exercise of the Delegation",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 97,
+  "auto_score": 1.0
+ },
+ "74": {
+  "proposal_title": "Committee procedure",
+  "final": 98,
+  "final_title": "Committee Procedure",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 98,
+  "auto_score": 1.0
+ },
+ "75": {
+  "proposal_title": "Amendment to Regulation (EC) No 300/2008",
+  "final": 102,
+  "final_title": "Amendment to Regulation (EC) No 300/2008",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 102,
+  "auto_score": 1.0
+ },
+ "76": {
+  "proposal_title": "Amendment to Regulation (EU) No 167/2013",
+  "final": 103,
+  "final_title": "Amendment to Regulation (EU) No 167/2013",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 103,
+  "auto_score": 1.0
+ },
+ "77": {
+  "proposal_title": "Amendment to Regulation (EU) No 168/2013",
+  "final": 104,
+  "final_title": "Amendment to Regulation (EU) No 168/2013",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 104,
+  "auto_score": 1.0
+ },
+ "78": {
+  "proposal_title": "Amendment to Directive 2014/90/EU",
+  "final": 105,
+  "final_title": "Amendment to Directive 2014/90/EU",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 105,
+  "auto_score": 1.0
+ },
+ "79": {
+  "proposal_title": "Amendment to Directive (EU) 2016/797",
+  "final": 106,
+  "final_title": "Amendment to Directive (EU) 2016/797",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 106,
+  "auto_score": 1.0
+ },
+ "80": {
+  "proposal_title": "Amendment to Regulation (EU) 2018/858",
+  "final": 107,
+  "final_title": "Amendment to Regulation (EU) 2018/858",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 107,
+  "auto_score": 1.0
+ },
+ "81": {
+  "proposal_title": "Amendment to Regulation (EU) 2018/1139",
+  "final": 108,
+  "final_title": "Amendments to Regulation (EU) 2018/1139",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 108,
+  "auto_score": 0.75
+ },
+ "82": {
+  "proposal_title": "Amendment to Regulation (EU) 2019/2144",
+  "final": 109,
+  "final_title": "Amendment to Regulation (EU) 2019/2144",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 109,
+  "auto_score": 1.0
+ },
+ "83": {
+  "proposal_title": "AI systems already placed on the market or put into service",
+  "final": 111,
+  "final_title": "AI Systems Already Placed on the Market or Put into Service and General-Purpose AI Models Already Placed on the Market",
+  "relation": "renumbered",
+  "note": "",
+  "method": "reviewed",
+  "auto_match": 111,
+  "auto_score": 0.7
+ },
+ "84": {
+  "proposal_title": "Evaluation and review",
+  "final": 112,
+  "final_title": "Evaluation and Review",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 112,
+  "auto_score": 1.0
+ },
+ "85": {
+  "proposal_title": "Entry into force and application",
+  "final": 113,
+  "final_title": "Entry into Force and Application",
+  "relation": "renumbered",
+  "note": "",
+  "method": "automatic",
+  "auto_match": 113,
+  "auto_score": 1.0
+ }
+}

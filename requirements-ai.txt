@@ -1,0 +1,4 @@
+# Optional: the multilingual meaning model (about 1 GB with PyTorch).
+# Without it the tool uses statistical matching against the same official text.
+-r requirements.txt
+sentence-transformers

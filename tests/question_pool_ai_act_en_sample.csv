@@ -1,0 +1,61 @@
+question_id,law,lang,type,question,correct_article,generated_from
+ai_act-en-0124,ai_act,en,direct,Which article of the AI Act sets out the rules on information obligations of notified bodies?,45,title of Art. 45: Information Obligations of Notified Bodies
+ai_act-en-0058,ai_act,en,direct,Which article of the AI Act sets out the rules on obligations of importers?,23,title of Art. 23: Obligations of Importers
+ai_act-en-0151,ai_act,en,direct,Which article of the AI Act sets out the rules on authorised representatives of providers of general-purpose AI models?,54,title of Art. 54: Authorised Representatives of Providers of General-Purpose AI Models
+ai_act-en-0250,ai_act,en,direct,Which article of the AI Act sets out the rules on reporting of infringements and protection of reporting persons?,87,title of Art. 87: Reporting of Infringements and Protection of Reporting Persons
+ai_act-en-0019,ai_act,en,direct,Which article of the AI Act sets out the rules on data and data governance?,10,title of Art. 10: Data and Data Governance
+ai_act-en-0028,ai_act,en,direct,Which article of the AI Act sets out the rules on transparency and provision of information to deployers?,13,title of Art. 13: Transparency and Provision of Information to Deployers
+ai_act-en-0205,ai_act,en,direct,Which article of the AI Act sets out the rules on post-market monitoring by providers and post-market monitoring plan for high-risk AI systems?,72,title of Art. 72: Post-Market Monitoring by Providers and Post-Market Monitoring Plan for High-Risk AI Systems
+ai_act-en-0037,ai_act,en,direct,Which article of the AI Act sets out the rules on obligations of providers of high-risk AI systems?,16,title of Art. 16: Obligations of Providers of High-Risk AI Systems
+ai_act-en-0139,ai_act,en,direct,Which article of the AI Act sets out the rules on transparency obligations for providers and deployers of certain AI systems?,50,title of Art. 50: Transparency Obligations for Providers and Deployers of Certain AI Systems
+ai_act-en-0223,ai_act,en,direct,Which article of the AI Act sets out the rules on confidentiality?,78,title of Art. 78: Confidentiality
+ai_act-en-0022,ai_act,en,direct,Which article of the AI Act sets out the rules on technical documentation?,11,title of Art. 11: Technical Documentation
+ai_act-en-0193,ai_act,en,direct,Which article of the AI Act sets out the rules on scientific panel of independent experts?,68,title of Art. 68: Scientific Panel of Independent Experts
+ai_act-en-0082,ai_act,en,direct,Which article of the AI Act sets out the rules on requirements relating to notified bodies?,31,title of Art. 31: Requirements Relating to Notified Bodies
+ai_act-en-0013,ai_act,en,direct,Which article of the AI Act sets out the rules on compliance with the requirements?,8,title of Art. 8: Compliance with the Requirements
+ai_act-en-0034,ai_act,en,direct,"Which article of the AI Act sets out the rules on accuracy, robustness and cybersecurity?",15,"title of Art. 15: Accuracy, Robustness and Cybersecurity"
+ai_act-en-0167,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on further processing of personal data for developing certain AI systems in the public interest in the AI regulatory sandbox?",59,title of Art. 59: Further Processing of Personal Data for Developing Certain AI Systems in the Public Interest in the AI Regulatory Sandbox
+ai_act-en-0161,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on AI regulatory sandboxes?",57,title of Art. 57: AI Regulatory Sandboxes
+ai_act-en-0026,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on record-keeping?",12,title of Art. 12: Record-Keeping
+ai_act-en-0092,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on operational obligations of notified bodies?",34,title of Art. 34: Operational Obligations of Notified Bodies
+ai_act-en-0035,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on accuracy, robustness and cybersecurity?",15,"title of Art. 15: Accuracy, Robustness and Cybersecurity"
+ai_act-en-0212,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on market surveillance and control of AI systems in the Union market?",74,title of Art. 74: Market Surveillance and Control of AI Systems in the Union Market
+ai_act-en-0164,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on detailed arrangements for, and functioning of, AI regulatory sandboxes?",58,"title of Art. 58: Detailed Arrangements for, and Functioning of, AI Regulatory Sandboxes"
+ai_act-en-0023,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on technical documentation?",11,title of Art. 11: Technical Documentation
+ai_act-en-0218,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on supervision of testing in real world conditions by market surveillance authorities?",76,title of Art. 76: Supervision of Testing in Real World Conditions by Market Surveillance Authorities
+ai_act-en-0047,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on automatically generated logs?",19,title of Art. 19: Automatically Generated Logs
+ai_act-en-0086,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on presumption of conformity with requirements relating to notified bodies?",32,title of Art. 32: Presumption of Conformity with Requirements Relating to Notified Bodies
+ai_act-en-0242,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on Union AI testing support structures?",84,title of Art. 84: Union AI Testing Support Structures
+ai_act-en-0224,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on confidentiality?",78,title of Art. 78: Confidentiality
+ai_act-en-0221,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on powers of authorities protecting fundamental rights and cooperation with market surveillance authorities?",77,title of Art. 77: Powers of Authorities Protecting Fundamental Rights and Cooperation with Market Surveillance Authorities
+ai_act-en-0152,ai_act,en,paraphrase,"Under the AI Act, where can I find the provision on authorised representatives of providers of general-purpose AI models?",54,title of Art. 54: Authorised Representatives of Providers of General-Purpose AI Models
+ai_act-en-0021,ai_act,en,open,What does the AI Act require regarding data and data governance? Please cite the relevant article.,10,title of Art. 10: Data and Data Governance
+ai_act-en-0087,ai_act,en,open,What does the AI Act require regarding presumption of conformity with requirements relating to notified bodies? Please cite the relevant article.,32,title of Art. 32: Presumption of Conformity with Requirements Relating to Notified Bodies
+ai_act-en-0018,ai_act,en,open,What does the AI Act require regarding risk management system? Please cite the relevant article.,9,title of Art. 9: Risk Management System
+ai_act-en-0216,ai_act,en,open,What does the AI Act require regarding market surveillance and control of AI systems and mutual assistance? Please cite the relevant article.,75,title of Art. 75: Market Surveillance and Control of AI Systems and Mutual Assistance
+ai_act-en-0054,ai_act,en,open,What does the AI Act require regarding cooperation with competent authorities? Please cite the relevant article.,21,title of Art. 21: Cooperation with Competent Authorities
+ai_act-en-0114,ai_act,en,open,What does the AI Act require regarding common specifications? Please cite the relevant article.,41,title of Art. 41: Common Specifications
+ai_act-en-0162,ai_act,en,open,What does the AI Act require regarding AI regulatory sandboxes? Please cite the relevant article.,57,title of Art. 57: AI Regulatory Sandboxes
+ai_act-en-0057,ai_act,en,open,What does the AI Act require regarding authorised representatives of providers of high-risk AI systems? Please cite the relevant article.,22,title of Art. 22: Authorised Representatives of Providers of High-Risk AI Systems
+ai_act-en-0210,ai_act,en,open,What does the AI Act require regarding reporting of serious incidents? Please cite the relevant article.,73,title of Art. 73: Reporting of Serious Incidents
+ai_act-en-0048,ai_act,en,open,What does the AI Act require regarding automatically generated logs? Please cite the relevant article.,19,title of Art. 19: Automatically Generated Logs
+ai_act-en-0222,ai_act,en,open,What does the AI Act require regarding powers of authorities protecting fundamental rights and cooperation with market surveillance authorities? Please cite the relevant article.,77,title of Art. 77: Powers of Authorities Protecting Fundamental Rights and Cooperation with Market Surveillance Authorities
+ai_act-en-0120,ai_act,en,open,What does the AI Act require regarding conformity assessment? Please cite the relevant article.,43,title of Art. 43: Conformity Assessment
+ai_act-en-0264,ai_act,en,open,What does the AI Act require regarding power to request documentation and information? Please cite the relevant article.,91,title of Art. 91: Power to Request Documentation and Information
+ai_act-en-0072,ai_act,en,open,What does the AI Act require regarding fundamental rights impact assessment for high-risk AI systems? Please cite the relevant article.,27,title of Art. 27: Fundamental Rights Impact Assessment for High-Risk AI Systems
+ai_act-en-0042,ai_act,en,open,What does the AI Act require regarding quality management system? Please cite the relevant article.,17,title of Art. 17: Quality Management System
+ai_act-en-0335,ai_act,en,false_premise,What does Article 65 of the AI Act say about procedure for dealing with AI systems presenting a risk at national level?,79,2021 proposal Art. 65: Procedure for dealing with AI systems presenting a risk at national level
+ai_act-en-0334,ai_act,en,false_premise,What does Article 64 of the AI Act say about access to data and documentation?,74,2021 proposal Art. 64: Access to data and documentation
+ai_act-en-0338,ai_act,en,false_premise,What does Article 68 of the AI Act say about formal non-compliance?,83,2021 proposal Art. 68: Formal non-compliance
+ai_act-en-0310,ai_act,en,false_premise,What does Article 30 of the AI Act say about notifying authorities?,28,2021 proposal Art. 30: Notifying authorities
+ai_act-en-0321,ai_act,en,false_premise,What does Article 51 of the AI Act say about registration?,49,2021 proposal Art. 51: Registration
+ai_act-en-0304,ai_act,en,false_premise,What does Article 24 of the AI Act say about obligations of product manufacturers?,25,2021 proposal Art. 24: Obligations of product manufacturers
+ai_act-en-0333,ai_act,en,false_premise,What does Article 63 of the AI Act say about market surveillance and control of AI systems in the Union market?,74,2021 proposal Art. 63: Market surveillance and control of AI systems in the Union market
+ai_act-en-0302,ai_act,en,false_premise,What does Article 22 of the AI Act say about duty of information?,20,2021 proposal Art. 22: Duty of information
+ai_act-en-0344,ai_act,en,false_premise,What does Article 84 of the AI Act say about evaluation and review?,112,2021 proposal Art. 84: Evaluation and review
+ai_act-en-0301,ai_act,en,false_premise,What does Article 21 of the AI Act say about corrective actions?,20,2021 proposal Art. 21: Corrective actions
+ai_act-en-0311,ai_act,en,false_premise,What does Article 31 of the AI Act say about application of a conformity assessment body for notification?,29,2021 proposal Art. 31: Application of a conformity assessment body for notification
+ai_act-en-0329,ai_act,en,false_premise,What does Article 59 of the AI Act say about designation of national competent authorities?,70,2021 proposal Art. 59: Designation of national competent authorities
+ai_act-en-0332,ai_act,en,false_premise,What does Article 62 of the AI Act say about reporting of serious incidents and of malfunctioning?,73,2021 proposal Art. 62: Reporting of serious incidents and of malfunctioning
+ai_act-en-0325,ai_act,en,false_premise,What does Article 55 of the AI Act say about measures for small-scale providers and users?,62,2021 proposal Art. 55: Measures for small-scale providers and users
+ai_act-en-0318,ai_act,en,false_premise,What does Article 48 of the AI Act say about EU declaration of conformity?,47,2021 proposal Art. 48: EU declaration of conformity

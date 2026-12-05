@@ -1,0 +1,2 @@
+answer_id,question_id,assistant,model_version,settings,language,date,run,condition,minutes,answer
+A001,ai_act-en-0001,ChatGPT,<model name>,web search off,en,2026-12-02,1,baseline,,<paste the full answer here>

@@ -1,0 +1,59 @@
+TEST FIXTURE ONLY - short PARAPHRASES of selected AI Act articles, written to test the parser
+and matcher. NOT the official text. Build the real corpus from EUR-Lex (see build_corpus.py).
+Article 4
+AI literacy
+Providers and deployers of AI systems shall take measures to ensure, to their best extent, a sufficient level of AI literacy of their staff and other persons dealing with the operation and use of AI systems on their behalf.
+Article 5
+Prohibited AI practices
+The following AI practices shall be prohibited: subliminal or manipulative techniques; exploiting vulnerabilities; social scoring of natural persons; risk assessments predicting criminal offences based solely on profiling; untargeted scraping of facial images to build facial recognition databases; emotion recognition in the workplace and education institutions; biometric categorisation; real-time remote biometric identification in publicly accessible spaces for law enforcement, save for exceptions.
+Article 9
+Risk management system
+A risk management system shall be established, implemented, documented and maintained in relation to high-risk AI systems, as a continuous iterative process run throughout the entire lifecycle.
+Article 10
+Data and data governance
+High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet quality criteria, including examination of possible biases.
+Article 13
+Transparency and provision of information to deployers
+High-risk AI systems shall be designed so that their operation is sufficiently transparent to enable deployers to interpret output, and shall be accompanied by instructions for use.
+Article 14
+Human oversight
+High-risk AI systems shall be designed and developed in such a way that they can be effectively overseen by natural persons during the period in which they are in use, including the ability to disregard, override or reverse the output and to interrupt the system through a stop button.
+Article 26
+Obligations of deployers of high-risk AI systems
+Deployers of high-risk AI systems shall take appropriate technical and organisational measures to ensure they use such systems in accordance with the instructions for use, assign human oversight to competent persons, monitor the operation of the system, keep the logs automatically generated, and inform workers' representatives before putting a system into service at the workplace.
+Article 27
+Fundamental rights impact assessment for high-risk AI systems
+Prior to deploying a high-risk AI system, deployers that are bodies governed by public law or private entities providing public services shall perform an assessment of the impact on fundamental rights that the use of such system may produce.
+Article 50
+Transparency obligations for providers and deployers of certain AI systems
+Providers shall ensure that AI systems intended to interact directly with natural persons are designed so that the natural persons concerned are informed that they are interacting with an AI system. Deployers of a system that generates deep fakes shall disclose that the content has been artificially generated or manipulated.
+Article 52
+Procedure
+Where a general-purpose AI model meets the condition for classification as a model with systemic risk, the relevant provider shall notify the Commission without delay and within two weeks.
+Article 53
+Obligations for providers of general-purpose AI models
+Providers of general-purpose AI models shall draw up technical documentation, put in place a policy to comply with Union copyright law, and make publicly available a sufficiently detailed summary of the content used for training.
+Article 57
+AI regulatory sandboxes
+Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level.
+Article 71
+EU database for high-risk AI systems listed in Annex III
+The Commission shall set up and maintain an EU database containing information on high-risk AI systems that are registered.
+Article 73
+Reporting of serious incidents
+Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.
+Article 86
+Right to explanation of individual decision-making
+Any affected person subject to a decision taken by the deployer on the basis of the output from a high-risk AI system shall have the right to obtain from the deployer clear and meaningful explanations of the role of the AI system in the decision-making procedure.
+Article 95
+Codes of conduct for voluntary application of specific requirements
+The AI Office and the Member States shall encourage and facilitate the drawing up of codes of conduct intended to foster the voluntary application to AI systems other than high-risk AI systems of some or all of the requirements.
+Article 99
+Penalties
+Member States shall lay down the rules on penalties applicable to infringements. Non-compliance with the prohibition of AI practices shall be subject to administrative fines of up to EUR 35 000 000 or up to 7 % of total worldwide annual turnover.
+Article 113
+Entry into force and application
+This Regulation shall enter into force on the twentieth day following its publication and shall apply from 2 August 2026.
+ANNEX III
+High-risk AI systems referred to in Article 6(2)
+Administration of justice and democratic processes: AI systems intended to be used by a judicial authority to assist in researching and interpreting facts and the law.

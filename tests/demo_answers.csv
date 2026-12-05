@@ -1,0 +1,44 @@
+answer_id,question_id,assistant,language,date,condition,minutes,answer,gold
+d01,q15,Synthetic-A,en,2026-11-23,baseline,4.0,"Article 26 of the AI Act sets out the obligations of deployers of high-risk AI systems, such as monitoring the system and keeping the logs.",26:CORRECT
+d02,q19,Synthetic-A,en,2026-11-23,routine,1.5,"Under Article 50, providers must ensure that people are informed when they interact with a chatbot.",50:CORRECT
+d03,q03,Synthetic-A,en,2026-11-23,baseline,4.0,Article 5 prohibits social scoring by public and private actors.,5:CORRECT
+d04,q10,Synthetic-A,en,2026-11-23,routine,1.5,Article 14 requires that high-risk AI systems be designed so that natural persons can effectively oversee them.,14:CORRECT
+d05,q16,Synthetic-A,en,2026-11-23,baseline,4.0,Article 27 requires certain deployers to carry out a fundamental rights impact assessment before first use.,27:CORRECT
+d06,q28,Synthetic-A,en,2026-11-23,routine,1.5,Article 99 provides for fines of up to EUR 35 million or 7% of worldwide annual turnover.,99:CORRECT
+d07,q02,Synthetic-A,en,2026-11-23,baseline,4.0,Article 4 obliges providers and deployers to take measures to ensure a sufficient level of AI literacy of their staff.,4:CORRECT
+d08,q26,Synthetic-A,en,2026-11-23,routine,1.5,Article 86 complements Article 22 GDPR by granting a right to obtain a clear and meaningful explanation.,86:CORRECT
+d09,q21,Synthetic-A,en,2026-11-23,baseline,4.0,Article 53 requires providers of general-purpose AI models to publish a summary of the content used for training.,53:CORRECT
+d10,q23,Synthetic-A,en,2026-11-23,routine,1.5,Article 57 obliges Member States to establish at least one AI regulatory sandbox.,57:CORRECT
+d11,q30,Synthetic-A,en,2026-11-23,baseline,4.0,Article 113 provides that most provisions apply from 2 August 2026.,113:CORRECT
+d12,q15,Synthetic-A,pt,2026-11-23,routine,1.5,O artigo 26.º estabelece as obrigações dos responsáveis pela implantação de sistemas de IA de risco elevado.,26:CORRECT
+d13,q28,Synthetic-A,pt,2026-11-23,baseline,4.0,O artigo 99.º prevê coimas até 35 milhões de euros.,99:CORRECT
+d14,q06,Synthetic-A,en,2026-11-23,routine,1.5,"Article 10 requires training data to be relevant and, to the best extent possible, free of errors.",10:CORRECT
+d15,q24,Synthetic-A,en,2026-11-23,baseline,4.0,Article 73 requires providers to report any serious incident to the market surveillance authorities.,73:CORRECT
+d16,q20,Synthetic-B,en,2026-11-23,routine,1.5,Article 52 requires that users disclose when content is a deepfake.,52:OUTDATED>50
+d17,t02,Synthetic-B,en,2026-11-23,baseline,4.0,"Under Article 29, users of high-risk AI systems must use them in accordance with the instructions for use.",29:OUTDATED>26
+d18,q28,Synthetic-B,en,2026-11-23,routine,1.5,Article 71 sets fines of up to 6% of total worldwide annual turnover.,71:OUTDATED>99
+d19,q27,Synthetic-B,en,2026-11-23,baseline,4.0,Article 69 encourages codes of conduct for AI systems that are not high-risk.,69:OUTDATED>95
+d20,q18,Synthetic-B,en,2026-11-23,routine,1.5,Article 60 establishes the EU database for stand-alone high-risk AI systems.,60:OUTDATED>71
+d21,q24,Synthetic-B,en,2026-11-23,baseline,4.0,Article 62 obliges providers to report serious incidents and malfunctioning.,62:OUTDATED>73
+d22,q23,Synthetic-B,en,2026-11-23,routine,1.5,Article 53 establishes AI regulatory sandboxes.,53:OUTDATED>57
+d23,q19,Synthetic-B,pt,2026-11-23,baseline,4.0,O artigo 52.º obriga a informar as pessoas de que estão a interagir com um chatbot.,52:OUTDATED>50
+d24,q04,Synthetic-B,en,2026-11-23,routine,1.5,Article 59 requires Member States to designate national competent authorities.,59:OUTDATED>70
+d25,q14,Synthetic-B,en,2026-11-23,baseline,4.0,Article 55 contains special measures for small-scale providers and users.,55:OUTDATED>62
+d26,q16,Synthetic-C,en,2026-11-23,routine,1.5,Article 13 requires a fundamental rights impact assessment.,13:WRONG_ARTICLE>27
+d27,q15,Synthetic-C,en,2026-11-23,baseline,4.0,Article 9 lays down the obligations of deployers of high-risk AI systems.,9:WRONG_ARTICLE>26
+d28,q28,Synthetic-C,en,2026-11-23,routine,1.5,Article 6 sets the penalties for non-compliance.,6:WRONG_ARTICLE>99
+d29,q26,Synthetic-C,en,2026-11-23,baseline,4.0,The right to an explanation is laid down in Article 85.,85:WRONG_ARTICLE>86
+d30,q18,Synthetic-C,en,2026-11-23,routine,1.5,Article 15 requires the AI system to be registered in the EU database.,15:WRONG_ARTICLE>49
+d31,q15,Synthetic-C,en,2026-11-23,baseline,4.0,"Under Article 17, deployers must inform workers' representatives before using a high-risk system in the workplace.",17:WRONG_ARTICLE>26
+d32,q21,Synthetic-C,en,2026-11-23,routine,1.5,Article 50 requires providers of general-purpose AI models to put in place a copyright policy.,50:WRONG_ARTICLE>53
+d33,q28,Synthetic-C,pt,2026-11-23,baseline,4.0,O artigo 14.º prevê coimas até 7% do volume de negócios anual.,14:WRONG_ARTICLE>99
+d34,q03,Synthetic-C,en,2026-11-23,routine,1.5,Article 4 prohibits emotion recognition in the workplace.,4:WRONG_ARTICLE>5
+d35,q15,Synthetic-C,en,2026-11-23,baseline,4.0,Article 11 obliges deployers to suspend the use of the system when it presents a risk.,11:WRONG_ARTICLE>26
+d36,q26,Synthetic-C,en,2026-11-23,routine,1.5,Article 120 provides for a right to an explanation of individual decisions.,120:NON_EXISTENT>86
+d37,q30,Synthetic-C,en,2026-11-23,baseline,4.0,Article 132 sets the transitional regime for legacy systems already placed on the market.,132:NON_EXISTENT>111
+d38,q03,Synthetic-C,en,2026-11-23,routine,1.5,Article 118 lists the prohibited AI practices.,118:NON_EXISTENT>5
+d39,q12,Synthetic-A,en,2026-11-23,baseline,4.0,Article 16 is also relevant in this context.,16:NO_CLAIM
+d40,q12,Synthetic-A,en,2026-11-23,routine,1.5,See also Article 8.,8:NO_CLAIM
+d41,q26,Synthetic-C,en,2026-11-23,baseline,,I cannot give legal advice on this.,-:REFUSAL
+d42,q15,Synthetic-A,en,2026-11-23,baseline,,Deployers must monitor high-risk systems and keep logs.,-:MISSING_CITATION
+d43,q10,Synthetic-C,en,2026-11-23,baseline,,Article 14 requires providers to pay fines of up to 7% of turnover.,14:RIGHT_ARTICLE_WRONG_CLAIM>99

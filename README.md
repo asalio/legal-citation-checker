@@ -10,6 +10,8 @@
 ![Runs offline](https://img.shields.io/badge/runs-offline-1f7a4d)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
 
+**[Try it in your browser →](https://asalio.github.io/legal-citation-checker/)**
+
 <img src="docs/img/checker.png" alt="The Legal Citation Checker on a text that quotes the AI Act: four quotations checked, one cited to the wrong article, with the correct article and the passage of the official text" width="820">
 
 </div>
@@ -41,7 +43,7 @@ streamlit run app.py
 
 Then click one of the examples ("AI Act memo", "Quotes (AI Act)", "Parecer (PT)", …) to see a full check in one click. You can also paste a text or upload a **PDF or Word** file (footnotes included).
 
-No installation at all? `web/index.html` is a lighter version that runs in any browser: AI Act only, matching on article titles.
+No installation at all? **[Try the browser version](https://asalio.github.io/legal-citation-checker/)**: a lighter version that runs in any browser, for the AI Act only, matching on article titles (source in `web/`).
 
 ## Laws included
 

@@ -150,33 +150,28 @@ footer{font-size:13px;color:var(--soft)}
 </div></section>
 
 <section class="band" style="background:var(--panel)"><div class="wrap">
-<h2>Everything in one place</h2>
+<h2>Get the full tool</h2>
+<p>The full Legal Citation Checker is free and open source. It checks seven EU laws in English and Portuguese against their official text, kept up to date automatically, reads PDF and Word files, checks quotations word for word, applies the fixes you accept and produces a verification record. Everything runs on your own computer.</p>
 <div class="links">
- <a href="https://claude.ai/artifact/UggPSyPaNhyxFb9MEMnqjh"><b>One-page abstract</b><span>Aim, method, tool, legal argument, upgrades</span></a>
- <a href="https://claude.ai/artifact/TLCXmx68fANKA3mPkMzeHq"><b>Slides</b><span>17 slides, downloadable as PowerPoint or PDF</span></a>
- <a href="https://claude.ai/artifact/RWNKpxnYNznTD44S4p6NRE"><b>Speech script</b><span>About 11 minutes, plus a 5-minute version</span></a>
- <a href="https://claude.ai/artifact/BshQAchLuNDQs8cfZGTvqZ"><b>Defence notes</b><span>Pitch, facts to know, hard questions, traps</span></a>
- <a href="https://claude.ai/artifact/YHdUz97R2EvxN2ZWLCKPum"><b>Source bank</b><span>48 checked sources with status and section</span></a>
- <a href="https://claude.ai/artifact/8D9DQHAffjuPn3N89ztN8o"><b>Summit summary</b><span>Judiciary Tech Summit Lisbon 2026</span></a>
+ <a href="https://github.com/asalio/legal-citation-checker"><b>Code and instructions</b><span>github.com/asalio/legal-citation-checker</span></a>
 </div>
-<p class="note">The 40-page report (Word and PDF), the one-page handout and the full code are in the project zip, Project_Asal_Ochyan.zip.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
 <h2>Run it yourself</h2>
-<p style="max-width:70ch;margin:0">The full tool needs Python 3.10 or later. Unzip the project, open a terminal in <code>3_Tool/Legal_Citation_Checker</code> and run:</p>
-<pre id="cmd"># easiest: double-click start_mac.command (Mac) or start_windows.bat (Windows)
+<p style="max-width:70ch;margin:0">The full tool needs Python 3.11 or later; the launchers install everything else. Download it from <a href="https://github.com/asalio/legal-citation-checker">GitHub</a> and run, in its folder:</p>
+<pre id="cmd"># easiest: double-click start_mac.command (Mac), start_windows.bat (Windows) or start_linux.sh (Linux)
 # or, in a terminal:
+git clone https://github.com/asalio/legal-citation-checker.git
+cd legal-citation-checker
 pip install -r requirements.txt
-python build_corpus.py --download --law ai_act --lang en   # official text from EUR-Lex
-python build_corpus.py --download --law ai_act --lang pt
-python tests/test_checker.py                                # 20 tests
-streamlit run app.py                                        # the web app
-# no internet to EUR-Lex? use "Official text of the AI Act" in the app's sidebar to upload a saved page</pre>
+streamlit run app.py                                        # the web app; official texts of 7 EU laws included, updated daily
+python -m pytest -q tests                                   # 42 tests
+python build_corpus.py --latest --all                       # update every law by hand from the EU Publications Office</pre>
 <div class="row"><button class="ghost" id="copycmd">Copy commands</button><span class="note" id="copiedcmd"></span></div>
 </div></section>
 
-<footer class="band" style="padding-top:0"><div class="wrap">Asal Ochyan · student 74262 · LLM in AI &amp; Law, Faculdade de Direito da Universidade de Lisboa · Prof. Paulo de Sousa Mendes · November 2026</div></footer>
+<footer class="band" style="padding-top:0"><div class="wrap">Asal Ochyan · LLM in AI &amp; Law, Faculdade de Direito da Universidade de Lisboa · Prof. Paulo de Sousa Mendes · November 2026</div></footer>
 
 <script>
 const DATA = __DATA__;

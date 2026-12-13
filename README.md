@@ -1,70 +1,119 @@
+<div align="center">
+
 # Legal Citation Checker
 
-Checks whether the articles cited in a text drafted with AI match what the text says, **against the official text of the law**, before the text is sent, filed or signed. It catches outdated (2021 proposal) numbering, wrong and non-existent articles, and rules stated with no citation. It suggests the correct article with a quotable passage, applies the fixes you accept, and produces a printable **verification record**.
+**Before you send, file or sign a text drafted with AI, check that every article it cites says what the text claims, against the official text of the law.**
 
-## What is new in version 2.0 (answering "would people actually use it?")
-| Barrier to use | What changed |
-|---|---|
-| Only the AI Act | **Seven EU laws, English and Portuguese, loaded out of the box:** AI Act, GDPR, DSA, DMA, Data Act, NIS2, Product Liability Directive. The law of each citation is detected ("Article 22 GDPR", "under the DSA, Article 16…"). National codes, the ECHR and treaties are listed as *not checked*, never judged against the AI Act. |
-| Setup failed (EUR-Lex blocks scripts) | Official texts come from the EU Publications Office feed, which works; they are already in `data/`. |
-| False alarms | Bare table cells, headings, source lists and quoted examples are "mention only", not errors. Each citation in a sentence gets its own claim. Citation boilerplate ("Regulation (EU) 2024/1689", "as amended by…") is ignored when matching. A correction is proposed only when the match is clear, and the next sentence can confirm a citation but never correct it. |
-| Real work is in Word/PDF | **Upload PDF, Word (.docx, including footnotes) or text.** |
-| A list of problems, not a fix | **Accept a fix (or all of them) and download the corrected text.** The document is shown with every citation marked. |
-| Missing citations | **"What may be missing"**: sentences that state a rule (obligation, right, deadline, sanction) with no article, for any law, each with the article and passage to cite; plus articles usually read with the ones cited. |
-| Quotations not checked | **Quotation check**: words put in quotation marks are compared word for word with the official text of the article they are attributed to. Verdicts: quoted exactly, wording differs (the official wording is shown with the differences marked, and can replace the quotation), from another article (the right article is suggested), or not in the law. Ellipses ("…", "[…]") are allowed. |
-| Errors start with the question | **"Ask an AI the safe way"**: builds a Ground-Quote-Check prompt with the official text of the most relevant articles, in English or Portuguese, to paste into any assistant. |
-| Hard to find the right article | **"Find the right article"**: describe a rule, get the matching articles with the passage; or type a number and see its text and where it was in the 2021 proposal. |
-| Looks like a lab tool | Course identity (University of Lisbon · AI in Legal Practice and its Regulation): logo, blue `#3970ff`, plain-language verdicts. |
+[![tests](https://github.com/asalio/legal-citation-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/asalio/legal-citation-checker/actions/workflows/tests.yml)
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3970ff)
+![Languages: English and Portuguese](https://img.shields.io/badge/languages-EN%20%C2%B7%20PT-3970ff)
+![Runs offline](https://img.shields.io/badge/runs-offline-1f7a4d)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-lightgrey)](LICENSE)
 
-On the 284 constructed citations of `tests/pipeline_check.py`, using the official text plus titles: no false alarm on 113 correct citations; 53 of 58 old numbers caught with the right current article (before: 41); right article suggested for 85 of 113 wrong ones (before: 62). Reproduce with `python tests/pipeline_check.py` (add `--keyword` for the "before" method).
+<img src="docs/img/checker.png" alt="The Legal Citation Checker on a text that quotes the AI Act: four quotations checked, one cited to the wrong article, with the correct article and the passage of the official text" width="820">
 
-Built for the report *Wrong Article, Confident Answer* (AI for Judges and Arbitrators, FDUL, 2026/2027). See `RELATED_WORK.md` for how it differs from existing tools and benchmarks.
+</div>
 
-## Install and run
+---
 
-Double-click `start_mac.command` (Mac) or `start_windows.bat` (Windows). The launcher installs what is needed the first time, and again whenever `requirements.txt` changes. Or:
+AI assistants cite the law with confidence, and they are often wrong. They mix up neighbouring articles, use numbers from an old draft, or invent articles that do not exist. The AI Act is a clear case: the 2021 proposal had 85 articles, the adopted Regulation has 113, and many of them moved. This tool reads a text, finds every citation, and compares each claim with the official text of the article it cites. Then it tells you, in plain words, which citations to trust.
+
+## What it catches
+
+| Problem | Example | What the tool says |
+|---|---|---|
+| **Outdated number** | "Under Article 52 of the AI Act, providers must inform users that they are talking to a chatbot." | Uses the 2021 proposal's numbering: this is now **Article 50** |
+| **Wrong article** | "Under Article 14 of the AI Act, providers must draw up the technical documentation…" | Article 14 is about human oversight. Did you mean **Article 11**? |
+| **Article that does not exist** | "Article 140 of the AI Act sets out the rules on AI in elections." | The AI Act has 113 articles |
+| **Misquoted law** | "…a sufficient level of AI literacy…" (Art. 4, wording from before the 2026 amendment) | The official wording differs; the differences are shown and can be applied |
+| **Missing citation** | A sentence states a duty, a right or a deadline but cites nothing | The article to cite, with the passage that supports it |
+
+Each finding comes with the passage of the official text, so you can see the reason yourself. Nothing changes in your text until you accept a fix. At the end you can download the corrected text and a dated **verification record** for the file.
+
+## Quick start
+
+Double-click **`start_mac.command`** (Mac), **`start_windows.bat`** (Windows) or **`start_linux.sh`** (Linux). The first start installs what is needed. Or, from a terminal:
 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Optional: `pip install -r requirements-ai.txt` adds the multilingual meaning model (about 1 GB), selectable in the sidebar. On constructed citations the statistical method with titles did better, so it stays the default.
+Then click one of the examples ("AI Act memo", "Quotes (AI Act)", "Parecer (PT)", …) to see a full check in one click. You can also paste a text or upload a **PDF or Word** file (footnotes included).
 
-## Update the official texts (optional)
+No installation at all? `web/index.html` is a lighter version that runs in any browser: AI Act only, matching on article titles.
 
-All seven laws are already loaded. **The app keeps them up to date by itself:** once a day, when it is open, it asks the EU Publications Office in the background whether a newer consolidated version exists (for example the AI Act as amended on 27 July 2026). If one does, the app downloads and installs it by itself, with no click needed, and the side panel says which law was updated and to which version. A download that fails or looks incomplete changes nothing and is tried again the next day; until then the side panel offers **Try again now**. The side panel also shows which version of each law is loaded. To update from a terminal instead:
+## Laws included
+
+Seven EU laws, in **English and Portuguese**, already installed:
+
+| | | |
+|---|---|---|
+| AI Act (Reg. 2024/1689) | GDPR (Reg. 2016/679) | Digital Services Act (Reg. 2022/2065) |
+| Digital Markets Act (Reg. 2022/1925) | Data Act (Reg. 2023/2854) | NIS2 Directive (Dir. 2022/2555) |
+| Product Liability Directive (Dir. 2024/2853) | | |
+
+The law of each citation is detected automatically ("Article 22 GDPR", "under the DSA, Article 16…"). National codes, the ECHR and the Treaties are listed as *not checked* rather than judged against the wrong law. To add another EU law, add one line to `laws.py` and download it.
+
+**The texts stay up to date by themselves.** Once a day, while the app is open, it asks the EU Publications Office whether a newer consolidated version exists, and installs it. A download that fails or looks incomplete changes nothing. The version used is shown on screen and written into every verification record.
+
+## Four tools in one
+
+1. **Check a document.** Citations, quotations and missing citations, with fixes you accept one by one or all at once.
+2. **Find the right article.** Describe a rule ("right to data portability") and get the matching articles with the passage. Or type a number and see its text and, for the AI Act, where it was in the 2021 proposal.
+3. **Ask an AI the safe way.** Builds a prompt for any assistant that includes the official text of the relevant articles and asks for an exact quotation for every article cited (*ground, quote, check*).
+4. **Grounded AI check (optional).** A language model reads only the claim and the official article, and must quote the passage that decides. The quotation is then checked word for word. If the words are not in the law, the answer is not trusted.
+
+## How well it works
+
+A check on 284 constructed citations (`tests/pipeline_check.py`):
+
+| Set | Default (statistical) | Optional meaning model |
+|---|---|---|
+| 113 correct citations: false alarms | **0** (112 confirmed, 1 undecided) | 0 (111 confirmed) |
+| 58 citations using 2021 numbers: caught, with the right article | **53** | 50 |
+| 113 subjects attributed to the wrong article: right article suggested | **85** | 100 |
+
+> These sentences were built from the article titles the tool itself uses. The figures show that the software behaves as designed. They are **not** an estimate of its accuracy on real AI answers, which is what the study in the report measures.
+
+## Privacy
+
+Everything runs on your computer. Documents are read locally and the matching needs no internet connection. Only two things go online: the daily check for new versions of the law, and the optional grounded AI check, which sends only the claim and the public text of the cited article. You need an Anthropic API key for it, entered in the sidebar or set as `ANTHROPIC_API_KEY`. The model can be changed with `AIACT_MODEL`.
+
+## How it works
+
+Citations are found with patterns for English and Portuguese, and each one is linked to the claim around it. The claim is compared with the official text of every article of the law (TF-IDF over the article text and its title). Citation formalities such as "Regulation (EU) 2024/1689" are removed first. A correction is proposed only when the match is clear; otherwise the tool says it cannot decide. For the AI Act, a concordance of the 2021 proposal and the adopted text detects outdated numbers. See [`HOW_IT_WORKS.md`](HOW_IT_WORKS.md) for a plain-language walk-through and [`RELATED_WORK.md`](RELATED_WORK.md) for how this differs from existing tools and benchmarks.
+
+## Limits
+
+- The tool checks whether an article governs the subject of a claim, not the legal analysis. "Article 99 sets fines of up to 2% of turnover" passes; only the optional AI check can catch it.
+- Dates, deadlines and annexes are not checked, and paragraphs are checked only at the level of the article.
+- An article with a short or generic title can be missed.
+- Portuguese legislation and case law are recognised but not checked.
+- It does not give legal advice.
+
+<details>
+<summary><b>Updating the law texts by hand</b></summary>
+
 ```bash
-python build_corpus.py --latest --all          # every law, English and Portuguese, newest version
-python build_corpus.py --latest --law ai_act   # one law
+python build_corpus.py --latest --all                    # every law, English and Portuguese, newest version
+python build_corpus.py --latest --law ai_act             # one law
+python build_corpus.py --download --law gdpr --lang pt   # the original Official Journal text
+python build_corpus.py --rebuild --all                   # download the installed versions again
 ```
-The catalogue is sometimes slow or unavailable; the tool then simply keeps the version it has and tries again the next day.
+Laws: `ai_act gdpr dsa dma data_act nis2 pld`. The catalogue is sometimes slow or unavailable; the tool then keeps the version it has.
 
-To download the original Official Journal text of one law:
+From a saved EUR-Lex page instead:
 ```bash
-python build_corpus.py --download --law gdpr --lang pt
+python build_corpus.py AI_Act_EN.html --law ai_act --lang en --version "consolidated 2026-07-27"
 ```
-(laws: `ai_act gdpr dsa dma data_act nis2 pld`), or use the sidebar. To add a law, add one line to `laws.py` and download it.
+Check the printed article count (the AI Act has 113 articles).
 
-### Manual route
+The optional meaning model (`pip install -r requirements-ai.txt`, about 1 GB) can be chosen in the sidebar. The statistical method stays the default because it needs nothing more and runs in seconds.
+</details>
 
-1. On EUR-Lex, open Regulation (EU) 2024/1689 in the version you rely on (note its date), in English (and Portuguese).
-2. Save the page as HTML.
-3. Build the corpus:
-   ```bash
-   python build_corpus.py AI_Act_EN.html --law ai_act --lang en --version "consolidated 2026-07-27"
-   python build_corpus.py AI_Act_PT.html --law ai_act --lang pt --version "consolidated 2026-07-27"
-   python build_corpus.py GDPR_EN.html   --law gdpr   --lang en --version "as in force on <date>"
-   ```
-4. Restart the app. The first start downloads the multilingual AI model (~470 MB, once). If it cannot be downloaded, a statistical method is used instead and the app says so.
-
-Check the printed article count (the AI Act has 113 articles). The parser has been tested on a sample text, not yet on the EUR-Lex page itself.
-
-## Optional: grounded AI check
-
-Enter an Anthropic API key in the app sidebar (or set `ANTHROPIC_API_KEY`). The model can be changed with `AIACT_MODEL`. Only the claim and the public text of the cited article are sent.
-
-## Files
+<details>
+<summary><b>Files</b></summary>
 
 | File | What it is |
 |---|---|
@@ -87,39 +136,36 @@ Enter an Anthropic API key in the app sidebar (or set `ANTHROPIC_API_KEY`). The 
 | `tests/question_pool_ai_act_en_sample.csv` | Stratified sample of 60 for the study |
 | `tests/fixture_*` | A short **paraphrased** test text used to test the parser and matcher (not the official text) |
 | `RELATED_WORK.md` | Related tools and benchmarks, and the gap this project fills |
+| `web/` | A lighter version that runs in the browser with no installation (AI Act, article titles), and the project page |
+| `docs/` | Screenshot for this page and notes on ideas for later |
+</details>
 
-## Running the study (reproducible benchmark)
+<details>
+<summary><b>Reproducing the study</b></summary>
 
-1. **Freeze:** generate and review the question pool (`make_question_pool.py --sample 60 --seed 7`), build the corpus with its legal version and date, and stop changing the tool. Every annotation row records the tool version and a fingerprint of its data.
-2. **Collect** answers per assistant, language, condition (`baseline`, `grounded`, `routine`) and run, with model version, settings, date and review minutes (`tests/answers_template.csv`).
-3. **Annotate:** `python evaluate.py annotate answers.csv annotation.csv --verify`, then label `gold_label` and `gold_article` from the official text with the tool columns hidden.
-4. **Agreement:** a second annotator labels a sample, then `python evaluate.py agree annotation_A.csv annotation_B.csv` (Cohen's kappa and a list of disagreements to resolve).
-5. **Hold out:** `python evaluate.py split annotation.csv --dev 0.3 --seed 1`; look at errors only in the dev file.
-6. **Score:** `python evaluate.py score annotation_test.csv results.md`. This reports per-citation and per-answer rates with 95% intervals, by assistant, language and condition, the checker's recall, precision and correction accuracy, the AI check's performance (including "right article, wrong claim"), and mean review time.
+1. **Freeze.** Generate and review the question pool (`make_question_pool.py --sample 60 --seed 7`), build the corpus with its legal version and date, and stop changing the tool. Every annotation row records the tool version and a fingerprint of its data.
+2. **Collect** answers per assistant, language, condition (`baseline`, `grounded`, `routine`) and run:
+   `python collect.py tests/question_pool_ai_act_en_sample.csv answers.csv --assistant claude:<model> --assistant openai:<model> --condition baseline --runs 2`,
+   then `--condition grounded --corpus data/corpus_ai_act_en.json --limit 20`, and the same for `routine`. Use `--dry-run` first.
+3. **Annotate.** `python evaluate.py annotate answers.csv annotation.csv --verify`, then `python evaluate.py blind annotation.csv`. Annotators label the blind copy from the official text; then `python evaluate.py merge annotation.csv annotation_blind.csv`.
+4. **Agreement.** A second annotator labels 25%: `python evaluate.py agree A.csv B.csv` (Cohen's kappa and the disagreements to resolve).
+5. **Hold out.** `python evaluate.py split annotation.csv --dev 0.3 --seed 1`. Look at errors only in the development file.
+6. **Score.** `python evaluate.py score annotation_test.csv results.md` and `python evaluate.py stability annotation.csv`: per-citation and per-answer rates with 95% intervals, by assistant, language and condition; the checker's recall, precision and correction accuracy; the AI check's performance; review time.
 
 `python evaluate.py demo` runs the pipeline on **synthetic** answers written by the tool's author. Its figures are not findings.
-
-## Limits
-
-- The tool checks the match between claim and article, not the legal analysis.
-- Results are a snapshot of specific models on specific dates.
-- Final article titles come from the AI Act Explorer index; check them against EUR-Lex. The concordance's hand-reviewed pairs should also be checked.
-
-
-## Running the study (December)
-1. `python build_corpus.py --download --law ai_act --lang en` (and `--lang pt`), or the sidebar button in the app: official text from EUR-Lex, version recorded.
-2. `python collect.py tests/question_pool_ai_act_en_sample.csv answers.csv --assistant claude:<model> --assistant openai:<model> --condition baseline --runs 2`
-   then `--condition grounded --corpus data/corpus_ai_act_en.json --limit 20` and the same for `routine`. Use `--dry-run` first.
-3. `python evaluate.py annotate answers.csv annotation.csv --verify` then `python evaluate.py blind annotation.csv`; annotators label the blind copy; `python evaluate.py merge annotation.csv annotation_blind.csv`.
-4. `python evaluate.py agree A.csv B.csv` (second annotator, 25%), `python evaluate.py split annotation.csv`, `python evaluate.py score annotation_test.csv results.md`, `python evaluate.py stability annotation.csv`.
+</details>
 
 ## Tests
+
 ```bash
 pip install -r requirements-dev.txt
 python -m pytest -q tests          # unit tests
-python tests/pipeline_check.py     # the 284-citation benchmark
+python tests/pipeline_check.py     # the 284-citation check
 ```
-Both run automatically on every push (GitHub Actions, `.github/workflows/tests.yml`).
+Both run on every push (GitHub Actions, Python 3.11 and 3.13).
 
-## Licence
-The code is released under the MIT Licence (see `LICENSE`). The legal texts in `data/` are official texts of the European Union, from EUR-Lex. The tool does not give legal advice.
+## About
+
+Built by Asal Ochyan for the report *Wrong Article, Confident Answer*, in the course AI for Judges and Arbitrators (Faculty of Law, University of Lisbon, 2026/2027).
+
+The code is released under the [MIT Licence](LICENSE). The legal texts in `data/` are official texts of the European Union, from EUR-Lex. This tool does not give legal advice: a citation check is a floor, not a ceiling.

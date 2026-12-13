@@ -22,3 +22,6 @@ results*.md
 .DS_Store
 .idea/
 .vscode/
+
+# Local record of the daily law-text check
+data/.update_check.json

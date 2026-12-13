@@ -16,7 +16,7 @@ Checks whether the articles cited in a text drafted with AI match what the text 
 | Hard to find the right article | **"Find the right article"**: describe a rule, get the matching articles with the passage; or type a number and see its text and where it was in the 2021 proposal. |
 | Looks like a lab tool | Course identity (University of Lisbon · AI in Legal Practice and its Regulation): logo, blue `#3970ff`, plain-language verdicts. |
 
-On the 284 constructed citations of `tests/pipeline_check.py`, using the official text plus titles: no false alarm on 113 correct citations; 53 of 58 old numbers caught with the right current article (before: 41); right article suggested for 86 of 113 wrong ones (before: 62). Reproduce with `python tests/pipeline_check.py` (add `--keyword` for the "before" method).
+On the 284 constructed citations of `tests/pipeline_check.py`, using the official text plus titles: no false alarm on 113 correct citations; 53 of 58 old numbers caught with the right current article (before: 41); right article suggested for 85 of 113 wrong ones (before: 62). Reproduce with `python tests/pipeline_check.py` (add `--keyword` for the "before" method).
 
 Built for the report *Wrong Article, Confident Answer* (AI for Judges and Arbitrators, FDUL, 2026/2027). See `RELATED_WORK.md` for how it differs from existing tools and benchmarks.
 
@@ -33,7 +33,7 @@ Optional: `pip install -r requirements-ai.txt` adds the multilingual meaning mod
 
 ## Update the official texts (optional)
 
-All seven laws are already loaded. **The app keeps them up to date by itself:** once a day, when it is open, it asks the EU Publications Office in the background whether a newer consolidated version exists (for example the AI Act as amended on 27 July 2026). If one does, the side panel says so and offers **Update now**. The side panel also shows which version of each law is loaded. To update from a terminal instead:
+All seven laws are already loaded. **The app keeps them up to date by itself:** once a day, when it is open, it asks the EU Publications Office in the background whether a newer consolidated version exists (for example the AI Act as amended on 27 July 2026). If one does, the app downloads and installs it by itself, with no click needed, and the side panel says which law was updated and to which version. A download that fails or looks incomplete changes nothing and is tried again the next day; until then the side panel offers **Try again now**. The side panel also shows which version of each law is loaded. To update from a terminal instead:
 ```bash
 python build_corpus.py --latest --all          # every law, English and Portuguese, newest version
 python build_corpus.py --latest --law ai_act   # one law
@@ -120,3 +120,6 @@ python -m pytest -q tests          # unit tests
 python tests/pipeline_check.py     # the 284-citation benchmark
 ```
 Both run automatically on every push (GitHub Actions, `.github/workflows/tests.yml`).
+
+## Licence
+The code is released under the MIT Licence (see `LICENSE`). The legal texts in `data/` are official texts of the European Union, from EUR-Lex. The tool does not give legal advice.

@@ -48,7 +48,12 @@ def to_lines(raw: str) -> list[str]:
         raw = re.sub(r"<[^>]+>", " ", raw)
         raw = htmllib.unescape(raw)
     raw = raw.replace("\xa0", " ")
-    return [re.sub(r"\s+", " ", l).strip() for l in raw.splitlines() if l.strip()]
+    # Consolidated texts mark where each change comes from: ▼B (the original act), ▼M1 (first
+    # amendment), ▼C1 (corrigendum), ►M1 … ◄ (a change inside a sentence). They are not part of the
+    # law. Left in, they ended up in quotations and, on a line of their own, were read as an article title.
+    raw = re.sub(r"[▼►]\s*[A-Z]\d*\b|◄", " ", raw)
+    lines = (re.sub(r"\s+", " ", l).strip() for l in raw.splitlines())
+    return [l for l in lines if l]
 
 
 def parse(lines: list[str], lang: str) -> tuple[dict, dict]:
@@ -162,6 +167,17 @@ def _rank(celex: str) -> str:
     return version_date(celex) or "0000-00-00"
 
 
+def outdated(newest: dict[str, str]) -> list[tuple[str, str]]:
+    """(law, language) for every text on this computer that is older than the newest version listed
+    in the catalogue. `newest` maps each law to its newest CELEX number, as versions() finds it."""
+    out = []
+    for p in sorted((Path(__file__).parent / "data").glob("corpus_*_*.json")):
+        law, lang = p.stem[len("corpus_"):].rsplit("_", 1)
+        if law in newest and _rank(newest[law]) > _rank(current_celex(law, lang)):
+            out.append((law, lang))
+    return out
+
+
 def update(law: str, lang: str, available: list[str] | None = None) -> dict:
     """Bring a law up to date: download the newest version that is newer than the one on this computer.
     If the newest one cannot be downloaded in this language yet, try the next newest."""
@@ -189,6 +205,16 @@ def update(law: str, lang: str, available: list[str] | None = None) -> dict:
     return {"law": law, "lang": lang, "status": status, "celex": have, "newest": newest, "problems": problems}
 
 
+def rebuild(law: str, lang: str) -> dict:
+    """Download the version of a law already on this computer again and rebuild it, keeping its
+    version description. Used after a change to how texts are read; the version stays the same."""
+    p = Path(__file__).parent / "data" / f"corpus_{law}_{lang}.json"
+    old = json.loads(p.read_text(encoding="utf-8"))
+    celex = old.get("celex") or CELEX[law]
+    return build(download(law, lang, celex=celex), law, lang, old.get("legal_version", ""),
+                 old.get("source_file", ""), celex=celex)
+
+
 def build(raw: str, law: str, lang: str, version: str = "", source_name: str = "", out: str | None = None, celex: str = "") -> dict:
     """Parse EUR-Lex HTML or text and write data/corpus_<law>_<lang>.json. Returns a summary dict."""
     arts, annexes = parse(to_lines(raw), lang)
@@ -201,12 +227,16 @@ def build(raw: str, law: str, lang: str, version: str = "", source_name: str = "
         summary["error"] = (f"Only {len(arts)} articles found: this does not look like the full text of the "
                             f"{NAMES.get(law, law)} in {lang.upper()}. Nothing was saved.")
         return summary
-    path.write_text(json.dumps({
+    # Write to a temporary file first and then swap it in, so the app never reads a half-written text
+    # (updates can now happen in the background while someone is checking a document).
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps({
         "law": law, "source_file": source_name, "language": lang, "legal_version": version,
         "celex": celex or CELEX.get(law, ""),
         "built": date.today().isoformat(),
         "articles": {str(k): v for k, v in sorted(arts.items())}, "annexes": annexes,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.replace(path)
     return summary
 
 
@@ -219,8 +249,19 @@ def main():
     ap.add_argument("--version", default="", help="e.g. 'consolidated 2026-07-27' - which text this is")
     ap.add_argument("--out", default=None)
     ap.add_argument("--latest", action="store_true", help="download the newest consolidated version if it is newer")
-    ap.add_argument("--all", action="store_true", help="with --latest: every law, English and Portuguese")
+    ap.add_argument("--all", action="store_true", help="with --latest or --rebuild: every law, English and Portuguese")
+    ap.add_argument("--rebuild", action="store_true",
+                    help="download the version already on this computer again and rebuild it (after a parser change)")
     a = ap.parse_args()
+
+    if a.rebuild:
+        for law, lang in ([(l, g) for l in CELEX for g in ("en", "pt")] if a.all else [(a.law, a.lang)]):
+            try:
+                r = rebuild(law, lang)
+            except (RuntimeError, FileNotFoundError) as e:
+                r = {"error": str(e)}
+            print(f"{NAMES.get(law, law)} ({lang.upper()}): " + (r.get("error") or f"{r['articles']} articles"), flush=True)
+        return
 
     if a.latest:
         targets = [(l, g) for l in CELEX for g in ("en", "pt")] if a.all else [(a.law, a.lang)]

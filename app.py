@@ -69,9 +69,16 @@ from semantic import available, load_corpus, Matcher  # noqa: E402
 
 
 @st.cache_resource(show_spinner="Reading the official text…")
-def get_matcher(law: str, lang: str, backend: str):
+def _matcher(law: str, lang: str, backend: str, stamp: float):
     c = load_corpus(law, lang)
     return Matcher(c, backend=backend) if c else None
+
+
+def get_matcher(law: str, lang: str, backend: str):
+    # `stamp` is when the text file last changed: after an automatic update the new text is read
+    # at once, without restarting the app.
+    p = HERE / "data" / f"corpus_{law}_{lang}.json"
+    return _matcher(law, lang, backend, p.stat().st_mtime if p.exists() else 0.0)
 
 
 def loaded() -> dict:
@@ -106,12 +113,34 @@ def matchers_for(text: str, backend: str) -> tuple[dict, str]:
 CHECK_FILE = HERE / "data" / ".update_check.json"
 
 
+_UPDATING = threading.Lock()
+
+
 def _check_catalogue() -> None:
+    """Ask the EU catalogue for the newest version of each law, then download and install every
+    newer official text by itself. A download that fails or looks incomplete changes nothing
+    (build_corpus refuses partial texts); it is tried again at the next check."""
+    if not _UPDATING.acquire(blocking=False):  # a check is already running
+        return
     try:
-        newest = {law: v[0] for law, v in bc.versions().items()}
-        CHECK_FILE.write_text(json.dumps({"checked": datetime.date.today().isoformat(), "newest": newest}))
-    except Exception:  # noqa: BLE001 - no internet: try again tomorrow
-        pass
+        try:
+            found = bc.versions()
+        except Exception:  # noqa: BLE001 - no internet: try again tomorrow
+            return
+        today = datetime.date.today().isoformat()
+        log = json.loads(CHECK_FILE.read_text()) if CHECK_FILE.exists() else {}
+        installed = log.get("installed", [])
+        for law, lang in bc.outdated({law: v[0] for law, v in found.items()}):
+            try:
+                r = bc.update(law, lang, found[law])
+            except Exception:  # noqa: BLE001 - try again at the next check
+                continue
+            if r.get("status") == "updated":
+                installed.append({"law": law, "lang": lang, "celex": r["celex"], "on": today})
+        CHECK_FILE.write_text(json.dumps({"checked": today, "newest": {law: v[0] for law, v in found.items()},
+                                          "installed": installed[-20:]}))
+    finally:
+        _UPDATING.release()
 
 
 @st.cache_resource(ttl=24 * 3600, show_spinner=False)
@@ -128,15 +157,6 @@ def version_label(law: str, lang: str) -> str:
     return f"consolidated {datetime.date.fromisoformat(d):%d %b %Y}" if d else "original text"
 
 
-def outdated(have: dict) -> list[tuple[str, str, str]]:
-    """(law, language, newest CELEX) for every loaded text that is older than the catalogue's newest."""
-    if not CHECK_FILE.exists():
-        return []
-    newest = json.loads(CHECK_FILE.read_text()).get("newest", {})
-    return [(law, lang, newest[law]) for law, langs in have.items() for lang in langs
-            if law in newest and bc.version_date(newest[law]) > bc.version_date(bc.current_celex(law, lang))]
-
-
 daily_check()
 have = loaded()
 with st.sidebar:
@@ -151,20 +171,33 @@ with st.sidebar:
                         f"<span class='note'>{ver}</span>", unsafe_allow_html=True)
         else:
             st.markdown(f"– **{NAMES[law]}** not loaded")
-    old_texts = outdated(have)
+    log = json.loads(CHECK_FILE.read_text()) if CHECK_FILE.exists() else {}
+    recent = [u for u in log.get("installed", [])
+              if u["on"] >= (datetime.date.today() - datetime.timedelta(days=7)).isoformat()]
+    if recent:
+        st.success("Installed automatically in the last 7 days: " + "; ".join(
+            f"{NAMES[u['law']]} ({u['lang'].upper()}) on {datetime.date.fromisoformat(u['on']):%d %b}"
+            for u in recent) + ". The versions are listed above.")
+    old_texts = bc.outdated(log.get("newest", {}))
     if old_texts:
-        st.warning("A newer version is available for: " + ", ".join(sorted({NAMES[l] for l, _, _ in old_texts})))
-        if st.button("Update now", type="primary"):
+        # Only shown when the automatic install did not work: no internet, or (as for the DSA and the
+        # Data Act in December 2026) the EU catalogue lists a consolidated version but serves no file for it.
+        by_law = {}
+        for law, lang in old_texts:
+            by_law.setdefault(law, []).append(lang.upper())
+        st.info("Listed by the EU but not yet downloadable: "
+                + ", ".join(f"{NAMES[l]} ({', '.join(sorted(ls))})" for l, ls in sorted(by_law.items()))
+                + ". The version shown above is used until then; the app tries again every day.")
+        if st.button("Try again now"):
             with st.spinner("Downloading the newest official texts…"):
-                for law, lang, _ in old_texts:
+                for law, lang in old_texts:
                     bc.update(law, lang)
-            st.cache_resource.clear()
             st.rerun()
-    if CHECK_FILE.exists():
-        st.caption(f"Checked for newer versions on {json.loads(CHECK_FILE.read_text())['checked']} "
-                   "(automatically, once a day).")
-    if st.button("Check for newer versions now"):
-        with st.spinner("Asking the EU Publications Office…"):
+    if log:
+        st.caption(f"Checked on {datetime.date.fromisoformat(log['checked']):%d %b %Y}. New versions of these "
+                   "laws are downloaded and installed automatically, once a day.")
+    if st.button("Check for new versions now"):
+        with st.spinner("Asking the EU Publications Office and installing any new versions…"):
             _check_catalogue()
         st.rerun()
     has_model = importlib.util.find_spec("sentence_transformers") is not None
@@ -190,8 +223,8 @@ with st.sidebar:
                         st.success(f"{r['articles']} articles loaded.")
                 except RuntimeError as e:
                     st.error(str(e))
-        st.caption("For a consolidated version (for example the AI Act after the 2026 amendments), save it from "
-                   "EUR-Lex and upload it here.")
+        st.caption("New consolidated versions are installed automatically. If that does not work (for example "
+                   "without internet access on this computer), save the text from EUR-Lex and upload it here.")
         up_c = st.file_uploader("Saved EUR-Lex page (HTML or text)", type=["html", "htm", "txt"])
         if up_c is not None:
             ver = st.text_input("Which version is it?", placeholder="e.g. consolidated text of 27 July 2026")

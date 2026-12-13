@@ -14,6 +14,8 @@
 
 **What may be missing.** Sentences that state a rule (an obligation, right, prohibition, deadline or sanction) without citing any article are matched against the official text, clause by clause, and the article to cite is suggested with a passage. Articles usually read with the ones cited are listed too.
 
+**Quotations.** When a text puts words of the law in quotation marks (at least eight words), the tool finds the article the sentence attributes them to and looks for the words in its official text, ignoring case, punctuation and the style of quotation marks. An ellipsis ("…", "[…]") means words were left out: the parts around it must appear in that order. The result is *quoted exactly*; *wording differs* (the article has a similar passage, often from an earlier version of the law, shown with the differences marked); *from another article* (the words are in a different article, which is suggested); or *not in the law*. A quotation with no article cited is only reported if it is found in the law, because it may quote someone else, such as a client or a court.
+
 **What you see.**
 - **OK**, **outdated number** (it matches the 2021 proposal's numbering), **wrong article**, **does not exist**, or **check manually**, with a "did you mean Article X?" suggestion.
 - A **version check**: "2 of 3 citations follow the 2021 proposal's numbering". In other words, which version of the law the AI is relying on.

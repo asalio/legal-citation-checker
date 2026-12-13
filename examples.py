@@ -26,6 +26,14 @@ EXAMPLES = {
         "elevado devem atribuir a supervisão humana a pessoas singulares com a competência necessária, nos termos do "
         "artigo 26.º do Regulamento da IA. As coimas aplicáveis estão previstas no artigo 71.º do Regulamento da IA. "
         "Nos termos do artigo 799.º do Código Civil, presume-se a culpa do devedor."),
+    "Quotes (AI Act)": (
+        "Under Article 50(1) of the AI Act, \u201cproviders shall ensure that AI systems intended to interact directly "
+        "with natural persons are designed and developed in such a way that the natural persons concerned are informed "
+        "that they are interacting with an AI system\u201d. As a deployer, the firm must also comply with Article 26, "
+        "which provides that \u201cdeployers shall assign human oversight to natural persons who have the necessary "
+        "competence and experience\u201d. Under Article 4, providers and deployers \u201cshall take measures to ensure, "
+        "to their best extent, a sufficient level of AI literacy of their staff\u201d. Article 14 states that "
+        "\u201chigh-risk AI systems shall be accompanied by instructions for use in an appropriate digital format\u201d."),
     "All correct": (
         "Article 50 requires providers to ensure that people know they are interacting with an AI system. Article 26 "
         "sets out the obligations of deployers of high-risk AI systems, including monitoring and keeping logs. "

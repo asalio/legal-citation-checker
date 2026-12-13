@@ -24,6 +24,7 @@ from references import extract_references as extract_general, auto_check
 from evaluate import score
 from examples import EXAMPLES
 from record import record_md, record_html, logo_b64, VERSION, COURSE
+from quotes import check_quotations, quote_edits, diff_html, LABEL as QLABEL
 
 HERE = Path(__file__).parent
 LOGO = HERE / "assets" / "course_logo.png"
@@ -319,6 +320,9 @@ with t_check:
         left_out = missing_articles(text, findings, ms, limit=4,
                                     exclude={(u["law"], u["article"]) for u in uncited})
         others = other_law_references(text)
+        quotes = check_quotations(text, ms, st.session_state.get("dflt"))
+        q_bad = [j for j, q in enumerate(quotes) if q.verdict != "QUOTED_EXACTLY"]
+        q_ok = [j for j, q in enumerate(quotes) if q.verdict == "QUOTED_EXACTLY"]
 
         st.markdown("<div class='kicker' style='margin-top:18px'>Step 2 · What the check found</div>",
                     unsafe_allow_html=True)
@@ -340,6 +344,11 @@ with t_check:
 <div><b style="color:var(--amber)">{len(unv)}</b><span>check by hand</span></div>
 <div><b style="color:var(--ok)">{len(ok)}</b><span>match the official text</span></div>
 <div><b style="color:var(--blue)">{len(uncited) + len(left_out)}</b><span>possibly missing</span></div></div>""", unsafe_allow_html=True)
+            if quotes:
+                colour = "var(--red)" if q_bad else "var(--ok)"
+                st.markdown(f"<p style='color:{colour};font-weight:600;margin:0 0 8px'>Quotations: {len(quotes)} "
+                            f"checked · {len(q_ok)} quoted exactly · {len(q_bad)} not word for word as in the law"
+                            "</p>", unsafe_allow_html=True)
             vp = version_profile(findings)
             if vp["drift"]:
                 st.warning(f"**Version drift.** This text partly relies on the 2021 draft of the AI Act. {vp['summary']}")
@@ -415,6 +424,52 @@ with t_check:
             st.caption("The sentence gives too little for an automatic verdict. Read the article and decide.")
             for i in unv:
                 card(i)
+        q_decisions = {}
+
+        def quote_card(j):
+            q = quotes[j]
+            colour = {"QUOTED_EXACTLY": "#1f7a4d", "WORDING_DIFFERS": "#9a6200"}.get(q.verdict, "#c4302b")
+            where = f"Article {q.cited_article}" if q.cited_article else "no article cited"
+            official = ""
+            if q.official:
+                official = (f"<div style='margin-top:6px'><b>Official text of Article {q.found_article}:</b></div>"
+                            f"<div class='quote qdiff'>{diff_html(q)}</div>")
+            st.markdown(f"""<div class="card" style="--c:{colour}">
+<div class="h"><span class="cit">“{html.escape(q.quote[:70])}{'…' if len(q.quote) > 70 else ''}”</span>
+<span class='pill' style='background:{colour}'>{QLABEL[q.verdict]}</span>
+<span class="law">{html.escape(NAMES.get(q.law, q.law))} · {where}</span></div>
+<blockquote>{html.escape(q.sentence)}</blockquote>
+<div>{html.escape(q.explanation)}</div>{official}</div>""", unsafe_allow_html=True)
+            c1, c2 = st.columns([3, 2])
+            with c1:
+                m = ms.get(q.law)
+                art = m.article(q.found_article) if m and q.found_article else None
+                if art:
+                    with st.expander(f"Read Article {q.found_article} – {art['title']}"):
+                        st.write(art["text"][:4000] + ("…" if len(art["text"]) > 4000 else ""))
+                        st.markdown(f"[Open the official text]({link(q.law, q.found_article)})")
+                if any(op != "equal" for op, _, _ in q.diff):
+                    st.caption("Struck through: in the quotation, not in the law. Underlined: in the law, not in "
+                               "the quotation.")
+            with c2:
+                opts = {"WORDING_DIFFERS": ["Use the official wording", "Keep as it is", "Unsure"],
+                        "FROM_ANOTHER_ARTICLE": [f"Cite Article {q.found_article} instead", "Keep as it is", "Unsure"],
+                        }.get(q.verdict, ["Confirmed", "Needs a change", "Unsure"])
+                d = st.radio("Your decision", opts, index=None, key=f"qdec{run}_{j}", horizontal=True)
+                note = st.text_input("Note", key=f"qnote{run}_{j}", label_visibility="collapsed",
+                                     placeholder="Note (optional)")
+                q_decisions[j] = (d or "Not reviewed", note)
+
+        if q_bad:
+            st.markdown(f"#### Quotations that are not word for word ({len(q_bad)})")
+            st.caption("Words put in quotation marks are compared with the official text of the article they are "
+                       "attributed to, word for word.")
+            for j in q_bad:
+                quote_card(j)
+        if q_ok:
+            with st.expander(f"Quotations found word for word ({len(q_ok)})", expanded=not q_bad and len(q_ok) <= 4):
+                for j in q_ok:
+                    quote_card(j)
         if uncited or left_out:
             st.markdown(f"#### What may be missing ({len(uncited) + len(left_out)})")
             st.caption("Rules the text states without citing an article, and articles it may have left out. "
@@ -450,13 +505,15 @@ with t_check:
                 st.caption("National codes, the ECHR and other laws are outside the tool. Check these yourself.")
                 for s in others[:40]:
                     st.markdown(f"- {s[:300]}")
-        if findings or uncited:
+        if findings or uncited or quotes:
 
             # ---------------- Step 3: corrected text + record ----------------
             st.markdown("<div class='kicker' style='margin-top:22px'>Step 3 · Corrected text and record</div>",
                         unsafe_allow_html=True)
             accepted = {i for i, (d, _) in decisions.items() if d == "Accept the fix"}
-            fixed, changes = apply_fixes(text, findings, accepted)
+            q_choice = {j: ("wording" if d.startswith("Use the official") else "citation")
+                        for j, (d, _) in q_decisions.items() if d.startswith(("Use the official", "Cite Article"))}
+            fixed, changes = apply_fixes(text, findings, accepted, extra=quote_edits(text, quotes, q_choice))
             r1, r2 = st.columns(2, gap="large")
             with r1:
                 st.markdown("**Corrected text**")
@@ -466,7 +523,8 @@ with t_check:
                     with st.expander("Preview"):
                         st.text(fixed[:6000])
                 else:
-                    st.caption("Accept a suggested fix above and the corrected text appears here.")
+                    st.caption("Accept a suggested fix, or choose the official wording for a quotation, and the "
+                               "corrected text appears here.")
             with r2:
                 st.markdown("**Verification record**")
                 m1, m2 = st.columns(2)
@@ -495,7 +553,11 @@ with t_check:
                     rows.append([number[i], f.raw, NAMES[f.law], V[f.verdict][0],
                                  f"Art. {f.suggestion}" if f.suggestion and f.verdict in ATTENTION else "",
                                  ai.get(i, {}).get("verdict", "-"), d, note])
-                md = record_md(meta, rows, uncited, changes, conclusion)
+                quote_rows = [[j + 1, q.quote[:120] + ("…" if len(q.quote) > 120 else ""),
+                               f"Art. {q.cited_article}" if q.cited_article else "-", QLABEL[q.verdict],
+                               f"Art. {q.found_article}" if q.found_article else "-", *q_decisions.get(j, ("Not reviewed", ""))]
+                              for j, q in enumerate(quotes)]
+                md = record_md(meta, rows, uncited, changes, conclusion, quote_rows)
                 d1, d2 = st.columns(2)
                 d1.download_button("Record (printable page)", record_html(md), "verification_record.html",
                                    mime="text/html", use_container_width=True)

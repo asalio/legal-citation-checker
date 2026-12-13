@@ -11,6 +11,7 @@ Checks whether the articles cited in a text drafted with AI match what the text 
 | Real work is in Word/PDF | **Upload PDF, Word (.docx, including footnotes) or text.** |
 | A list of problems, not a fix | **Accept a fix (or all of them) and download the corrected text.** The document is shown with every citation marked. |
 | Missing citations | **"What may be missing"**: sentences that state a rule (obligation, right, deadline, sanction) with no article, for any law, each with the article and passage to cite; plus articles usually read with the ones cited. |
+| Quotations not checked | **Quotation check**: words put in quotation marks are compared word for word with the official text of the article they are attributed to. Verdicts: quoted exactly, wording differs (the official wording is shown with the differences marked, and can replace the quotation), from another article (the right article is suggested), or not in the law. Ellipses ("…", "[…]") are allowed. |
 | Errors start with the question | **"Ask an AI the safe way"**: builds a Ground-Quote-Check prompt with the official text of the most relevant articles, in English or Portuguese, to paste into any assistant. |
 | Hard to find the right article | **"Find the right article"**: describe a rule, get the matching articles with the passage; or type a number and see its text and where it was in the 2021 proposal. |
 | Looks like a lab tool | Course identity (University of Lisbon · AI in Legal Practice and its Regulation): logo, blue `#3970ff`, plain-language verdicts. |
@@ -67,6 +68,7 @@ Enter an Anthropic API key in the app sidebar (or set `ANTHROPIC_API_KEY`). The 
 
 | File | What it is |
 |---|---|
+| `quotes.py` | Quotation check: quoted words against the official text, word for word |
 | `record.py` | The verification record (Markdown and printable page) |
 | `app.py` | Web app: check a document (upload or paste), fixes, what may be missing, record; find the right article; ask an AI the safe way; why check; research |
 | `laws.py` | The laws the tool knows (names in EN/PT, official numbers, links) and the laws it must skip |

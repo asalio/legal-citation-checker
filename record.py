@@ -18,7 +18,8 @@ def logo_b64() -> str:
     return base64.b64encode(LOGO.read_bytes()).decode() if LOGO.exists() else ""
 
 
-def record_md(meta: dict, rows: list, uncited: list, changes: list, conclusion: str) -> str:
+def record_md(meta: dict, rows: list, uncited: list, changes: list, conclusion: str,
+              quote_rows: list | None = None) -> str:
     lines = ["# Citation verification record", "",
              f"- **Matter:** {meta['matter'] or '-'}", f"- **Reviewer:** {meta['reviewer'] or '-'}",
              f"- **Date:** {meta['date']}", f"- **Document:** {meta['source']}",
@@ -30,6 +31,11 @@ def record_md(meta: dict, rows: list, uncited: list, changes: list, conclusion: 
              "|---|---|---|---|---|---|---|---|"]
     for r in rows:
         lines.append("| " + " | ".join(str(x).replace("|", "/") for x in r) + " |")
+    if quote_rows:
+        lines += ["", "## Quotations", "", "| # | Quotation | Cited | Tool | Found in | Human decision | Note |",
+                  "|---|---|---|---|---|---|---|"]
+        for r in quote_rows:
+            lines.append("| " + " | ".join(str(x).replace("|", "/") for x in r) + " |")
     if changes:
         lines += ["", "## Corrections applied", ""] + [f"- {c}" for c in changes]
     if uncited:
@@ -44,28 +50,33 @@ def record_md(meta: dict, rows: list, uncited: list, changes: list, conclusion: 
 
 
 def record_html(md: str) -> str:
-    body = []
+    body, in_table = [], False
     for line in md.splitlines():
+        if line.startswith("|---"):
+            continue
+        if line.startswith("| "):
+            if not in_table:
+                body.append("<table>")
+                in_table = True
+            cells = [html.escape(c.strip()) for c in line.strip("|").split("|")]
+            tag = "th" if line.startswith("| # ") else "td"
+            body.append("<tr>" + "".join(f"<{tag}>{c}</{tag}>" for c in cells) + "</tr>")
+            continue
+        if in_table:
+            body.append("</table>")
+            in_table = False
         if line.startswith("# "):
             body.append(f"<h1>{html.escape(line[2:])}</h1>")
         elif line.startswith("## "):
             body.append(f"<h2>{html.escape(line[3:])}</h2>")
-        elif line.startswith("|---"):
-            continue
-        elif line.startswith("| "):
-            cells = [html.escape(c.strip()) for c in line.strip("|").split("|")]
-            tag = "th" if line.startswith("| # ") else "td"
-            body.append("<tr>" + "".join(f"<{tag}>{c}</{tag}>" for c in cells) + "</tr>")
         elif line.startswith("- "):
             t = html.escape(line[2:]).replace("**", "")
             body.append(f"<p class='li'>{t}</p>")
         elif line.strip():
             body.append(f"<p>{html.escape(line).replace('_', '')}</p>")
+    if in_table:
+        body.append("</table>")
     joined = "\n".join(body)
-    joined = joined.replace("</h2>\n<tr>", "</h2>\n<table><tr>", 1) if "<tr>" in joined else joined
-    if "<table>" in joined:
-        i = joined.rfind("</tr>") + 5
-        joined = joined[:i] + "</table>" + joined[i:]
     logo = f"<img src='data:image/png;base64,{logo_b64()}' alt='' style='height:46px'>" if LOGO.exists() else ""
     return f"""<!doctype html><html><head><meta charset="utf-8"><title>Citation verification record</title>
 <style>body{{font:14px/1.5 -apple-system,Segoe UI,sans-serif;color:#060307;max-width:900px;margin:32px auto;padding:0 16px}}

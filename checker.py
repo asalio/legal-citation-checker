@@ -509,22 +509,28 @@ def check_text(text: str, matchers: dict | None = None, default_law: str | None 
     return out
 
 
-def apply_fixes(text: str, findings: list[Finding], accept: set[int] | None = None) -> tuple[str, list[str]]:
+def apply_fixes(text: str, findings: list[Finding], accept: set[int] | None = None,
+                extra: list[tuple[int, int, str, str]] | None = None) -> tuple[str, list[str]]:
     """Replace each wrong article number with the suggested one. accept: indexes of findings to apply
-    (default: every finding with a suggestion). Returns the corrected text and a list of the changes."""
+    (default: every finding with a suggestion). extra: other edits on the same text, as (start, end,
+    new text, description), e.g. quotations replaced with the official wording (quotes.quote_edits).
+    Returns the corrected text and a list of the changes."""
     edits = []
     for i, f in enumerate(findings):
         if f.suggestion and f.start >= 0 and (accept is None or i in accept) and \
-                f.verdict in ("OUTDATED", "MISMATCH", "NON_EXISTENT"):
-            edits.append((f.start, f.end, str(f.suggestion), f))
+                f.verdict in ("OUTDATED", "MISMATCH", "NON_EXISTENT") and text[f.start:f.end] == str(f.article):
+            edits.append((f.start, f.end, str(f.suggestion),
+                          f"{LAW_NAMES.get(f.law, f.law)}: Article {f.article} → Article {f.suggestion} "
+                          f"({f.suggestion_title})"))
+    edits += list(extra or [])
     edits.sort(key=lambda e: -e[0])
-    changes, done = [], set()
-    for s0, e0, new, f in edits:
-        if (s0, e0) in done or text[s0:e0] != str(f.article):
+    changes, last_start = [], len(text) + 1
+    for s0, e0, new, description in edits:   # from the end, so earlier positions stay valid
+        if e0 > last_start:                   # overlaps an edit already made: keep the first one
             continue
-        done.add((s0, e0))
         text = text[:s0] + new + text[e0:]
-        changes.append(f"{LAW_NAMES.get(f.law, f.law)}: Article {f.article} → Article {new} ({f.suggestion_title})")
+        last_start = s0
+        changes.append(description)
     return text, changes[::-1]
 
 

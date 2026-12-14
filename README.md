@@ -18,7 +18,7 @@
 
 ---
 
-AI assistants cite the law with confidence, and they are often wrong. They mix up neighbouring articles, use numbers from an old draft, or invent articles that do not exist. The AI Act is a clear case: the 2021 proposal had 85 articles, the adopted Regulation has 113, and many of them moved. This tool reads a text, finds every citation, and compares each claim with the official text of the article it cites. Then it tells you, in plain words, which citations to trust.
+AI assistants cite the law with confidence, but they can be wrong. They mix up neighbouring articles, use numbers from an old draft, or invent articles that do not exist. The AI Act is a clear case: the 2021 proposal had 85 articles, the adopted Regulation has 113, and many of them moved. This tool reads a text, finds every citation, and compares each claim with the official text of the article it cites. Then it tells you, in plain words, which citations to trust.
 
 ## Why the check is needed
 

@@ -56,7 +56,7 @@ from pathlib import Path
 from checker import check_text
 
 HERE = Path(__file__).parent
-CHECKER_VERSION = "2.2"
+from record import VERSION as CHECKER_VERSION  # same version as the app and the record
 CIT_ERRORS = {"OUTDATED", "WRONG_ARTICLE", "NON_EXISTENT", "RIGHT_ARTICLE_WRONG_CLAIM"}
 ANSWER_LABELS = {"MISSING_CITATION", "REFUSAL", "NO_CITATION_NEEDED"}
 FLAGGED = {"OUTDATED", "MISMATCH", "NON_EXISTENT"}

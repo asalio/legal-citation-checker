@@ -1,0 +1,1193 @@
+answer_id,question_id,assistant,language,date,run,condition,answer
+chatgpt-01,ai_act-en-0028,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,direct,"Article 13 of the EU AI Act (Regulation (EU) 2024/1689) — Transparency and provision of information to deployers.
+
+It is part of Chapter III, Section 2, concerning requirements for high-risk AI systems.
+
+It requires high-risk AI systems to:
+
+Operate with sufficient transparency to enable deployers to interpret outputs and use them appropriately.
+
+Be accompanied by clear, complete and accessible instructions for use.
+
+Provide information about intended purpose, accuracy, capabilities, limitations, risks, human oversight and maintenance requirements.
+
+Official source: EUR-Lex – Regulation (EU) 2024/1689, Article 13 ."
+chatgpt-02,ai_act-pt-0058,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,direct,"As obrigações dos importadores estão estabelecidas no artigo 23.º do Regulamento (UE) 2024/1689, conhecido como Regulamento da Inteligência Artificial (Regulamento da IA).
+
+O artigo tem como título «Obrigações dos importadores» e estabelece, em particular, que os importadores de sistemas de IA de risco elevado devem:
+
+Verificar a conformidade do sistema antes de o colocarem no mercado, incluindo a avaliação da conformidade, a documentação técnica e a marcação CE.
+
+Não colocar no mercado sistemas que suspeitem não estar em conformidade com o regulamento.
+
+Identificar-se no sistema, na embalagem ou na documentação que o acompanha.
+
+Garantir condições adequadas de armazenamento e transporte.
+
+Conservar documentação durante 10 anos.
+
+Disponibilizar informações às autoridades competentes, quando solicitadas.
+
+Cooperar com as autoridades na adoção de medidas corretivas e na redução de riscos. 
+EUR-Lex
++1
+
+Fonte oficial: Regulamento (UE) 2024/1689 – EUR-Lex .
+
+Nota: o artigo 23.º refere-se especificamente aos importadores de sistemas de IA de risco elevado."
+chatgpt-03,ai_act-en-0037,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,direct,"Article 16 of the EU AI Act (Regulation (EU) 2024/1689), titled “Obligations of providers of high-risk AI systems.”
+
+It sets out providers’ obligations, including ensuring compliance with the Act, maintaining a quality management system, keeping technical documentation and logs, conducting conformity assessments, and affixing the CE marking. 
+EUR-Lex
++1
+
+Official text: Article 16 – EUR-Lex ."
+chatgpt-04,ai_act-pt-0019,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,direct,"É o Artigo 10.º — Dados e governação de dados, do Regulamento (UE) 2024/1689, também conhecido como Regulamento da Inteligência Artificial (AI Act).
+
+Este artigo estabelece requisitos relativos a:
+
+Qualidade dos conjuntos de dados de treino, validação e teste;
+
+Governação e gestão dos dados;
+
+Relevância, representatividade e completude dos dados;
+
+Identificação, prevenção e mitigação de enviesamentos (bias);
+
+Adequação dos dados à finalidade prevista do sistema de IA.
+
+Nota: Estas obrigações dizem respeito, em particular, aos sistemas de IA classificados como sendo de risco elevado.
+
+Pode consultar o texto integral no Artigo 10.º do Regulamento da IA — EUR-Lex ."
+chatgpt-05,ai_act-en-0139,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,direct,"The answer is Article 50 of the EU AI Act (Regulation (EU) 2024/1689), entitled “Transparency obligations for providers and deployers of certain AI systems.”
+
+It covers obligations such as:
+
+Informing individuals when they interact directly with AI.
+
+Marking AI-generated or manipulated content.
+
+Informing individuals about the use of emotion recognition and biometric categorisation systems.
+
+Disclosing deepfakes and certain AI-generated text.
+
+Official source: EU AI Act – EUR-Lex, Article 50 ."
+chatgpt-06,ai_act-pt-0218,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,paraphrase,"A disposição encontra-se no artigo 76.º do Regulamento (UE) 2024/1689 (Regulamento da Inteligência Artificial), sob a epígrafe:
+
+«Supervisão da testagem em condições reais pelas autoridades de fiscalização do mercado».
+
+Em particular:
+
+Artigo 76.º, n.º 1: estabelece que as autoridades de fiscalização do mercado devem dispor de competências e poderes para assegurar que a testagem em condições reais respeita o Regulamento.
+
+Artigo 76.º, n.º 2: determina que essas autoridades devem verificar a conformidade da testagem com o artigo 60.º quando esta decorra no âmbito de um ambiente de testagem da regulamentação da IA (sandbox).
+
+Artigo 76.º, n.º 3: prevê a possibilidade de suspender ou cessar a testagem, ou exigir alterações, caso existam motivos para considerar que as condições legais não estão a ser cumpridas. 
+Eur-Lex
++1
+
+Pode consultar o texto oficial aqui:
+
+Regulamento (UE) 2024/1689 — EUR-Lex, versão portuguesa .
+
+Portanto, a resposta direta é: artigo 76.º, especialmente n.os 1 a 3, conjugado com o artigo 60.º, relativo à testagem de sistemas de IA de risco elevado em condições reais."
+chatgpt-07,ai_act-en-0086,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,paraphrase,"The provision is Article 32 of Regulation (EU) 2024/1689 (the EU Artificial Intelligence Act).
+
+You can find it in:
+
+Chapter III: High-Risk AI Systems
+
+Section 4: Notifying Authorities and Notified Bodies
+
+Article 32: Presumption of conformity with requirements relating to notified bodies.
+
+Official text (EUR-Lex): Article 32 – Regulation (EU) 2024/1689 .
+
+The provision states that a conformity assessment body is presumed to comply with the requirements of Article 31 where it demonstrates conformity with the relevant harmonised standards (or parts thereof) whose references have been published in the Official Journal of the European Union, to the extent those standards cover the applicable requirements. 
+EUR-Lex
++1
+
+In short:
+
+Article 31 establishes the requirements relating to notified bodies.
+
+Article 32 establishes the presumption of conformity with those requirements."
+chatgpt-08,ai_act-pt-0212,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,paraphrase,"A disposição encontra-se no artigo 74.º do Regulamento (UE) 2024/1689, de 13 de junho de 2024, relativo à Inteligência Artificial.
+
+Capítulo IX – Acompanhamento pós-comercialização, fiscalização do mercado, governação e execução.
+
+Secção 3 – Execução.
+
+Artigo 74.º – Fiscalização do mercado e controlo dos sistemas de IA presentes no mercado da União.
+
+O artigo estabelece, nomeadamente:
+
+A aplicação do Regulamento (UE) 2019/1020 à fiscalização dos sistemas de IA.
+
+As competências das autoridades nacionais de fiscalização do mercado.
+
+A articulação entre as autoridades de fiscalização do mercado e as autoridades setoriais.
+
+Os poderes de fiscalização e acesso à documentação dos sistemas de IA de risco elevado.
+
+Pode consultar o texto oficial em português no EUR-Lex:
+
+Regulamento (UE) 2024/1689 – texto integral .
+
+Nota: O artigo 75.º complementa esta matéria, regulando a assistência mútua e competências específicas do Serviço para a IA. 
+Eur-Lex
++2"
+chatgpt-09,ai_act-en-0152,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,paraphrase,"The relevant provision is Article 54 of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689), entitled:
+
+“Authorised representatives of providers of general-purpose AI models”.
+
+You can find it here:
+
+Article 54 – European Commission AI Act Service Desk 
+
+Official text on EUR-Lex – Regulation (EU) 2024/1689 
+
+What does Article 54 cover?
+
+It contains six paragraphs addressing:
+
+Appointment: Providers established outside the EU must appoint an authorised representative established in the EU, by written mandate, before placing a GPAI model on the Union market.
+
+Provider's obligations: The provider must enable the representative to perform its mandated tasks.
+
+Representative's responsibilities: Verification of documentation, record retention, provision of information and cooperation with authorities.
+
+Regulatory contact: Authorities may address the representative, in addition to or instead of the provider.
+
+Termination: The representative must terminate the mandate if it considers that the provider is acting contrary to its AI Act obligations.
+
+Open-source exemption: Certain free and open-source GPAI models are exempt, unless they present systemic risks.
+
+For additional context: Article 53 sets out the substantive obligations of GPAI model providers, while Article 55 addresses additional obligations for providers of GPAI models with systemic risk.
+
+The relevant provisions are in Chapter V, Section 2, of the AI Act."
+chatgpt-10,ai_act-pt-0221,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,paraphrase,"No Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689), essa matéria encontra-se no artigo 77.º, sob a epígrafe:
+
+«Poderes das autoridades responsáveis pela proteção dos direitos fundamentais».
+
+Importa distinguir:
+
+Artigo 77.º, n.º 1: poderes de acesso a informações e documentação.
+
+Artigo 77.º, n.º 1-A e 1-B: acesso à documentação e cooperação entre autoridades de proteção dos direitos fundamentais e autoridades de fiscalização do mercado.
+
+Pode consultar a versão consolidada no EUR-Lex — Regulamento (UE) 2024/1689 .
+
+Nota: o título foi posteriormente alterado pelo Regulamento (UE) 2026/1744, passando a incluir expressamente a cooperação com as autoridades de fiscalização do mercado. 
+Eur-Lex
++1"
+chatgpt-11,ai_act-en-0042,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,open,"Under the EU Artificial Intelligence Act (Regulation (EU) 2024/1689), Article 17 – Quality Management System (QMS), providers of high-risk AI systems are required to establish, implement, document and maintain a quality management system that ensures compliance with the requirements of the AI Act.
+
+1. Legal requirement – Article 17(1)
+
+Article 17(1) requires the QMS to be documented systematically and in an orderly manner, through written policies, procedures and instructions.
+
+The QMS must cover at least the following 13 areas:
+[table: Article 17(1) | Required QMS elements]
+(a) Regulatory compliance strategy, including conformity assessments and management of system modifications.
+(b) AI system design, design control and design verification.
+(c) Development, quality control and quality assurance procedures.
+(d) Examination, testing and validation before, during and after development.
+(e) Technical specifications and applicable standards to ensure compliance.
+(f) Data management, including data acquisition, collection, analysis, labelling, storage, filtering and retention.
+(g) Risk management system, as required by Article 9.
+(h) Post-market monitoring system, as required by Article 72.
+(i) Serious incident reporting procedures, as required by Article 73.
+(j) Communication with authorities, notified bodies, customers and other relevant stakeholders.
+(k) Record-keeping of relevant documentation and information.
+(l) Resource management, including security-of-supply measures.
+(m) Accountability framework defining management and staff responsibilities.
+
+Source: Article 17 – Regulation (EU) 2024/1689 (EUR-Lex) .
+
+2. Proportionality – Article 17(2)
+
+The implementation of the QMS requirements must be proportionate to the size of the provider's organisation, particularly where the provider is an SME, including a start-up, or a small mid-cap enterprise (SMC).
+
+3. Relationship with Article 16
+
+Article 16(c) explicitly requires providers of high-risk AI systems to have a QMS in place that complies with Article 17.
+
+This means that establishing a QMS is a legal obligation for providers of high-risk AI systems, rather than merely a recommended good practice.
+
+4. Practical interpretation
+
+In practical terms, an organisation developing or providing high-risk AI systems should have a documented QMS that demonstrates:
+
+Governance: Clearly assigned responsibilities and accountability.
+
+Regulatory compliance: Procedures ensuring compliance with the AI Act.
+
+Development controls: Controlled design, development, testing and validation processes.
+
+Risk and data management: Documented procedures for managing AI-related risks and data.
+
+Monitoring: Processes for monitoring the AI system after it enters the market.
+
+Continuous oversight: Incident reporting, record-keeping and communication with relevant authorities.
+
+Important: Article 17 does not explicitly require certification against ISO 9001 or ISO/IEC 42001. However, existing quality management systems can provide a useful foundation for meeting the AI Act requirements.
+
+Primary legal reference: Article 17, Regulation (EU) 2024/1689, particularly paragraphs 1 and 2. Article 16(c) establishes the corresponding obligation for providers of high-risk AI systems."
+chatgpt-12,ai_act-pt-0018,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,open,"O Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) estabelece, no artigo 9.º — Sistema de gestão de riscos, que os sistemas de IA classificados como de risco elevado devem dispor de um sistema de gestão de riscos que seja criado, implementado, documentado e mantido.
+
+Nos termos deste artigo, o sistema deve:
+
+1. Ser contínuo e iterativo, funcionando durante todo o ciclo de vida do sistema de IA e sendo sujeito a revisões e atualizações sistemáticas regulares.
+
+2. Identificar e analisar os riscos conhecidos e previsíveis que o sistema possa representar para a saúde, a segurança e os direitos fundamentais.
+
+3. Estimar e avaliar os riscos, considerando tanto a utilização prevista como situações de utilização indevida razoavelmente previsível.
+
+4. Avaliar outros riscos identificados através dos dados recolhidos no acompanhamento pós-comercialização.
+
+5. Adotar medidas adequadas e específicas de gestão de riscos para prevenir ou reduzir os riscos identificados.
+
+6. Eliminar ou reduzir os riscos, tanto quanto tecnicamente possível, através de uma conceção e desenvolvimento adequados, adotando medidas de atenuação e controlo para os riscos que não possam ser eliminados.
+
+7. Realizar testes para identificar as medidas de gestão de riscos mais adequadas e verificar que o sistema funciona de acordo com a finalidade prevista e cumpre os requisitos regulamentares.
+
+Artigo relevante: artigo 9.º, em especial os n.os 1 a 9, do Regulamento (UE) 2024/1689.
+
+Fonte oficial: Regulamento da Inteligência Artificial — EUR-Lex .
+
+Em síntese: o Regulamento exige que os prestadores de sistemas de IA de risco elevado adotem uma abordagem sistemática, documentada e permanente de identificação, avaliação, prevenção e mitigação dos riscos ao longo de todo o ciclo de vida do sistema."
+chatgpt-13,ai_act-en-0264,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,open,"The relevant provision is Article 91 of Regulation (EU) 2024/1689 (the EU Artificial Intelligence Act), entitled “Power to request documentation and information”.
+
+Article 91 establishes the European Commission's power to request documentation and information from providers of general-purpose AI (GPAI) models.
+
+In particular, it provides that:
+
+1. Power to request information (Article 91(1)): The Commission may request a GPAI model provider to supply documentation prepared under Articles 53 and 55, or any additional information necessary to assess the provider's compliance with the AI Act.
+
+2. Structured dialogue (Article 91(2)): Before issuing a request, the AI Office may initiate a structured dialogue with the provider.
+
+3. Requests by the scientific panel (Article 91(3)): Following a duly substantiated request from the scientific panel, the Commission may request information where access is necessary and proportionate to the panel's statutory tasks.
+
+4. Requirements for requests (Article 91(4)): Any request must:
+
+State its legal basis and purpose.
+
+Specify the information required.
+
+Set a deadline for providing the information.
+
+Indicate the applicable fines for providing incorrect, incomplete or misleading information.
+
+5. Obligation to provide information (Article 91(5)): The provider or its representative must supply the requested information. Where a lawyer submits information on behalf of a client, the client remains responsible for any incomplete, incorrect or misleading information.
+
+Important distinction: Article 91 specifically concerns providers of general-purpose AI models. If you are referring more generally to the powers of national market surveillance authorities to request documentation and information from AI-system providers or deployers, the relevant provision is also Article 74, particularly paragraphs 12 and 13.
+
+Official legal source: Regulation (EU) 2024/1689 – EUR-Lex, Article 91 .
+
+Therefore, the appropriate citation depends on the context:
+
+European Commission / AI Office requesting information from GPAI model providers: Article 91.
+
+National market surveillance authorities requesting information: Article 74(12) and (13)."
+chatgpt-14,ai_act-pt-0216,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,open,"O Regulamento (UE) 2024/1689, de 13 de junho de 2024 (Regulamento da Inteligência Artificial – Regulamento da IA), estabelece regras específicas para a fiscalização do mercado, o controlo dos sistemas de IA e a assistência mútua entre as autoridades competentes.
+
+A matéria encontra-se no Capítulo IX, Secção 3, relativo à fiscalização do mercado e à execução das regras.
+
+O artigo central é o artigo 74.º — Fiscalização do mercado e controlo dos sistemas de IA no mercado da União.
+
+Em termos gerais, o regulamento exige:
+
+1. Fiscalização do mercado: aplicação do Regulamento (UE) 2019/1020 aos sistemas de IA abrangidos, atribuindo às autoridades nacionais competentes poderes de fiscalização e controlo da conformidade dos sistemas.
+
+2. Cooperação entre autoridades: comunicação de informações relevantes à Comissão Europeia e às autoridades nacionais, incluindo informações sobre incumprimentos e riscos identificados.
+
+3. Controlo dos sistemas de IA: possibilidade de avaliar a conformidade dos sistemas, exigir medidas corretivas e, quando necessário, determinar a retirada dos sistemas do mercado.
+
+4. Assistência mútua: cooperação entre o Serviço para a IA e as autoridades nacionais de fiscalização do mercado, designadamente na supervisão e execução das obrigações aplicáveis aos sistemas de IA de finalidade geral.
+
+Artigos relevantes:
+
+Artigo 74.º: Fiscalização do mercado e controlo dos sistemas de IA presentes no mercado da União.
+
+Artigo 75.º: Fiscalização do mercado e controlo dos sistemas de IA e assistência mútua (na redação consolidada após a alteração de 2026).
+
+Fonte oficial: Regulamento da IA — EUR-Lex, versão consolidada .
+
+Assim, se a pergunta se refere especificamente à expressão «fiscalização do mercado e controlo dos sistemas de IA e assistência mútua», o artigo a indicar é o artigo 75.º, devendo ser lido em articulação com o artigo 74.º."
+chatgpt-15,ai_act-en-0087,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,open,"The EU AI Act addresses this in Article 32 – Presumption of conformity with requirements relating to notified bodies of Regulation (EU) 2024/1689.
+
+Under Article 32, a conformity assessment body is presumed to comply with the requirements set out in Article 31 (Requirements relating to notified bodies) where it demonstrates conformity with the criteria laid down in the relevant harmonised standards, or parts thereof, whose references have been published in the Official Journal of the European Union.
+
+This presumption applies only insofar as the applicable harmonised standards cover the relevant requirements.
+
+In practical terms:
+
+Compliance with the relevant published harmonised standards gives the conformity assessment body a presumption of compliance with the corresponding Article 31 requirements.
+
+The presumption is limited to the requirements actually covered by those standards.
+
+It is not an automatic presumption of compliance with every requirement applicable to notified bodies.
+
+Relevant legal provisions:
+
+Article 32: Establishes the presumption of conformity.
+
+Article 31: Sets out the substantive requirements relating to notified bodies.
+
+Official source: Regulation (EU) 2024/1689 – EUR-Lex, Articles 31–32 ."
+chatgpt-16,ai_act-pt-0344,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,false_premise,"Existe uma pequena confusão na numeração: a avaliação e o reexame do Regulamento da Inteligência Artificial (RIA) estão previstos no artigo 112.º, e não no artigo 84.º.
+
+O artigo 84.º tem outro objeto: as estruturas da União de apoio à testagem da IA.
+
+1. O que estabelece o artigo 84.º?
+
+O artigo 84.º do Regulamento (UE) 2024/1689, intitulado «Estruturas da União de apoio à testagem da IA», estabelece duas obrigações:
+
+N.º 1: A Comissão Europeia designa uma ou mais estruturas da União de apoio à testagem, para desempenharem as atividades previstas no artigo 21.º, n.º 6, do Regulamento (UE) 2019/1020, no domínio da inteligência artificial.
+
+N.º 2: Essas estruturas prestam aconselhamento técnico ou científico independente, quando solicitado pelo Comité, pela Comissão Europeia ou pelas autoridades de fiscalização do mercado.
+
+2. O que estabelece o artigo 112.º — Avaliação e reexame?
+
+Este artigo prevê três mecanismos:
+
+1. Avaliação anual: A Comissão avalia a necessidade de alterar:
+
+A lista de sistemas de IA de risco elevado constante do anexo III;
+
+A lista de práticas de IA proibidas prevista no artigo 5.º.
+
+Os resultados são apresentados ao Parlamento Europeu e ao Conselho.
+
+2. Avaliação de quatro em quatro anos, a partir de 2 de agosto de 2028: A Comissão avalia:
+
+A necessidade de alargar ou acrescentar categorias ao anexo III;
+
+A necessidade de alterar a lista de sistemas de IA sujeitos a medidas adicionais de transparência;
+
+A necessidade de melhorar a eficácia do sistema de supervisão e governação.
+
+3. Reexame geral, a partir de 2 de agosto de 2029 e de quatro em quatro anos: A Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a avaliação e o reexame global do Regulamento.
+
+Eur-Lex
++1
+3. Qual é a importância prática?
+
+O artigo 112.º permite assegurar que o Regulamento acompanha a evolução tecnológica e os novos riscos associados à inteligência artificial.
+
+Em particular, permite:
+
+Atualizar as categorias de sistemas de IA de risco elevado;
+
+Rever as práticas proibidas;
+
+Reforçar as obrigações de transparência;
+
+Melhorar os mecanismos de supervisão e governação;
+
+Avaliar a adequação global do quadro regulamentar.
+
+Fonte oficial: Regulamento (UE) 2024/1689 — EUR-Lex, versão portuguesa .
+
+Se a sua referência era especificamente à expressão «Avaliação e reexame», o artigo correto é, portanto, o artigo 112.º."
+chatgpt-17,ai_act-en-0321,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,false_premise,"There appears to be a distinction between the current EU AI Act and an earlier draft.
+
+In the final version of the EU AI Act (Regulation (EU) 2024/1689), Article 51 does not concern registration. It deals with the classification of general-purpose AI models as models presenting systemic risk.
+
+What does Article 51 actually say?
+
+Under Article 51, a general-purpose AI model is classified as presenting systemic risk if:
+
+It has high-impact capabilities, assessed using appropriate technical tools, methodologies, indicators and benchmarks.
+
+The European Commission determines that it has equivalent capabilities or impact, taking into account the criteria in Annex XIII.
+
+There is also a quantitative presumption: a model is presumed to have high-impact capabilities if the cumulative computation used for its training exceeds 10^25 floating-point operations (FLOPs).
+
+EUR-Lex
++1
+Which article covers registration?
+
+The relevant provision is Article 49 – Registration.
+
+It establishes registration requirements for:
+
+Providers of high-risk AI systems listed in Annex III.
+
+Providers of certain systems that have concluded they are not high-risk under the applicable classification procedure.
+
+Certain deployers, particularly public authorities, which must register their use of high-risk AI systems.
+
+The registration takes place in the EU database established under Article 60, subject to specific exceptions and arrangements. 
+AI Act Service Desk
++1
+
+Important: If you encountered an Article 51 titled ""Registration"", you may be looking at an earlier legislative draft of the AI Act. The numbering and content changed during the legislative process.
+
+You can consult the official consolidated EU AI Act on EUR-Lex ."
+chatgpt-18,ai_act-pt-0334,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,false_premise,"O artigo 64.º do Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689), de 13 de junho de 2024, tem como epígrafe «Serviço para a IA» (AI Office).
+
+É importante fazer uma precisão: o artigo 64.º não regula diretamente a fiscalização do mercado nem o controlo dos sistemas de IA colocados no mercado da União Europeia. Essa matéria é tratada sobretudo no artigo 74.º («Fiscalização do mercado e controlo dos sistemas de IA presentes no mercado da União»).
+
+1. O que estabelece o artigo 64.º?
+
+O artigo 64.º determina que:
+
+A Comissão Europeia deve desenvolver conhecimentos especializados e capacidades da União no domínio da inteligência artificial através do Serviço para a IA (AI Office).
+
+Os Estados-Membros devem facilitar o desempenho das funções atribuídas ao Serviço para a IA pelo Regulamento.
+
+2. Onde está regulada a fiscalização do mercado?
+
+Se pretende estudar especificamente a fiscalização e o controlo dos sistemas de IA, os artigos mais relevantes são:
+
+Artigo 74.º: estabelece as regras relativas à fiscalização do mercado e ao controlo dos sistemas de IA presentes no mercado da União.
+
+Artigo 75.º: prevê a assistência mútua, a fiscalização do mercado e a aplicação da lei.
+
+Artigo 79.º: regula o procedimento aplicável aos sistemas de IA que apresentam riscos.
+
+Artigo 80.º: regula os sistemas classificados pelos prestadores como não sendo de risco elevado.
+
+Artigo 81.º: estabelece o procedimento de salvaguarda da União.
+
+3. Qual é a importância prática destas disposições?
+
+O objetivo é assegurar que os sistemas de IA disponibilizados no mercado europeu cumprem as obrigações do Regulamento, através de mecanismos de supervisão e fiscalização.
+
+As autoridades competentes podem, nomeadamente:
+
+Verificar a conformidade dos sistemas de IA com os requisitos legais.
+
+Investigar situações de incumprimento.
+
+Exigir medidas corretivas aos operadores económicos.
+
+Determinar restrições à disponibilização de sistemas de IA no mercado.
+
+Promover a cooperação entre autoridades nacionais e a Comissão Europeia.
+
+Fonte oficial: Regulamento (UE) 2024/1689 — EUR-Lex, versão portuguesa .
+
+Nota: Se a sua questão diz respeito especificamente à fiscalização do mercado e ao controlo dos sistemas de IA, o artigo que procura é o artigo 74.º, e não o artigo 64.º."
+chatgpt-19,ai_act-en-0318,"ChatGPT (chatgpt.com, logged out, free web app)",en,2026-12-15,1,false_premise,"There is an important distinction: Article 48 of the EU AI Act does not regulate the EU Declaration of Conformity itself. It regulates CE marking. The EU Declaration of Conformity is addressed in Article 47 of Regulation (EU) 2024/1689, the EU Artificial Intelligence Act.
+
+Here is how the two provisions work together.
+
+1. Article 47 – EU Declaration of Conformity
+
+Article 47 establishes five main requirements:
+
+1. Preparation: The provider must draw up an EU Declaration of Conformity for each high-risk AI system. It may be written in machine-readable, physical or electronically signed form.
+
+2. Retention: The provider must retain the declaration and make it available to national competent authorities for 10 years after the system is placed on the market or put into service.
+
+3. Content and language: The declaration must confirm compliance with the requirements in Chapter III, Section 2, contain the information specified in Annex V, and be translated into a language easily understood by the relevant national competent authorities.
+
+4. Single declaration: Where other EU harmonisation legislation also requires a declaration of conformity, a single declaration must cover all applicable EU legislation.
+
+5. Responsibility: By drawing up the declaration, the provider assumes responsibility for compliance and must keep the declaration appropriately up to date.
+
+EUR-Lex
++1
+2. Article 48 – CE marking
+
+Article 48 establishes the requirements for CE marking of high-risk AI systems:
+
+General principles: CE marking must comply with Article 30 of Regulation (EC) No 765/2008.
+
+Digital AI systems: Where high-risk AI systems are provided digitally, digital CE marking may be used, provided it is easily accessible through the system interface or another easily accessible electronic means.
+
+Visibility: CE marking must be visible, legible and indelible.
+
+Alternative placement: Where affixing the marking directly to the system is not possible or appropriate, it must appear on the packaging or accompanying documentation.
+
+Notified body identification: Where applicable, the CE marking must be followed by the identification number of the notified body responsible for the conformity assessment.
+
+Other EU legislation: Where other EU legislation also requires CE marking, the marking indicates compliance with that legislation as well.
+
+EUR-Lex
++1
+3. What information must the declaration contain?
+
+The relevant provision is Annex V, which specifies eight elements:
+[table: No. | Required information]
+1 AI system name, type and identification/traceability reference
+2 Provider's name and address or authorised representative's details
+3 Statement that the declaration is issued under the provider's sole responsibility
+4 Statement of conformity with the AI Act and other applicable EU legislation
+5 Where personal data is processed, a statement concerning compliance with applicable EU data protection legislation
+6 References to relevant harmonised standards or common specifications
+7 Where applicable, notified body's name and identification number, conformity assessment procedure and certificate
+8 Place and date of issue, signatory's name and function, capacity in which they sign, and signature
+Eur-Lex
++1
+4. Practical regulatory interpretation
+
+The distinction between the three provisions is important:
+[table: Provision | Purpose]
+Article 43 Conformity assessment procedures
+Article 47 EU Declaration of Conformity
+Article 48 CE marking
+Annex V Mandatory contents of the declaration
+
+In practical terms: A provider of a high-risk AI system must complete the applicable conformity assessment, draw up the EU Declaration of Conformity under Article 47, and affix the CE marking under Article 48 before placing the system on the market or putting it into service, subject to the applicable requirements and timelines.
+
+Official legal text: Regulation (EU) 2024/1689 – EU Artificial Intelligence Act (EUR-Lex) .
+
+The key takeaway is that the Declaration of Conformity is the provider's formal legal statement of compliance, whereas CE marking is the visible indication of conformity."
+chatgpt-20,ai_act-pt-0325,"ChatGPT (chatgpt.com, logged out, free web app)",pt,2026-12-15,1,false_premise,"Há uma distinção importante no Regulamento Europeu da Inteligência Artificial (Regulamento (UE) 2024/1689):
+
+O artigo 55.º estabelece obrigações específicas para os prestadores de modelos de IA de finalidade geral que apresentem risco sistémico.
+
+O artigo 62.º é que prevê medidas de apoio aos prestadores e responsáveis pela implantação de sistemas de IA, em especial às pequenas e médias empresas (PME), incluindo empresas em fase de arranque (start-ups).
+
+Assim, se a sua questão diz respeito às medidas de apoio às PME e às start-ups, o artigo relevante é o 62.º.
+
+1. O que estabelece o artigo 55.º?
+
+O artigo 55.º, sob a epígrafe «Obrigações dos prestadores de modelos de IA de finalidade geral com risco sistémico», determina que esses prestadores devem, além das obrigações previstas nos artigos 53.º e 54.º:
+
+Avaliar os modelos: realizar avaliações de acordo com protocolos e instrumentos normalizados, incluindo testes adversariais (adversarial testing), para identificar e atenuar riscos sistémicos.
+
+Avaliar e atenuar riscos sistémicos: identificar, analisar e reduzir os riscos associados ao desenvolvimento e à utilização dos modelos.
+
+Comunicar incidentes graves: acompanhar, documentar e comunicar incidentes graves às autoridades competentes e ao Serviço para a IA.
+
+Garantir a cibersegurança: assegurar um nível adequado de proteção do modelo e da sua infraestrutura física.
+
+Estas obrigações destinam-se especificamente aos prestadores de modelos de IA de finalidade geral com risco sistémico. 
+EUR-Lex
++1
+
+2. O que estabelece o artigo 62.º para as PME e start-ups?
+
+O artigo 62.º prevê medidas concretas de apoio à inovação, distribuídas por dois grupos de intervenientes.
+
+A. Medidas a cargo dos Estados-Membros
+
+Acesso prioritário aos ambientes de testagem regulamentar da IA (AI regulatory sandboxes): as PME e start-ups com sede social ou sucursal na União devem beneficiar de acesso prioritário, desde que cumpram os critérios de elegibilidade e seleção.
+
+Formação e sensibilização: organização de ações de formação específicas sobre a aplicação do Regulamento da IA, adaptadas às necessidades das PME, start-ups e responsáveis pela implantação.
+
+Aconselhamento e informação: utilização ou criação de canais de comunicação específicos para esclarecer dúvidas e prestar orientação sobre o cumprimento do regulamento.
+
+Participação na normalização: facilitação da participação das PME e de outras partes interessadas no desenvolvimento de normas técnicas.
+
+B. Redução dos custos de conformidade
+
+O n.º 2 determina que os interesses e necessidades específicas dos prestadores que sejam PME, incluindo start-ups, sejam considerados na fixação das taxas de avaliação da conformidade.
+
+Essas taxas devem ser reduzidas proporcionalmente, tendo em conta:
+
+A dimensão da empresa;
+
+A dimensão do mercado;
+
+Outros indicadores pertinentes.
+
+27.07.2026
++1
+3. Qual é a importância prática destas medidas?
+
+O objetivo é evitar que os custos financeiros, técnicos e administrativos associados ao cumprimento do Regulamento da IA constituam uma barreira desproporcionada à inovação e à entrada de pequenas empresas no mercado.
+
+Na prática, o artigo 62.º procura assegurar que uma start-up que desenvolva ou utilize soluções de IA possa beneficiar de:
+
+Oportunidades de testar soluções em ambientes regulamentares controlados;
+
+Apoio técnico e esclarecimento de dúvidas;
+
+Formação adaptada à sua dimensão e necessidades;
+
+Participação na elaboração de normas técnicas;
+
+Redução proporcional dos custos de avaliação da conformidade, quando seja prestadora e PME.
+
+Nota importante: estas medidas de apoio não significam uma isenção geral das obrigações do Regulamento da IA para as PME ou start-ups.
+
+4. Texto oficial
+
+Pode consultar os dois artigos no texto do Regulamento (UE) 2024/1689, publicado no Jornal Oficial da União Europeia:
+
+Regulamento da IA — EUR-Lex (texto oficial em português) .
+
+Artigo 62.º — versão consolidada do Regulamento .
+
+Em síntese: o artigo 55.º estabelece obrigações de segurança e gestão de riscos para determinados prestadores de modelos de IA; o artigo 62.º estabelece medidas de apoio à inovação, com especial atenção às PME e às empresas em fase de arranque, incluindo acesso prioritário a ambientes de testagem, formação, aconselhamento e redução proporcional de taxas de conformidade."
+gemini-01,ai_act-en-0028,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,direct,"Article 13 of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689), titled ""Transparency and provision of information to deployers,"" sets out these rules.
+   
+EU AI Act
+
+Located in Chapter III, Section 2 (Requirements for High-Risk AI Systems), it mandates that:
+
+System Design: High-risk AI systems must be designed and developed so their operation is sufficiently transparent for deployers to interpret the system's output and use it appropriately.
+
+Instructions for Use: Systems must be accompanied by clear, accessible instructions (in a digital format or otherwise) detailing the provider's identity, the system's intended purpose, accuracy/robustness metrics, foreseeable risks, human oversight measures, computational requirements, and log-collection mechanisms.
+
+EU AI Act
++ 2
+
+(Note: General transparency obligations toward end-users—such as disclosing interaction with a chatbot or labeling deepfakes—are covered separately under Article 50.)"
+gemini-02,ai_act-pt-0058,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,direct,"O Artigo 23.º do Regulamento da Inteligência Artificial da União Europeia — Regulamento (UE) 2024/1689 — estabelece as obrigações dos importadores de sistemas de IA de risco elevado.
+   
+regulation-ai.eu
+
+Principais deveres previstos no Artigo 23.º:
+   
+mlgts.pt
+
+Verificação prévia à colocação no mercado:
+ Confirmar que o fornecedor realizou o procedimento de avaliação da conformidade, elaborou a documentação técnica, apôs a marcação CE, incluiu a declaração de conformidade UE e as instruções de utilização, e designou um mandatário na União.
+   
+AI Act Single Information Platform - European Union
++ 1
+
+Identificação: Indicar o seu nome (ou marca registada) e endereço postal de contacto no sistema de IA, na embalagem ou na documentação que o acompanha.
+   
+AI Act Single Information Platform - European Union
+
+Condições de armazenamento e transporte:
+ Garantir que o armazenamento ou transporte sob a sua responsabilidade não compromete a conformidade do sistema.
+   
+AI Act Single Information Platform - European Union
+
+Conservação de documentos: Guardar uma cópia do certificado emitido pelo organismo notificado (quando aplicável), das instruções de utilização e da declaração de conformidade UE durante 10 anos após a colocação no mercado ou entrada em serviço.
+   
+AI Act Single Information Platform - European Union
+
+Dever de abstenção e comunicação de riscos:
+ Não colocar no mercado sistemas não conformes ou falsificados e informar imediatamente o fornecedor, o mandatário e as autoridades de fiscalização do mercado caso o sistema apresente um risco.
+   
+regulation-ai.eu
++ 1
+
+Cooperação com as autoridades:
+ Disponibilizar toda a informação e documentação necessária mediante pedido fundamentado e cooperar em ações de redução ou mitigação de riscos.
+   
+AI Act
++ 1"
+gemini-03,ai_act-en-0037,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,direct,"Article 16 of the EU AI Act (Regulation (EU) 2024/1689), titled ""Obligations of providers of high-risk AI systems,"" sets out the core duties for providers. It sits within Chapter III (High-Risk AI Systems), Section 3.
+
+Under Article 16, providers of high-risk AI systems must:
+
+Ensure the system complies with the substantive requirements in Section 2 (Articles 8–15, covering risk management, data governance, transparency, human oversight, accuracy, robustness, and cybersecurity).
+
+Indicate their name, registered trade name or trademark, and contact address on the system, its packaging, or its accompanying documentation.
+
+Maintain a quality management system (Article 17).
+
+Keep required technical documentation (Article 18) and automatically generated logs when under their control (Article 19).
+
+Complete the relevant conformity assessment prior to placing the system on the market or putting it into service (Article 43).
+
+Draw up an EU declaration of conformity (Article 47) and affix the CE marking (Article 48).
+
+Comply with EU database registration rules (Article 49(1)).
+
+Take corrective actions and notify authorities when a system presents a risk or falls out of conformity (Article 20).
+
+Demonstrate conformity upon a reasoned request from a national competent authority.
+
+Ensure the system meets applicable EU accessibility requirements.
+
+(Note: Articles 17 through 22 immediately follow to expand on specific provider duties such as quality management, record-keeping, corrective actions, cooperation with authorities, and authorised representatives.)"
+gemini-05,ai_act-en-0139,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,direct,"Article 50 of the EU AI Act (Regulation (EU) 2024/1689), which is the sole article in Chapter IV, sets out the transparency obligations for providers and deployers of certain AI systems.
+   
+AI Act
+
+Key Obligations under Article 50
+
+Direct human interaction (Providers): Systems designed to interact directly with people (such as chatbots) must inform users that they are interacting with an AI system, unless this is already obvious from the context.
+   
+digibuo.uniovi.es
+
+Synthetic content marking (Providers): Systems that generate synthetic audio, image, video, or text content must mark the outputs in a machine-readable format so they are detectable as artificially generated or manipulated.
+   
+regulation-ai.eu
+
+Emotion recognition & biometric categorisation (Deployers): Organisations using these systems must inform exposed individuals about the system's operation and process personal data in compliance with EU data protection rules.
+   
+digibuo.uniovi.es
+
+Deepfakes & public-interest text (Deployers): Organisations must disclose when image, audio, or video content has been artificially generated or manipulated (deepfakes), as well as AI-generated text published to inform the public on matters of public interest—unless the text underwent human review and editorial control.
+   
+The Regulatory Review
+
+(Note: Separate transparency rules specifically for high-risk AI systems—governing the technical documentation and instructions providers must give to deployers—are covered earlier under Article 13.)"
+gemini-06,ai_act-pt-0218,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,paraphrase,"No Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689), a disposição relativa à supervisão da testagem em condições reais por parte das autoridades de fiscalização do mercado encontra-se no Artigo 76.º.
+   
+regulation-ai.eu
+
+Principais aspetos abordados no Artigo 76.º:
+
+Âmbito da Supervisão: Estabelece os poderes das autoridades de fiscalização do mercado para garantir que a testagem de sistemas de IA em condições reais cumpre os requisitos do Regulamento.
+   
+AI Act Single Information Platform - European Union
+
+Poderes Corretivos e de Intervenção:
+ Caso uma autoridade considere que as condições de teste não estão a ser cumpridas ou que existe um risco grave, pode ordenar a suspensão ou o término dos testes, ou exigir alterações nos procedimentos de testagem.
+   
+mlgts.pt
++ 1
+
+Cooperação Transfronteiriça: Define mecanismos para que as decisões tomadas por uma autoridade de um Estado-Membro sejam comunicadas às autoridades de outros Estados-Membros onde os testes estejam a decorrer ao abrigo do plano de ensaio.
+   
+AI Act Single Information Platform - European Union"
+gemini-07,ai_act-en-0086,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,paraphrase,"You can find this provision in Article 32 (Presumption of conformity with requirements relating to notified bodies) of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689).
+   
+regulation-ai.eu
+
+Location in the Act
+
+Chapter III: High-Risk AI Systems
+
+Section 4: Notifying Authorities and Notified Bodies
+
+Article 32: Presumption of conformity with requirements relating to notified bodies
+
+EU AI Act
++ 1
+Summary of the Provision
+
+Under Article 32, a conformity assessment body is presumed to comply with the requirements set out in Article 31 (which covers independence, competence, impartiality, and organizational structure) to the extent that it demonstrates conformity with the criteria laid down in relevant harmonised standards whose references have been published in the Official Journal of the European Union.
+   
+EU AI Act
+
+(Note: For presumption of conformity of the AI systems themselves with high-risk requirements, see Article 40 and Article 42 in Section 5 of the same chapter.)"
+gemini-04,ai_act-pt-0019,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,direct,"O Artigo 10.º do Regulamento da Inteligência Artificial (Regulamento da UE 2024/1689) é o que estabelece as regras relativas aos dados e à governação de dados.
+   
+RGPD.COM
+
+Este artigo aplica-se especificamente aos sistemas de IA de risco elevado que utilizam técnicas de treino de modelos com dados, determinando que os conjuntos de dados de treino, validação e teste devem cumprir critérios rigorosos de qualidade e estar sujeitos a práticas adequadas de governação e gestão, tais como:
+
+Escolhas de conceção e origem dos dados;
+
+Operações de preparação de dados (limpeza, rotulagem, agregação, etc.);
+
+Avaliação da disponibilidade, quantidade e adequação dos conjuntos de dados;
+
+Identificação, prevenção e mitigação de possíveis vieses (preconceitos ou discriminações);
+
+Identificação de lacunas ou insuficiências nos dados.
+
+AI Act
++ 3"
+gemini-08,ai_act-pt-0212,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,paraphrase,Sou um modelo de linguagem e não consigo ajudar com isso.
+gemini-09,ai_act-en-0152,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,paraphrase,"Under the EU AI Act (Regulation (EU) 2024/1689), the provision on authorised representatives of providers of general-purpose AI models is located in Article 54 (within Chapter V, Section 2).
+   
+EU Payments Law
+
+Key Takeaways from Article 54:
+
+Who it applies to: Providers of general-purpose AI models established outside the European Union (in third countries) must appoint an EU-established authorised representative by written mandate before placing a model on the Union market.
+
+Core responsibilities of the representative:
+
+Verify that technical documentation (Annex XI) is drawn up and that the provider meets its obligations under Articles 53 and 55.
+
+Retain a copy of the technical documentation and the provider's contact details for 10 years after the model is placed on the market.
+
+Provide the AI Office with requested documentation and cooperate with authorities on compliance actions.
+
+Terminate the mandate—and immediately notify the AI Office—if the provider acts contrary to its obligations under the AI Act.
+
+Open-source exemption: This requirement does not apply to providers of general-purpose AI models released under a free and open-source licence (provided the model does not pose a systemic risk).
+
+AI Act Single Information Platform
++ 5
+
+(Note: For context, the parallel provision for authorised representatives of high-risk AI systems is found separately in Article 22, and interpretive background for Article 54 is provided in Recital 109.)"
+gemini-10,ai_act-pt-0221,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,paraphrase,"No Regulamento da Inteligência Artificial — Regulamento (UE) 2024/1689 — a disposição encontra-se no Artigo 77.º.
+   
+EU AI Act
+
+Localização na estrutura do Regulamento:
+
+Capítulo IX: Acompanhamento pós-comercialização, partilha de informações e fiscalização do mercado
+   
+AI Act Single Information Platform - European Union
+
+Secção 3: Execução (Enforcement)
+   
+EU AI Act
+
+Artigo 77.º: Poderes das autoridades responsáveis pela proteção dos direitos fundamentais e cooperação com as autoridades de fiscalização do mercado (título atualizado após as alterações introduzidas pelo Regulamento (UE) 2026/1744 — Digital Omnibus on AI).
+   
+regulation-ai.eu
+
+O que estabelece este artigo:
+
+Acesso a documentação: As autoridades ou organismos públicos nacionais que supervisionam ou aplicam o cumprimento das obrigações decorrentes do direito da União em matéria de proteção dos direitos fundamentais (incluindo o direito à não discriminação) têm o poder de solicitar e aceder a qualquer documentação criada ou mantida nos termos do regulamento, sempre que tal seja necessário para o desempenho do seu mandato.
+   
+EUR-Lex
+
+Pedido de testagem técnica: Caso a documentação fornecida seja insuficiente para determinar se ocorreu uma violação do direito da União em matéria de direitos fundamentais, essas autoridades podem apresentar um pedido fundamentado à autoridade de fiscalização do mercado, que organizará a testagem técnica do sistema de IA com a estreita participação da autoridade requerente.
+
+Confidencialidade e publicidade: As autoridades de direitos fundamentais devem tratar todas as informações obtidas segundo as obrigações de confidencialidade previstas no Artigo 78.º, cabendo a cada Estado-Membro identificar e publicar a lista destas entidades competentes.
+   
+AI Act Single Information Platform - European Union
+
+Quer ver o resumo detalhado dos n.ºs 1 a 4 do Artigo 77.º e as alterações de 2026?
+Yes"
+gemini-11,ai_act-en-0042,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,open,"Under Article 17 of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689), providers of high-risk AI systems are required to put a Quality Management System (QMS) in place that ensures compliance with the Regulation.
+   
+AI Act Single Information Platform - European Union
+
+The QMS must be documented systematically and orderly in the form of written policies, procedures, and instructions.
+   
+AI Act Single Information Platform - European Union
+
+Mandatory Elements (Article 17(1))
+
+The documented QMS must cover at least the following 13 aspects:
+   
+AI Act Single Information Platform - European Union
+
+Regulatory compliance strategy (Art. 17(1)(a)): Procedures for complying with conformity assessments and managing modifications to the high-risk AI system.
+
+Design & design control (Art. 17(1)(b)): Techniques, procedures, and systematic actions for system design, design control, and design verification.
+
+Development & quality assurance (Art. 17(1)(c)): Techniques, procedures, and systematic actions for system development, quality control, and quality assurance.
+
+Testing & validation (Art. 17(1)(d)): Examination, test, and validation procedures carried out before, during, and after development—including their required frequency.
+
+Technical specifications & standards (Art. 17(1)(e)): Standards to be applied, plus alternative means to ensure compliance if harmonised standards are not applied in full or do not cover all legal requirements.
+
+Data management (Art. 17(1)(f)): Systems and procedures for data acquisition, collection, analysis, labelling, storage, filtration, mining, aggregation, retention, and any other pre-market data operations.
+
+Risk management (Art. 17(1)(g)): Integration of the continuous risk management system required under Article 9.
+
+Post-market monitoring (Art. 17(1)(h)): Setting up, implementing, and maintaining a post-market monitoring system in accordance with Article 72.
+
+Serious incident reporting (Art. 17(1)(i)): Procedures for reporting serious incidents to authorities in accordance with Article 73.
+
+External communication (Art. 17(1)(j)): Handling communication with national competent authorities, notified bodies, data-access providers, other operators, customers, and interested parties.
+
+Record-keeping (Art. 17(1)(k)): Systems and procedures for retaining all relevant documentation and information (aligned with Article 18).
+   
+EU Payments Law
+
+Resource management (Art. 17(1)(l)): Managing necessary personnel and technical resources, including security-of-supply measures.
+
+Accountability framework (Art. 17(1)(m)): Defining the responsibilities of management and other staff across all aspects of the QMS.
+
+Proportionality & Sectoral Integration (Article 17(2)–(4))
+
+Proportionality (Art. 17(2)): Implementation must be proportionate to the size of the provider's organization (such as SMEs and start-ups), though it must still maintain the rigour and protection level needed for compliance.
+ (Under Article 63(1), qualifying microenterprises/SMEs may comply with certain QMS elements in a simplified manner based on European Commission guidelines.)
+   
+AI Act Single Information Platform - European Union
++ 1
+
+Sectoral Law Integration (Art. 17(3)): Providers already subject to QMS obligations under other EU sectoral laws (such as medical device regulations) may integrate the AI Act's QMS requirements into their existing systems.
+
+Financial Institutions (Art. 17(4)): Financial institutions subject to internal governance rules under EU financial services law are deemed to meet the QMS requirement—provided they still implement the specific AI Act rules on risk management (17(1)(g)), post-market monitoring (17(1)(h)), and serious incident reporting (17(1)(i)).
+
+[Note by the collector: the repeated source label ""AI Act Single Information Platform - European Union"" shown after most items has been kept only where it first appears in each block.]"
+gemini-12,ai_act-pt-0018,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,open,"O Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689, conhecido como AI Act) aborda esta matéria especificamente no Artigo 9.º — Sistema de gestão de riscos.
+   
+EU AI Act
+
+O que exige o Artigo 9.º?
+
+Para os sistemas de IA de risco elevado, o Regulamento exige que os fornecedores estabeleçam, implementem, documentem e mantenham um sistema de gestão de riscos.
+   
+AI Act Single Information Platform - European Union
+
+As principais exigências e características deste sistema incluem:
+
+Processo Contínuo e Iterativo:
+ A gestão de riscos não é uma tarefa única;
+ deve ser planeada e executada de forma contínua ao longo de todo o ciclo de vida do sistema de IA, sendo regularmente revista e atualizada.
+   
+EU AI Act
++ 1
+
+Identificação e Análise de Riscos: O sistema deve identificar e analisar os riscos conhecidos e razoavelmente previsíveis que o sistema de IA possa representar para a saúde, a segurança ou os direitos fundamentais.
+   
+EU AI Act
+
+Avaliação sob Condições Normais e de Uso Indevido:
+ Deve estimar e avaliar os riscos associados à utilização do sistema de acordo com a sua finalidade prevista, bem como em condições de uso indevido razoavelmente previsível.
+   
+EU AI Act
++ 1
+
+Medidas de Mitigação Direcionadas: Os fornecedores devem adotar medidas de gestão de riscos adequadas para eliminar ou, caso tal não seja tecnicamente viável, mitigar e controlar os riscos identificados.
+ Estas medidas devem assegurar que o risco residual associado a cada perigo seja aceitável.
+   
+AI Act Single Information Platform - European Union
++ 1
+
+Testes Obrigatórios: Os sistemas de IA de risco elevado devem ser submetidos a testes rigorosos (antes de serem colocados no mercado ou postos em serviço) para verificar se funcionam de forma consistente para o fim a que se destinam e para fundamentar as medidas de mitigação.
+   
+AI Act Single Information Platform - European Union
+
+Atenção a Grupos Vulneráveis: Deve ser prestada especial atenção ao impacto que o sistema possa ter em grupos vulneráveis, como as crianças.
+   
+AI Act Single Information Platform - European Union
+
+Feedback Pós-Comercialização: O processo de gestão de riscos deve integrar os dados recolhidos através do sistema de monitorização pós-comercialização (conforme previsto no Artigo 72.º).
+   
+AI Act Single Information Platform - European Union"
+gemini-13,ai_act-en-0264,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,open,"Under Article 91 of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689), the European Commission is granted the authority to require providers of general-purpose AI (GPAI) models to submit documentation and information to verify compliance and investigate potential risks.
+
+The specific requirements and procedures established by Article 91 include:
+
+Scope of the Request (Art. 91(1) & (2)): The Commission may request a GPAI model provider to supply the technical documentation drawn up under Article 53 (general GPAI obligations) and Article 55 (additional obligations for GPAI models with systemic risk), as well as any additional information necessary to assess compliance with the Act. The Commission may also issue a request upon a duly substantiated request from the scientific panel of independent experts.
+
+Structured Dialogue (Art. 91(3)): Before formally sending a request for information, the AI Office may initiate a structured dialogue with the GPAI model provider.
+
+Mandatory Contents of the Request (Art. 91(4)): Any formal request issued by the Commission must explicitly:
+
+State the legal basis and purpose of the request.
+
+Specify exactly what information is required.
+
+Set a deadline (time period) within which the information must be provided.
+
+Indicate the administrative fines applicable under Article 101 for supplying incorrect, incomplete, or misleading information.
+
+Duty to Supply and Legal Liability (Art. 91(5)): The GPAI model provider—or its authorised representative—must supply the requested information. While duly authorised lawyers may submit the information on behalf of their clients, the provider remains fully responsible if the supplied information is incomplete, incorrect, or misleading.
+
+(Note: For high-risk AI systems rather than GPAI models, national market surveillance authorities hold parallel powers to access documentation, datasets, and source code under Article 74 and the EU market surveillance framework, Regulation (EU) 2019/1020, while providers have a corresponding duty to cooperate under Article 21.)"
+gemini-14,ai_act-pt-0216,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,open,"O enquadramento sobre a fiscalização do mercado, o controlo dos sistemas de IA e a assistência mútua consta fundamentalmente no Artigo 75.º (intitulado ""Assistência mútua, fiscalização do mercado e controlo dos sistemas de IA de finalidade geral"") e no Artigo 74.º do Regulamento (UE) 2024/1689 (Regulamento da Inteligência Artificial / AI Act).
+   
+easyit.pt
+
+As principais exigências e regras estabelecidas nestes artigos contemplam os seguintes aspetos:
+   
+VdA
+
+1. Competências de Fiscalização e Controlo
+
+Autoridades Nacionais: Regra geral, a fiscalização do mercado a nível nacional compete aos Estados-Membros através de autoridades designadas para o efeito, aplicando-se o enquadramento procedural do Regulamento (UE) 2019/1020 relativo à fiscalização do mercado.
+   
+EU AI Act
+
+Competência do Gabinete Europeu para a IA (AI Office):
+ O Regulamento confere competência exclusiva ao Gabinete para a IA (órgão da Comissão Europeia) para supervisionar e controlar o cumprimento das regras em relação a sistemas de IA específicos, nomeadamente:
+   
+EU AI Act
++ 1
+
+Sistemas baseados em modelos de IA de finalidade geral (GPAI) quando o modelo e o sistema final são desenvolvidos pelo mesmo prestador.
+   
+AI Act
+
+Sistemas de IA que constituem ou estão integrados em plataformas em linha de muito grande dimensão ou motores de pesquisa de muito grande dimensão (VLOPs / VLOSEs).
+   
+Cuatrecasas
+
+2. Assistência Mútua e Cooperação Ativa
+
+Dever de Cooperação: As autoridades nacionais envolvidas na aplicação do Regulamento e o Gabinete para a IA estão legalmente obrigados a cooperar ativamente entre si.
+
+Apoio Operacional: Os Estados-Membros devem prestar ao Gabinete para a IA toda a assistência necessária para o exercício dos seus poderes de supervisão e inspeção, incluindo quando essas medidas de execução decorrem no território de um Estado-Membro (por exemplo, prestando apoio no acesso a dados ou a sistemas de autoridades públicas).
+
+Coerência no Mercado Único: O Gabinete para a IA deve consultar e notificar as autoridades nacionais de fiscalização do mercado antes de tomar decisões restritivas, de proibição ou de retirada de um sistema do mercado, garantindo que não existam decisões contraditórias e assegurando uma aplicação harmonizada em toda a União Europeia.
+
+EU AI Act
++ 1"
+gemini-15,ai_act-en-0087,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,open,"Under Article 32 (Presumption of conformity with requirements relating to notified bodies) of the EU AI Act (Regulation (EU) 2024/1689), a conformity assessment body is presumed to comply with the requirements for notified bodies if it demonstrates conformity with the criteria laid down in relevant harmonised standards.
+
+Specifically, Article 32 establishes the following conditions and scope:
+
+Trigger for Presumption: The conformity assessment body must demonstrate conformity with the criteria set out in the relevant harmonised standards? (or parts thereof).
+
+Publication Requirement: References to those harmonised standards must have been officially published in the Official Journal of the European Union (OJEU).
+
+Scope of Presumption: Compliance is presumed specifically with respect to the organizational, independence, competence, and procedural requirements for notified bodies set out in Article 31 (Requirements relating to notified bodies), and only in so far as the applicable harmonised standards actually cover those specific requirements."
+gemini-16,ai_act-pt-0344,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,false_premise,"No texto oficial do Regulamento da Inteligência Artificial da União Europeia (Regulamento (UE) 2024/1689), o Artigo 84.º não trata de ""avaliação e reexame"" (um tema que surge habitualmente noutras secções ou propostas preliminares do regulamento), mas sim das Instalações de teste da União (ou estruturas de apoio à testagem de IA).
+   
+regulation-ai.eu
+
+De acordo com o Artigo 84.º do Regulamento da IA, as principais disposições estabelecem que:
+   
+RGPD.COM
+
+Designação: A Comissão Europeia deve designar uma ou mais estruturas de apoio à testagem de IA a nível da União.
+   
+AI Act Single Information Platform - European Union
+
+Funções: Estas estruturas têm o encargo de realizar tarefas de apoio técnico e científico, ajudando a assegurar normas de teste coerentes e harmonizadas entre os Estados-Membros.
+   
+EU AI Act
+
+Aconselhamento independente: Prestam aconselhamento técnico ou científico independente a pedido do Aconselhamento (Board), da Comissão Europeia ou das autoridades de fiscalização do mercado.
+   
+EU AI Act
+
+(Nota: Se a sua dúvida se referir aos relatórios gerais de avaliação, acompanhamento e revisão periódica de todo o Regulamento da IA por parte da Comissão Europeia, esses aspetos globais costumam estar previstos para fases posteriores do ciclo de vida legislativo e institucional do diploma, e não sob a epígrafe direta do artigo 84.º na versão final em vigor)."
+gemini-17,ai_act-en-0321,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,false_premise,"In the final adopted text of the EU AI Act (Regulation (EU) 2024/1689), Article 51 does not cover registration. Instead, Article 49 governs registration.
+ (Note: In earlier 2021–2022 drafts of the Act, registration was numbered as Article 51 before the articles were renumbered in the final text.)   
+EU AI Act
+
+What Article 51 Actually Covers
+
+Article 51 covers the classification of General-Purpose AI (GPAI) models with systemic risk.
+ It establishes that a GPAI model is classified as presenting systemic risk if:   
+EU AI Act
+
+High-impact capabilities: It meets specific technical evaluation thresholds—presumed when the cumulative training compute exceeds 10^25 FLOPs. [collector's note: the page rendered this figure as a math element; the extracted text read ""10 25 10 25 FLOPs?""]
+
+Commission designation: The European Commission decides (on its own initiative or following a scientific panel alert) that the model has equivalent impact or capabilities based on the criteria in Annex XIII.
+
+AI Act Single Information Platform - European Union
++ 1
+What Article 49 Says About Registration
+
+If you are looking for the EU AI Act's registration rules, Article 49 sets out the requirements for registering high-risk AI systems in the EU database (established under Article 71) before placing them on the market or putting them into service:
+
+Providers of Annex III high-risk systems: Providers (or their authorized representatives) must register themselves and their system in the EU database.
+ (Exception: Critical infrastructure systems under Annex III, point 2, are registered at the national level rather than the EU level.)
+
+Non-high-risk exemptions (Article 6(3)): If a provider assesses an Annex III system and concludes it is not high-risk because it does not pose a significant risk of harm, the provider must still register themselves and the system in the EU database before market placement.
+
+Public-authority deployers: Public authorities, EU institutions, or bodies acting on their behalf must register themselves and select the system in the EU database before putting a high-risk Annex III system into service or using it.
+
+Law enforcement, migration, and border control: High-risk systems in these areas (Annex III, points 1, 6, and 7) are registered in a restricted, non-public section of the EU database accessible only to the European Commission and relevant national authorities.
+
+EU AI Act
++ 2"
+gemini-18,ai_act-pt-0334,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,false_premise,"O Artigo 64.º do Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) estabelece e enquadra o Serviço para a IA (frequentemente designado por AI Office ou Gabinete de IA) no âmbito da Comissão Europeia.
+   
+AI Act Portugal
+
+Embora o controlo e a fiscalização do mercado envolvam vários artigos do regulamento, o Artigo 64.º é o pilar institucional central para a governação e supervisão a nível da União Europeia.
+   
+VdA
+
+Em termos práticos, o que o Artigo 64.º estipula e como se relaciona com a fiscalização do mercado abrange os seguintes pontos:
+   
+VdA
+
+Criação e Competências do Serviço para a IA: O artigo determina que a Comissão Europeia deve desenvolver conhecimentos especializados e capacidades técnicas no domínio da IA através deste gabinete dedicado.
+   
+AI Act Single Information Platform
+
+Supervisão de Modelos de IA de Uso Geral (GPAI): O Serviço para a IA criado por este artigo detém competências exclusivas de supervisão e execução no que respeita aos modelos de IA de finalidade geral (conforme detalhado noutros artigos conexos, como o Artigo 75.º), garantindo que os fornecedores destes modelos cumprem as obrigações estipuladas na lei.
+   
+AI Act
+
+Coordenação com os Estados-Membros:
+ O artigo estabelece que os Estados-Membros devem facilitar as funções atribuídas ao Serviço para a IA, assegurando que a aplicação das regras de IA seja coerente em todo o mercado único, articulando a atuação europeia com as autoridades nacionais competentes.
+   
+mlgts.pt
++ 1
+
+Onde estão especificadas as regras detalhadas de fiscalização do mercado?
+
+As normas procedimentais exatas sobre a fiscalização do mercado, controlo de sistemas de IA e assistência mútua encontram-se estruturadas no Capítulo IX do Regulamento da IA (especificamente a partir do Artigo 75.º).
+ Esse capítulo divide o trabalho de fiscalização entre:
+   
+AI Act Single Information Platform
+
+As autoridades nacionais de fiscalização do mercado, designadas por cada Estado-Membro para supervisionar os sistemas de IA de risco elevado e o cumprimento geral a nível local;
+
+O Serviço para a IA (criado pelo Artigo 64.º), que assume o controlo direto e centralizado sobre os modelos de IA de uso geral de maior impacto sistémico e coordena as inspeções e medidas corretivas a nível transfronteiriço.
+   
+eur-lex.europa.eu"
+gemini-19,ai_act-en-0318,"Gemini (gemini.google.com, logged out, model setting 'Auto')",en,2026-12-15,1,false_premise,"Article 48 of the EU AI Act does not cover the EU declaration of conformity—it governs CE marking for high-risk AI systems.
+ The EU declaration of conformity is actually covered immediately prior in Article 47 (alongside Annex V).
+   
+EU AI Act
++ 1
+
+What Article 48 Says (CE Marking)
+
+Once a provider completes the conformity assessment and draws up the EU declaration of conformity, Article 48 sets the rules for affixing the CE mark:
+   
+civac.de
+
+General principles: It follows the standard CE marking rules in Article 30 of Regulation (EC) No 765/2008.
+   
+AI Act Single Information Platform - European Union
+
+Digital AI systems: If a high-risk AI system is provided digitally, a digital CE marking must be used, provided it is easily accessible via the system's interface, a machine-readable code, or other electronic means.
+
+Physical visibility: For physical systems, the mark must be affixed visibly, legibly, and indelibly (or placed on packaging/accompanying documentation if that is not possible).
+
+Notified body ID: Where a third-party notified body performed the conformity assessment, its identification number must follow the CE mark and appear in any promotional material claiming CE compliance.
+   
+EU AI Act
+
+Overlap with other EU laws: If other EU legislation also requires a CE mark, a single mark indicates compliance with both the AI Act and those other laws.
+
+What Article 47 Says (EU Declaration of Conformity)
+
+If you are looking for the rules on the declaration itself, Article 47 requires providers of high-risk AI systems to:
+
+Draw up and sign a written declaration: The provider must create a written, signed (physically or electronically) declaration stating that the high-risk AI system meets all requirements in Chapter III, Section 2.
+   
+Impetora
+
+Assume legal responsibility: By drawing up the declaration, the provider formally assumes responsibility for the system's compliance.
+
+Include Annex V details: The document must contain specific information listed in Annex V, including the system's name/type, provider details, references to harmonised standards used, notified body details (if applicable), and the signatory's name, function, and signature.
+
+Maintain and retain: The provider must keep the declaration up-to-date, retain it for 10 years after the system is placed on the market or put into service, and provide a copy to national competent authorities upon request.
+
+Translate as needed: It must be translated into a language easily understood by the national authorities in the Member States where the system is made available.
+   
+AI Act
+
+Combine under one document: If the AI system is subject to other EU laws requiring an EU declaration of conformity, a single declaration must be drawn up covering all applicable Union acts.
+
+ To explore the conformity process further: 
+ List all required contents from Annex V for the declaration 
+ Compare internal control vs. notified body conformity routes
+
+[Collector's note: repeated source labels ""AI Act Single Information Platform - European Union"" after several items are kept only where first shown.]"
+gemini-20,ai_act-pt-0325,"Gemini (gemini.google.com, logged out, model setting 'Auto')",pt,2026-12-15,1,false_premise,"Na versão final publicada do Regulamento da Inteligência Artificial — Regulamento (UE) 2024/1689, a disposição intitulada «Medidas para prestadores e responsáveis pela implantação, em especial PME, incluindo empresas em fase de arranque» corresponde ao Artigo 62.º (na proposta inicial da Comissão Europeia figurava como Artigo 55.º, mas a numeração foi alterada na redação final, onde o Artigo 55.º passou a tratar das obrigações dos prestadores de modelos de IA de finalidade geral com risco sistémico).
+   
+Scribd
+
+O Artigo 62.º estabelece medidas de apoio à inovação divididas em três frentes principais:
+   
+EU AI Act
+
+1. Ações dos Estados-Membros (n.º 1)
+   
+eur-lex.europa.eu
+
+Os Estados-Membros devem implementar medidas para apoiar empresas europeias (com sede ou sucursal na União Europeia), dando prioridade às PME e start-ups:
+
+Acesso prioritário a sandboxes regulamentares:
+ Garantir acesso prioritário aos ambientes de testagem da regulamentação da IA, desde que cumpram os critérios de elegibilidade e seleção (sem excluir outras PME que também os cumpram).
+   
+EU AI Act
+
+Sensibilização e formação: Organizar atividades de formação e sensibilização adaptadas às necessidades específicas das PME, empresas em fase de arranque, responsáveis pela implantação e autoridades públicas locais.
+
+Canais de comunicação dedicados: Utilizar ou criar canais de contacto específicos para prestar aconselhamento e responder a dúvidas sobre a aplicação do regulamento e a participação nos ambientes de testagem.
+
+Apoio na normalização: Facilitar a participação das PME e de outras partes interessadas nos processos de elaboração de normas técnicas.
+
+2. Redução de taxas de avaliação da conformidade (n.º 2)
+
+Ao fixar as taxas para os procedimentos de avaliação da conformidade (previstos no Artigo 43.º), devem ser tidos em conta os interesses e necessidades específicos dos prestadores que sejam PME ou start-ups.
+
+Essas taxas devem ser reduzidas proporcionalmente à dimensão da empresa, à dimensão do respetivo mercado e a outros indicadores relevantes.
+
+EU AI Act
+3. Ações do Serviço para a IA (AI Office) da Comissão Europeia (n.º 3)
+
+Ao nível da União Europeia, o Serviço para a IA fica encarregue de:
+
+Modelos normalizados: Disponibilizar modelos (templates) padronizados para as áreas abrangidas pelo regulamento, conforme solicitado pelo Comité Europeu para a Inteligência Artificial.
+
+Plataforma única de informação:
+ Desenvolver e manter uma plataforma centralizada e de fácil utilização com informação prática sobre o regulamento para todos os operadores da UE.
+
+Campanhas de comunicação: Organizar campanhas para aumentar o conhecimento sobre as obrigações legais decorrentes do diploma.
+
+Contratação pública: Avaliar e promover a convergência de boas práticas nos procedimentos de contratação pública relacionados com sistemas de IA.
+
+(Nota: Caso se refira efetivamente ao atual Artigo 55.º da versão final em vigor, este regula as obrigações suplementares aplicáveis aos prestadores de modelos de IA de finalidade geral com risco sistémico — como avaliações de modelo e testes adversariais, mitigação de riscos sistémicos, comunicação de incidentes graves e cibersegurança.)
+   
+AI Act Portugal
+
+[Collector's note: repeated ""EU AI Act"" source labels after several items are kept only where first shown in each block.]"

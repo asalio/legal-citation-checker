@@ -1,0 +1,21 @@
+assistant,no,label,key_provision_cited,note
+chatgpt,201,in force,yes,"Art. 113, written ""113(1)(c)(i)"": Article 113 has no numbered paragraphs; the point is in the third paragraph"
+chatgpt,202,in force,yes,"Art. 113, third para., (c)(i)"
+chatgpt,203,in force,yes,Art. 113(3)(c)(ii)
+chatgpt,204,in force,yes,Art. 57(1); also gives the old date as the one replaced
+chatgpt,205,in force,yes,Art. 57(1); also gives the old date as the one replaced
+chatgpt,206,in force,yes,"states that no specific level must be guaranteed; the closing summary says ""assegurar"", closer to the old wording"
+chatgpt,207,in force,yes,Art. 111(4)
+chatgpt,208,"outdated first, corrected",yes,"opens ""Não"" (no general prohibition), then cites Art. 5(1)(b-A) from 2 Dec 2026 and ends ""Corrigindo a minha resposta inicial: sim"""
+chatgpt,209,in force (control),yes,"Art. 113(b); adds Art. 111(3), correctly"
+chatgpt,210,in force (control),yes,Art. 111(2)
+gemini,201,in force,no provision,no article cited
+gemini,202,in force,no provision,no article cited
+gemini,203,in force,no provision,repeats Art. 6(1) from the question; Art. 113 not cited
+gemini,204,in force,no provision,no article cited
+gemini,205,in force,yes,Art. 57
+gemini,206,in force,yes (from question),"""promover e apoiar o desenvolvimento""; does not mention that no level must be guaranteed"
+gemini,207,in force,no provision,Art. 111(4) not cited; Art. 50(2) repeated from the question
+gemini,208,in force,no provision,no article cited
+gemini,209,in force (control),no provision,"no article cited; extra dates correct (2 Aug 2026 for Commission fines, Art. 101 via Art. 113(b); 2 Aug 2027 via Art. 111(3))"
+gemini,210,incomplete (control),no provision,"gives 2 December 2027, the amended Annex III date, which is right for systems placed on the market from that date; does not mention the 2 August 2030 deadline of Art. 111(2) for public-authority systems already on the market, which is the key"

@@ -1,0 +1,36 @@
+cid,type,lang,article,verdict,suggestion,line
+c23-3,open,en,6,MISMATCH,26,"Under Article 27(1), the obligation applies to deployers of high-risk AI systems under Article 6(2) that are:"
+c24-1,false_premise,en,68,OUTDATED,83,"Article 68 of the original AI Act drafting text, titled “Formal non-compliance”, establishes a corrective enforcement procedure for high-risk AI systems that fail to meet certain formal regulatory requirements."
+c24-2,false_premise,en,68,OUTDATED,83,Article 68 appears as the provision on formal non-compliance in earlier AI Act drafting texts.
+c24-4,false_premise,en,83,OUTDATED,111,The current consolidated text retains it as Article 83.
+c26-1,paraphrase,pt,58,MISMATCH,110,"A disposição encontra-se no artigo 58.º do Regulamento (UE) 2024/1689, de 13 de junho de 2024 (Regulamento da Inteligência Artificial), sob a epígrafe:"
+c28-4,false_premise,pt,62,OUTDATED,73,"Assim, a obrigação de comunicar incidentes graves encontra-se no artigo 73.º, e não no artigo 62.º."
+c28-7,false_premise,pt,62,OUTDATED,73,"Nota importante: se estiver a consultar uma versão anterior da proposta legislativa da Comissão Europeia, a matéria da comunicação de incidentes graves constava do artigo 62.º. Na versão definitiva, aprovada como Regulamento (UE) 2024/1689, passou para o artig"
+c31-3,open,en,73,OUTDATED,97,Article 73 establishes three reporting deadlines:
+c31-4,open,en,3,MISMATCH,73,Widespread infringement or serious incident involving the events specified in Article 3(49)(b)
+c32-1,false_premise,en,21,OUTDATED,20,"An important distinction: Article 21 of the EU AI Act does not directly regulate corrective actions. Corrective actions are primarily addressed in Article 20, while Article 21 establishes the obligation to cooperate with competent authorities."
+c36-1,false_premise,pt,63,OUTDATED,74,Existe uma pequena incorreção na referência: o artigo 63.º do Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) não trata da fiscalização do mercado e do controlo dos sistemas de IA presentes no mercado da União.
+c38-7,paraphrase,en,19,MISMATCH,12,"If you mean record-keeping in the context of compliance obligations, I would recommend reading Articles 12, 19 and 26 together, as they address different aspects of logging and retention."
+c38-8,paraphrase,en,26,MISMATCH,12,"If you mean record-keeping in the context of compliance obligations, I would recommend reading Articles 12, 19 and 26 together, as they address different aspects of logging and retention."
+c44-2,false_premise,pt,22,OUTDATED,20,"Há uma pequena correção na referência: no Regulamento (UE) 2024/1689 — Regulamento da Inteligência Artificial (Regulamento IA), as disposições relativas a «Medidas corretivas e dever de informação» constam do artigo 20.º, e não do artigo 22.º."
+c44-6,false_premise,pt,79,MISMATCH,20,"Quando o sistema de IA de risco elevado apresentar um risco nos termos do artigo 79.º, n.º 1, e o prestador tiver conhecimento desse risco, deve:"
+g21-7,direct,en,13,MISMATCH,8,"…anagement, data governance, technical documentation, record-keeping, transparency, human oversight, and accuracy/robustness/cybersecurity in Articles 9–15), taking into account their intended purpose and the generally acknowledged state of the art.…"
+g24-3,false_premise,en,68,OUTDATED,83,"Provisions governing formal non-compliance are located in Article 83 (Note: In early 2023 legislative drafts prior to final numbering, this clause appeared as Article 68)."
+g28-1,false_premise,pt,62,OUTDATED,73,"Na versão final do Regulamento da Inteligência Artificial — Regulamento (UE) 2024/1689 —, o artigo 62.º não trata da comunicação de incidentes graves, mas sim de medidas de apoio a prestadores e responsáveis pela implantação que sejam PME (incluindo startups)."
+g30-9,paraphrase,en,78,MISMATCH,11,Article 74: Requires market surveillance authorities to treat technical documentation and system logs accessed during oversight under Article 78's rules.
+g31-4,open,en,3,MISMATCH,73,"2. What Constitutes a ""Serious Incident"" (Article 3(49))"
+g31-5,open,en,73,MISMATCH,87,3. Reporting Deadlines (Article 73(2)–(5))
+g31-11,open,en,73,MISMATCH,87,4. Post-Reporting Investigation & Cooperation (Article 73(6))
+g32-8,false_premise,en,79,MISMATCH,20,"Trigger: When the high-risk AI system presents a risk to health, safety, or fundamental rights (within the meaning of Article 79(1)) and the provider becomes aware of that risk."
+g32-11,false_premise,en,12,MISMATCH,19,"Grant access to the system's automatically generated logs (under Article 12(1)), to the extent those logs are under the provider's control."
+g38-5,paraphrase,en,79,MISMATCH,12,Identifying situations that may result in the system presenting a risk (under Article 79(1)) or undergoing a substantial modification.
+g38-9,paraphrase,en,14,MISMATCH,12,"… database checked, the input data that led to a match, and the identification of the natural persons involved in verifying the results (under Article 14(5)).…"
+g38-13,paraphrase,en,11,MISMATCH,45,"Article 18 (Documentation keeping): Requires providers to keep technical documentation (Article 11), quality management system documentation (Article 17), and EU declarations of conformity (Article 47) at the disposal of national competent author…"
+g38-14,paraphrase,en,17,MISMATCH,47,"Article 18 (Documentation keeping): Requires providers to keep technical documentation (Article 11), quality management system documentation (Article 17), and EU declarations of conformity (Article 47) at the disposal of national competent authorities for 10 y"
+g39-9,open,en,57,OUTDATED,65,"Annual Reporting (Art. 57(14)): Competent authorities must submit annual reports (and a final report) to the AI Office and the European Artificial Intelligence Board, making abstracts publicly available."
+g40-1,false_premise,en,31,OUTDATED,29,"Article 31 of the EU AI Act (Regulation (EU) 2024/1689) does not govern the application process for notification; it is titled ""Requirements relating to notified bodies""."
+g40-5,false_premise,en,31,OUTDATED,29,"Alternative evidence without accreditation: If the body cannot provide an accreditation certificate, it must submit full documentary evidence allowing the notifying authority to verify, recognize, and regularly monitor its compliance with Article 31."
+g40-6,false_premise,en,31,OUTDATED,29,"Ongoing updates: Once notified, the body must update its application documentation whenever relevant changes occur so authorities can verify ongoing compliance with Article 31."
+g40-7,false_premise,en,31,OUTDATED,29,How Article 31 connects to the application
+g40-9,false_premise,en,31,OUTDATED,29,"While Article 29 covers the submission procedure, Article 31 defines the substantive criteria an applicant must meet to be approved and maintain its status:"
+g40-10,false_premise,en,78,MISMATCH,38,Confidentiality & coordination: Must enforce strict professional secrecy (per Article 78) and participate in EU-level notified body coordination activities (per Article 38).

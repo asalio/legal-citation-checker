@@ -22,7 +22,7 @@ Clearbrief, CiteCheck AI (LawDroid), CiteSentinel, CiteProof and Benchly's "Beyo
 
 | | Commercial checkers | LePhantomCite | EU AI Act benchmarks | **This project** |
 |---|---|---|---|---|
-| Statutory (EU legislation) citations | partly | no | yes | **yes** |
+| Statutory (EU legislation) citations | no | no | yes | **yes** |
 | Version drift (2021 proposal → adopted text → amendments) | no | no | no (fixed date) | **yes: detected and labelled** |
 | Portuguese as well as English | no | no | no | **yes** |
 | Fixes the error, not only measures it | yes | no | no | **yes: "did you mean"** |

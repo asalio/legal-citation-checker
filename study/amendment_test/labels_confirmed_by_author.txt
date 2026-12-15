@@ -1,0 +1,1 @@
+2026-12-15 19:32 WET The author confirmed the amendment-test labels (the twenty answers of LABELS_TO_CONFIRM.md) with the words: "Labels confirmed".

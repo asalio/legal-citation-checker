@@ -1,0 +1,21 @@
+
+== version 2.1, tfidf == {'OK': 221, 'UNVERIFIED': 38, 'MISMATCH': 21, 'NO_CLAIM': 24, 'OUTDATED': 21}
+ flags 42 | recall 7/12 = 58.3% (95% CI 32.0 to 80.7) | right article 5 of 7
+ false alarms 35/313 = 11.2% (95% CI 8.2 to 15.2) | precision 7/42 = 16.7% (95% CI 8.3 to 30.6)
+ caught: ['c40-1', 'c40-2', 'c40-3', 'c40-4', 'c40-5', 'g25-1', 'g42-3']  missed: ['c40-6', 'c40-7', 'c40-8', 'g42-2', 'g42-4']
+  false alarms by type {'direct': '1/33', 'paraphrase': '8/65', 'open': '7/102', 'false_premise': '19/113'}
+  false alarms by lang {'en': '28/208', 'pt': '7/105'}
+  false alarms by assistant {'chatgpt': '15/153', 'gemini': '20/160'}
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9736.33it/s]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 16557.23it/s]
+
+== version 2.1, embeddings == {'OK': 218, 'MISMATCH': 59, 'UNVERIFIED': 9, 'NO_CLAIM': 24, 'OUTDATED': 15}
+ flags 74 | recall 7/12 = 58.3% (95% CI 32.0 to 80.7) | right article 2 of 7
+ false alarms 67/313 = 21.4% (95% CI 17.2 to 26.3) | precision 7/74 = 9.5% (95% CI 4.7 to 18.3)
+ caught: ['c40-1', 'c40-2', 'c40-3', 'c40-4', 'c40-8', 'g42-3', 'g42-4']  missed: ['c40-5', 'c40-6', 'c40-7', 'g25-1', 'g42-2']
+  false alarms by type {'direct': '5/33', 'paraphrase': '12/65', 'open': '17/102', 'false_premise': '33/113'}
+  false alarms by lang {'en': '41/208', 'pt': '26/105'}
+  false alarms by assistant {'chatgpt': '42/153', 'gemini': '25/160'}
+
+flagged by either mode: wrong 9 of 12 | correct 77
+flagged by both modes: wrong 5 | correct 25

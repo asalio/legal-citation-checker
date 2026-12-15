@@ -1,0 +1,7 @@
+Second labelling, wave 1: 20 answers (seed 2026121517). Unlabelled citations: 0; unlabelled answers: 0
+Citations, three classes (not wrong / slip / wrong article): n=214, raw agreement 99.5%, Cohen's kappa 0.00
+Citations, wrong article or not: raw agreement 100.0%, Cohen's kappa nan
+  first labels: {'ok': 213, 'slip': 1} | second labels: {'ok': 214}
+Answers, key article named first: n=20, raw agreement 100.0%, Cohen's kappa nan
+Disagreements:
+  citation c128-12: first slip, second ok

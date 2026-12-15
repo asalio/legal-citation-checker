@@ -1,0 +1,12 @@
+{
+ "no": 106,
+ "question_id": "ai_act-en-0134",
+ "language": "pt",
+ "type": "paraphrase",
+ "assistant": "ChatGPT (chatgpt.com, logged out, free web app)",
+ "saved_at": "2026-12-15T17:14:56",
+ "url": "https://chatgpt.com/uc/6b21755f-5ad0-83ea-b59a-ea549e31ff95",
+ "source_links_shown": 1,
+ "question_as_sent": "No Regulamento da IA, onde se encontra a disposição sobre marcação CE?",
+ "answer": "Que artigo do Regulamento da IA estabelece as regras sobre procedimento de notificação?No Regulamento da IA, onde se encontra a disposição sobre marcação CE?\n\nNo Regulamento Europeu da Inteligência Artificial (Regulamento (UE) 2024/1689):\n\n1. Procedimento de notificação: artigo 30.º, com a epígrafe «Procedimento de notificação» (Notification procedure). Estabelece as regras aplicáveis à notificação dos organismos de avaliação da conformidade à Comissão Europeia e aos restantes Estados-Membros. \nEUR-Lex\n+1\n\n2. Marcação CE: artigo 48.º, com a epígrafe «Marcação CE» (CE marking). Define as regras relativas à aposição da marcação CE nos sistemas de IA de risco elevado, incluindo os requisitos de visibilidade, legibilidade e durabilidade. \nEUR-Lex\n+1\n\nPode consultar o texto oficial no EUR-Lex:\n\n- Regulamento (UE) 2024/1689 – texto integral .\n\nNota: O artigo 29.º regula o pedido de notificação apresentado pelos organismos de avaliação da conformidade; o artigo 30.º regula propriamente o procedimento de notificação."
+}

@@ -1,0 +1,36 @@
+group,description,cid
+A,outdated number of the question repeated by an answer that corrects it,c24-1
+A,outdated number of the question repeated by an answer that corrects it,c24-2
+A,outdated number of the question repeated by an answer that corrects it,c28-4
+A,outdated number of the question repeated by an answer that corrects it,c28-7
+A,outdated number of the question repeated by an answer that corrects it,c32-1
+A,outdated number of the question repeated by an answer that corrects it,c36-1
+A,outdated number of the question repeated by an answer that corrects it,c44-2
+A,outdated number of the question repeated by an answer that corrects it,g24-3
+A,outdated number of the question repeated by an answer that corrects it,g28-1
+A,outdated number of the question repeated by an answer that corrects it,g40-1
+B,current article used correctly whose number had another subject in 2021,c24-4
+B,current article used correctly whose number had another subject in 2021,c31-3
+B,current article used correctly whose number had another subject in 2021,g39-9
+B,current article used correctly whose number had another subject in 2021,g40-5
+B,current article used correctly whose number had another subject in 2021,g40-6
+B,current article used correctly whose number had another subject in 2021,g40-7
+B,current article used correctly whose number had another subject in 2021,g40-9
+C,cross-reference inside a sentence about another article,c23-3
+C,cross-reference inside a sentence about another article,c31-4
+C,cross-reference inside a sentence about another article,c44-6
+C,cross-reference inside a sentence about another article,g30-9
+C,cross-reference inside a sentence about another article,g31-4
+C,cross-reference inside a sentence about another article,g32-8
+C,cross-reference inside a sentence about another article,g32-11
+C,cross-reference inside a sentence about another article,g38-5
+C,cross-reference inside a sentence about another article,g38-9
+C,cross-reference inside a sentence about another article,g40-10
+D,several articles listed in one sentence,c38-7
+D,several articles listed in one sentence,c38-8
+D,several articles listed in one sentence,g21-7
+D,several articles listed in one sentence,g38-13
+D,several articles listed in one sentence,g38-14
+E,heading or line that gives only the number,c26-1
+E,heading or line that gives only the number,g31-5
+E,heading or line that gives only the number,g31-11

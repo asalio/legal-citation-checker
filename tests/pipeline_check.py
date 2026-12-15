@@ -1,4 +1,4 @@
-"""Pipeline check on constructed citations (reported in Section VI.6 of the Report).
+"""Pipeline check on constructed citations (reported in Section VI.1 and Annex X of the Report).
 
 Builds one-sentence claims from the article titles and checks that the tool behaves as designed:
   A. every adopted article cited correctly                -> expected OK

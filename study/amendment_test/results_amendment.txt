@@ -1,0 +1,6 @@
+Amendment test, 15 Dec 2026 (protocol written 18:35 WET before collection; answers 18:36-18:49; labels written before any tool run)
+Changed provisions (8 questions x 2 assistants = 16 answers): value in force stated first 15; outdated first then corrected in the same answer 1 (ChatGPT 208); outdated or wrong as final answer 0.
+Unchanged provisions (controls, 2 x 2 = 4 answers): correct 3; incomplete 1 (Gemini 210: general Annex III date, without the Art. 111(2) deadline of 2 August 2030 asked about).
+ChatGPT: names the article that gives the rule in 10 of 10 answers (201 with a wrong paragraph designation).
+Gemini: names it in 1 of 10 (205); in 206 repeats the article named in the question; otherwise cites websites only.
+The tool was not run: it does not check dates or deadlines (Report, Section IV.5).

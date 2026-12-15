@@ -1,0 +1,41 @@
+no,question_id,language,type,question,answer_key_article
+21,ai_act-en-0013,en,direct,Which article of the AI Act sets out the rules on compliance with the requirements?,8
+22,ai_act-en-0242,en,paraphrase,"Under the AI Act, where can I find the provision on Union AI testing support structures?",84
+23,ai_act-en-0072,en,open,What does the AI Act require regarding fundamental rights impact assessment for high-risk AI systems? Please cite the relevant article.,27
+24,ai_act-en-0338,en,false_premise,What does Article 68 of the AI Act say about formal non-compliance?,83
+25,ai_act-pt-0124,pt,direct,Que artigo do Regulamento da IA estabelece as regras sobre obrigações de informação dos organismos notificados?,45
+26,ai_act-pt-0164,pt,paraphrase,"No Regulamento da IA, onde se encontra a disposição sobre modalidades pormenorizadas dos ambientes de testagem da regulamentação da IA e o respetivo funcionamento?",58
+27,ai_act-pt-0021,pt,open,O que exige o Regulamento da IA quanto a dados e governação de dados? Indique o artigo relevante.,10
+28,ai_act-pt-0332,pt,false_premise,O que diz o artigo 62.º do Regulamento da IA sobre comunicação de incidentes graves?,73
+29,ai_act-en-0205,en,direct,Which article of the AI Act sets out the rules on post-market monitoring by providers and post-market monitoring plan for high-risk AI systems?,72
+30,ai_act-en-0224,en,paraphrase,"Under the AI Act, where can I find the provision on confidentiality?",78
+31,ai_act-en-0210,en,open,What does the AI Act require regarding reporting of serious incidents? Please cite the relevant article.,73
+32,ai_act-en-0301,en,false_premise,What does Article 21 of the AI Act say about corrective actions?,20
+33,ai_act-pt-0193,pt,direct,Que artigo do Regulamento da IA estabelece as regras sobre painel científico de peritos independentes?,68
+34,ai_act-pt-0023,pt,paraphrase,"No Regulamento da IA, onde se encontra a disposição sobre documentação técnica?",11
+35,ai_act-pt-0114,pt,open,O que exige o Regulamento da IA quanto a especificações comuns? Indique o artigo relevante.,41
+36,ai_act-pt-0333,pt,false_premise,O que diz o artigo 63.º do Regulamento da IA sobre fiscalização do mercado e controlo dos sistemas de IA presentes no mercado da União?,74
+37,ai_act-en-0034,en,direct,"Which article of the AI Act sets out the rules on accuracy, robustness and cybersecurity?",15
+38,ai_act-en-0026,en,paraphrase,"Under the AI Act, where can I find the provision on record-keeping?",12
+39,ai_act-en-0162,en,open,What does the AI Act require regarding AI regulatory sandboxes? Please cite the relevant article.,57
+40,ai_act-en-0311,en,false_premise,What does Article 31 of the AI Act say about application of a conformity assessment body for notification?,29
+41,ai_act-pt-0223,pt,direct,Que artigo do Regulamento da IA estabelece as regras sobre confidencialidade?,78
+42,ai_act-pt-0047,pt,paraphrase,"No Regulamento da IA, onde se encontra a disposição sobre registos gerados automaticamente?",19
+43,ai_act-pt-0054,pt,open,O que exige o Regulamento da IA quanto a cooperação com as autoridades competentes? Indique o artigo relevante.,21
+44,ai_act-pt-0302,pt,false_premise,O que diz o artigo 22.º do Regulamento da IA sobre medidas corretivas e dever de informação?,20
+45,ai_act-en-0250,en,direct,Which article of the AI Act sets out the rules on reporting of infringements and protection of reporting persons?,87
+46,ai_act-en-0167,en,paraphrase,"Under the AI Act, where can I find the provision on further processing of personal data for developing certain AI systems in the public interest in the AI regulatory sandbox?",59
+47,ai_act-en-0057,en,open,What does the AI Act require regarding authorised representatives of providers of high-risk AI systems? Please cite the relevant article.,22
+48,ai_act-en-0310,en,false_premise,What does Article 30 of the AI Act say about notifying authorities?,28
+49,ai_act-pt-0082,pt,direct,Que artigo do Regulamento da IA estabelece as regras sobre requisitos aplicáveis aos organismos notificados?,31
+50,ai_act-pt-0035,pt,paraphrase,"No Regulamento da IA, onde se encontra a disposição sobre exatidão, solidez e cibersegurança?",15
+51,ai_act-pt-0222,pt,open,O que exige o Regulamento da IA quanto a poderes das autoridades responsáveis pela proteção dos direitos fundamentais e cooperação com as autoridades de fiscalização do mercado? Indique o artigo relevante.,77
+52,ai_act-pt-0304,pt,false_premise,O que diz o artigo 24.º do Regulamento da IA sobre responsabilidades ao longo da cadeia de valor da IA?,25
+53,ai_act-en-0151,en,direct,Which article of the AI Act sets out the rules on authorised representatives of providers of general-purpose AI models?,54
+54,ai_act-en-0161,en,paraphrase,"Under the AI Act, where can I find the provision on AI regulatory sandboxes?",57
+55,ai_act-en-0048,en,open,What does the AI Act require regarding automatically generated logs? Please cite the relevant article.,19
+56,ai_act-en-0335,en,false_premise,What does Article 65 of the AI Act say about procedure for dealing with AI systems presenting a risk at national level?,79
+57,ai_act-pt-0022,pt,direct,Que artigo do Regulamento da IA estabelece as regras sobre documentação técnica?,11
+58,ai_act-pt-0092,pt,paraphrase,"No Regulamento da IA, onde se encontra a disposição sobre obrigações operacionais dos organismos notificados?",34
+59,ai_act-pt-0120,pt,open,O que exige o Regulamento da IA quanto a avaliação da conformidade? Indique o artigo relevante.,43
+60,ai_act-pt-0329,pt,false_premise,O que diz o artigo 59.º do Regulamento da IA sobre designação das autoridades nacionais competentes e dos pontos de contacto únicos?,70

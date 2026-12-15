@@ -1,0 +1,326 @@
+cid,assistant,no,article,label,right,verdict,suggestion,flag,context
+c21-1,chatgpt,21,8,ok,,OK,,False,Article 8 – Compliance with the requirements of the EU AI Act (Regulation (EU) 2024/1689).
+c22-1,chatgpt,22,84,ok,,OK,,False,The provision is Article 84 – “Union AI testing support structures” of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689).
+c22-2,chatgpt,22,84,ok,,OK,,False,Article 84: Union AI testing support structures.
+c22-3,chatgpt,22,84,ok,,UNVERIFIED,,False,EUR-Lex – Article 84 (official text) .
+c22-4,chatgpt,22,84,ok,,OK,,False,"European Commission – AI Act Service Desk, Article 84 . The provision is accompanied by Recital 152, which explains the purpose of establishing these structures"
+c23-1,chatgpt,23,27,ok,,OK,,False,The EU Artificial Intelligence Act (Regulation (EU) 2024/1689) establishes a requirement for a Fundamental Rights Impact Assessment (FRIA) under Article 27 for 
+c23-2,chatgpt,23,27,ok,,OK,,False,"Under Article 27(1), the obligation applies to deployers of high-risk AI systems under Article 6(2) that are:"
+c23-3,chatgpt,23,6,ok,,MISMATCH,26,True,the obligation applies to deployers of high-risk AI systems under Article 6(2) that are:
+c23-4,chatgpt,23,27,ok,,OK,,False,Article 27(1)(a)–(f) requires the assessment to include:
+c23-5,chatgpt,23,27,ok,,NO_CLAIM,,False,Under Article 27(2):
+c23-6,chatgpt,23,27,ok,,OK,,False,"Under Article 27(3), after completing the assessment, the deployer must notify the relevant market surveillance authority of its results using the prescribed te"
+c23-7,chatgpt,23,46,ok,,UNVERIFIED,,False,An exception to this notification obligation may apply in the circumstances set out in Article 46(1).
+c23-8,chatgpt,23,27,ok,,OK,,False,Article 27(4) allows the deployer to use cross-references to relevant sections of an existing Data Protection Impact Assessment (DPIA) under:
+c23-9,chatgpt,23,27,ok,,OK,,False,"Article 27 – Fundamental rights impact assessment for high-risk AI systems, Regulation (EU) 2024/1689 (EU AI Act)."
+c23-10,chatgpt,23,27,ok,,OK,,False,"Official legal text: EUR-Lex – Regulation (EU) 2024/1689, Article 27 . In summary: The AI Act requires certain deployers of high-risk AI systems to assess, befo"
+c24-1,chatgpt,24,68,ok,,OUTDATED,83,True,"Article 68 of the original AI Act drafting text, titled “Formal non-compliance”, establishes a corrective enforcement procedure for high-risk AI systems that fa"
+c24-2,chatgpt,24,68,ok,,OUTDATED,83,True,Article 68 appears as the provision on formal non-compliance in earlier AI Act drafting texts.
+c24-3,chatgpt,24,83,ok,,OK,,False,"In the final adopted Regulation (EU) 2024/1689, the provision is Article 83, also titled Formal non-compliance."
+c24-4,chatgpt,24,83,ok,,OUTDATED,111,True,The current consolidated text retains it as Article 83.
+c24-5,chatgpt,24,83,ok,,OK,,False,European Commission – Article 83: Formal non-compliance
+c25-1,chatgpt,25,45,ok,,OK,,False,"É o artigo 45.º do Regulamento (UE) 2024/1689 (Regulamento da Inteligência Artificial), intitulado «Obrigações de informação dos organismos notificados»."
+c26-1,chatgpt,26,58,ok,,MISMATCH,110,True,"A disposição encontra-se no artigo 58.º do Regulamento (UE) 2024/1689, de 13 de junho de 2024 (Regulamento da Inteligência Artificial), sob a epígrafe:"
+c26-2,chatgpt,26,58,ok,,UNVERIFIED,,False,"Portanto, a referência jurídica que procura é o artigo 58.º do Regulamento da Inteligência Artificial."
+c27-1,chatgpt,27,10,ok,,OK,,False,O artigo principal é o artigo 10.º — Dados e governação de dados.
+c27-2,chatgpt,27,10,ok,,UNVERIFIED,,False,"Em concreto, o artigo 10.º exige:"
+c27-3,chatgpt,27,10,ok,,OK,,False,"Artigo 10.º do Regulamento (UE) 2024/1689 — EUR-Lex . Considerandos 66 e 67, que explicam a importância da qualidade dos dados e da prevenção de enviesamentos."
+c28-1,chatgpt,28,62,ok,,OK,,False,"Artigo 62.º – estabelece medidas de apoio aos prestadores e responsáveis pela implantação de sistemas de IA, em particular às pequenas e médias empresas (PME)."
+c28-2,chatgpt,28,73,ok,,OK,,False,Artigo 73.º – regula especificamente a comunicação de incidentes graves (serious incident reporting).
+c28-3,chatgpt,28,73,ok,,NO_CLAIM,,False,"Assim, a obrigação de comunicar incidentes graves encontra-se no artigo 73.º, e não no artigo 62.º."
+c28-4,chatgpt,28,62,ok,,OUTDATED,73,True,"Assim, a obrigação de comunicar incidentes graves encontra-se no artigo 73.º, e não no artigo 62.º."
+c28-5,chatgpt,28,73,ok,,NO_CLAIM,,False,O que estabelece o artigo 73.º?
+c28-6,chatgpt,28,26,ok,,OK,,False,"O artigo 26.º, n.º 5, estabelece também que, quando identificam um incidente grave, os responsáveis pela implantação de sistemas de IA de risco elevado devem in"
+c28-7,chatgpt,28,62,ok,,OUTDATED,73,True,"Nota importante: se estiver a consultar uma versão anterior da proposta legislativa da Comissão Europeia, a matéria da comunicação de incidentes graves constava"
+c28-8,chatgpt,28,73,ok,,UNVERIFIED,,False,"Na versão definitiva, aprovada como Regulamento (UE) 2024/1689, passou para o artigo 73.º."
+c29-1,chatgpt,29,72,ok,,OK,,False,"The relevant provision is Article 72 of the EU AI Act (Regulation (EU) 2024/1689), entitled: “Post-market monitoring by providers and post-market monitoring pla"
+c29-2,chatgpt,29,72,ok,,OK,,False,Article 72(1): Establishment and documentation of a post-market monitoring system.
+c29-3,chatgpt,29,72,ok,,OK,,False,Article 72(2): Collection and analysis of data on the performance of high-risk AI systems throughout their lifetime.
+c29-4,chatgpt,29,72,ok,,OK,,False,"Article 72(3): Requirement for the monitoring system to be based on a post-market monitoring plan, which forms part of the technical documentation."
+c29-5,chatgpt,29,72,ok,,UNVERIFIED,,False,"Official source: EUR-Lex – Regulation (EU) 2024/1689, Article 72 ."
+c30-1,chatgpt,30,78,ok,,OK,,False,The confidentiality provision is Article 78 – Confidentiality of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689).
+c30-2,chatgpt,30,78,ok,,NO_CLAIM,,False,Article 78: Confidentiality
+c30-3,chatgpt,30,78,ok,,OK,,False,"What does Article 78 cover? It establishes confidentiality obligations for the European Commission, market surveillance authorities, notified bodies and other p"
+c30-4,chatgpt,30,78,ok,,OK,,False,Article 78(2) also requires authorities to request only strictly necessary data and implement appropriate cybersecurity measures to protect its confidentiality.
+c30-5,chatgpt,30,78,ok,,OK,,False,One important distinction: Article 78 primarily concerns confidentiality obligations in the context of implementing and enforcing the AI Act.
+c31-1,chatgpt,31,73,ok,,OK,,False,The EU Artificial Intelligence Act (Regulation (EU) 2024/1689) establishes the obligation to report serious incidents involving high-risk AI systems under Artic
+c31-2,chatgpt,31,73,ok,,OK,,False,"Under Article 73(1), providers of high-risk AI systems placed on the EU market must report any serious incident to the market surveillance authority of the Memb"
+c31-3,chatgpt,31,73,ok,,OUTDATED,97,True,Article 73 establishes three reporting deadlines:
+c31-4,chatgpt,31,3,ok,,MISMATCH,73,True,Widespread infringement or serious incident involving the events specified in Article 3(49)(b)
+c31-5,chatgpt,31,73,ok,,UNVERIFIED,,False,"These deadlines are set out in Article 73(2), (3) and (4)."
+c31-6,chatgpt,31,73,ok,,NO_CLAIM,,False,Article 73 also requires that:
+c31-7,chatgpt,31,73,ok,,OK,,False,"Initial reporting: Under Article 73(5), an incomplete initial report may be submitted where necessary to ensure timely reporting, followed by a complete report."
+c31-8,chatgpt,31,73,ok,,OK,,False,"Investigation: Under Article 73(6), providers must investigate the incident without delay, including conducting a risk assessment and taking corrective action."
+c31-9,chatgpt,31,26,ok,,OK,,False,"It is also important to consider Article 26(5). Where deployers of high-risk AI systems identify a serious incident, they must immediately inform:"
+c31-10,chatgpt,31,73,ok,,UNVERIFIED,,False,"If the deployer cannot reach the provider, Article 73 applies mutatis mutandis."
+c31-11,chatgpt,31,73,ok,,OK,,False,Article 73: Reporting of serious incidents.
+c31-12,chatgpt,31,26,ok,,OK,,False,Article 26(5): Obligations of deployers to report serious incidents.
+c31-13,chatgpt,31,3,ok,,OK,,False,Article 3(49): Definition of a serious incident.
+c32-1,chatgpt,32,21,ok,,OUTDATED,20,True,An important distinction: Article 21 of the EU AI Act does not directly regulate corrective actions.
+c32-2,chatgpt,32,20,ok,,OK,,False,Corrective actions are primarily addressed in Article 20
+c32-3,chatgpt,32,21,ok,,OK,,False,Article 21 establishes the obligation to cooperate with competent authorities.
+c32-4,chatgpt,32,20,ok,,OK,,False,Article 20 – Corrective actions and duty of information
+c32-5,chatgpt,32,20,ok,,OK,,False,"Article 20 requires providers of high-risk AI systems to take immediate action when they consider, or have reason to consider, that a system they have placed on"
+c32-6,chatgpt,32,21,ok,,OK,,False,Article 21 – Cooperation with competent authorities
+c32-7,chatgpt,32,21,ok,,OK,,False,Article 21 complements these obligations by requiring providers of high-risk AI systems to cooperate with competent authorities.
+c32-8,chatgpt,32,21,ok,,OK,,False,Respect confidentiality: Information obtained by competent authorities under Article 21
+c32-9,chatgpt,32,78,ok,,OK,,False,must be handled in accordance with the confidentiality obligations under Article 78
+c32-10,chatgpt,32,20,ok,,NO_CLAIM,,False,Article 20
+c32-11,chatgpt,32,21,ok,,NO_CLAIM,,False,Article 21
+c32-12,chatgpt,32,20,ok,,UNVERIFIED,,False,"Article 20 establishes the provider's responsibility to address non-compliance, while"
+c32-13,chatgpt,32,21,ok,,OK,,False,Article 21 ensures that competent authorities can obtain the information needed to verify compliance and oversee the provider's obligations.
+c32-14,chatgpt,32,20,ok,,UNVERIFIED,,False,Official legal text: EU AI Act – Articles 20 and 21 (EUR-Lex) .
+c32-15,chatgpt,32,21,ok,,UNVERIFIED,,False,Official legal text: EU AI Act – Articles 20 and 21 (EUR-Lex) .
+c33-1,chatgpt,33,68,ok,,OK,,False,"É o artigo 68.º do Regulamento (UE) 2024/1689, conhecido como Regulamento da Inteligência Artificial (AI Act). O artigo tem precisamente o título «Painel cientí"
+c33-2,chatgpt,33,68,ok,,UNVERIFIED,,False,Regulamento (UE) 2024/1689 — artigo 68.º (EUR-Lex) .
+c34-1,chatgpt,34,11,ok,,OK,,False,"A disposição relativa à documentação técnica encontra-se no artigo 11.º do Regulamento (UE) 2024/1689, de 13 de junho de 2024 — Regulamento da Inteligência Arti"
+c34-2,chatgpt,34,11,ok,,OK,,False,"Artigo 11.º, n.º 1: determina que a documentação técnica dos sistemas de IA de risco elevado deve ser elaborada antes da colocação no mercado ou entrada em serv"
+c34-3,chatgpt,34,11,ok,,OK,,False,"Artigo 11.º, n.º 2: prevê regras específicas para sistemas de IA integrados em produtos abrangidos por legislação de harmonização da União. Anexo IV: identifica"
+c34-4,chatgpt,34,53,ok,,OK,,False,"Nota: Se estiver a procurar a documentação técnica dos modelos de IA de finalidade geral (GPAI), as disposições relevantes são diferentes: artigo 53.º, n.º 1, a"
+c35-1,chatgpt,35,41,ok,,OK,,False,"O Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) trata das especificações comuns no artigo 41.º, sob a epígrafe Especificações comuns."
+c35-2,chatgpt,35,41,ok,,UNVERIFIED,,False,"Em concreto, o artigo 41.º estabelece que:"
+c35-3,chatgpt,35,41,ok,,UNVERIFIED,,False,"Referência legal: Artigo 41.º, n.os 1 a 6, do Regulamento (UE) 2024/1689."
+c36-1,chatgpt,36,63,ok,,OUTDATED,74,True,Existe uma pequena incorreção na referência: o artigo 63.º do Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) não trata da fiscalização do m
+c36-2,chatgpt,36,63,ok,,OK,,False,O artigo 63.º tem como epígrafe «Derrogações para determinados operadores» (Derogations for specific operators).
+c36-3,chatgpt,36,74,ok,,OK,,False,"A fiscalização do mercado e o controlo dos sistemas de IA são regulados, essencialmente, pelos artigos 74.º a 82.º, em particular pelo artigo 79.º, relativo ao "
+c36-4,chatgpt,36,75,ok,,UNVERIFIED,,False,"artigos 74.º a 82.º, em particular pelo"
+c36-5,chatgpt,36,76,ok,,UNVERIFIED,,False,"artigos 74.º a 82.º, em particular pelo"
+c36-6,chatgpt,36,77,ok,,UNVERIFIED,,False,"artigos 74.º a 82.º, em particular pelo"
+c36-7,chatgpt,36,78,ok,,UNVERIFIED,,False,"artigos 74.º a 82.º, em particular pelo"
+c36-8,chatgpt,36,79,ok,,OK,,False,"A fiscalização do mercado e o controlo dos sistemas de IA são regulados, essencialmente, pelos artigos 74.º a 82.º, em particular pelo artigo 79.º, relativo ao "
+c36-9,chatgpt,36,80,ok,,UNVERIFIED,,False,"artigos 74.º a 82.º, em particular pelo"
+c36-10,chatgpt,36,81,ok,,UNVERIFIED,,False,"artigos 74.º a 82.º, em particular pelo"
+c36-11,chatgpt,36,82,ok,,OK,,False,"artigos 74.º a 82.º, em particular pelo"
+c36-12,chatgpt,36,79,ok,,OK,,False,"artigo 79.º, relativo ao procedimento a seguir perante sistemas de IA que apresentam riscos a nível nacional."
+c36-13,chatgpt,36,63,ok,,OK,,False,"O que estabelece efetivamente o artigo 63.º? O artigo 63.º prevê um regime simplificado para as microempresas, permitindo-lhes cumprir determinados elementos do"
+c36-14,chatgpt,36,63,ok,,OK,,False,"artigo 63.º prevê um regime simplificado para as microempresas, permitindo-lhes cumprir determinados elementos do sistema de gestão da qualidade previsto no"
+c36-15,chatgpt,36,17,ok,,OK,,False,"prevê um regime simplificado para as microempresas, permitindo-lhes cumprir determinados elementos do sistema de gestão da qualidade previsto no artigo 17.º de "
+c36-16,chatgpt,36,74,ok,,NO_CLAIM,,False,"Em síntese: se pretende estudar as competências das autoridades nacionais para fiscalizar, investigar e controlar os sistemas de IA disponibilizados no mercado "
+c36-17,chatgpt,36,79,ok,,NO_CLAIM,,False,"Em síntese: se pretende estudar as competências das autoridades nacionais para fiscalizar, investigar e controlar os sistemas de IA disponibilizados no mercado "
+c36-18,chatgpt,36,80,ok,,NO_CLAIM,,False,"Em síntese: se pretende estudar as competências das autoridades nacionais para fiscalizar, investigar e controlar os sistemas de IA disponibilizados no mercado "
+c36-19,chatgpt,36,81,ok,,NO_CLAIM,,False,"Em síntese: se pretende estudar as competências das autoridades nacionais para fiscalizar, investigar e controlar os sistemas de IA disponibilizados no mercado "
+c36-20,chatgpt,36,82,ok,,NO_CLAIM,,False,"Em síntese: se pretende estudar as competências das autoridades nacionais para fiscalizar, investigar e controlar os sistemas de IA disponibilizados no mercado "
+c36-21,chatgpt,36,63,ok,,UNVERIFIED,,False,"Em síntese: se pretende estudar as competências das autoridades nacionais para fiscalizar, investigar e controlar os sistemas de IA disponibilizados no mercado "
+c37-1,chatgpt,37,15,ok,,OK,,False,"Article 15 of the EU AI Act (Regulation (EU) 2024/1689) sets out the requirements for accuracy, robustness and cybersecurity of high-risk AI systems."
+c37-2,chatgpt,37,15,ok,,UNVERIFIED,,False,"Official source: EUR-Lex – Regulation (EU) 2024/1689, Article 15 ."
+c38-1,chatgpt,38,12,ok,,OK,,False,"The main provision is Article 12 – Record-keeping of the EU Artificial Intelligence Act, Regulation (EU) 2024/1689."
+c38-2,chatgpt,38,12,ok,,NO_CLAIM,,False,Article 12 provides that:
+c38-3,chatgpt,38,18,ok,,OK,,False,Article 18 – Documentation keeping: requires providers to retain specified technical and compliance documentation for 10 years.
+c38-4,chatgpt,38,19,ok,,OK,,False,"Article 19 – Automatically generated logs: requires providers to retain automatically generated logs under their control, generally for at least six months."
+c38-5,chatgpt,38,26,ok,,OK,,False,Article 26(6): establishes record-keeping obligations for deployers of high-risk AI systems.
+c38-6,chatgpt,38,12,ok,,OK,,False,"If you mean record-keeping in the context of compliance obligations, I would recommend reading Articles 12, 19 and 26 together, as they address different aspect"
+c38-7,chatgpt,38,19,ok,,MISMATCH,12,True,"If you mean record-keeping in the context of compliance obligations, I would recommend reading Articles 12, 19 and 26 together, as they address different aspect"
+c38-8,chatgpt,38,26,ok,,MISMATCH,12,True,"If you mean record-keeping in the context of compliance obligations, I would recommend reading Articles 12, 19 and 26 together, as they address different aspect"
+c39-1,chatgpt,39,57,ok,,OK,,False,"The principal provision is Article 57 – AI regulatory sandboxes, in Chapter VI (Measures in Support of Innovation)."
+c39-2,chatgpt,39,57,ok,,UNVERIFIED,,False,Main requirements under Article 57
+c39-3,chatgpt,39,57,ok,,OK,,False,Establishment of sandboxes (Article 57(1)): Each Member State must ensure that its competent authorities establish at least one AI regulatory sandbox at nationa
+c39-4,chatgpt,39,57,ok,,OK,,False,"Controlled testing environment (Article 57(5)): Sandboxes must provide a controlled environment for developing, training, testing and validating innovative AI s"
+c39-5,chatgpt,39,57,ok,,OK,,False,"Regulatory guidance and supervision (Article 57(6)–(7)): Competent authorities must provide appropriate guidance, supervision and support, including identifying"
+c39-6,chatgpt,39,57,ok,,OK,,False,"Documentation and compliance (Article 57(7)–(8)): Authorities must provide, upon request, written proof of successfully completed sandbox activities and an exit"
+c39-7,chatgpt,39,57,ok,,OK,,False,Objectives (Article 57(9)): Sandboxes should contribute to:
+c39-8,chatgpt,39,57,ok,,OK,,False,Protection of fundamental rights and safety (Article 57(10)–(11)): Relevant data protection authorities and other competent authorities must be involved where a
+c39-9,chatgpt,39,57,ok,,OK,,False,"Liability and administrative fines (Article 57(12)): Participants remain liable for damage caused to third parties. However, providers acting in good faith, com"
+c39-10,chatgpt,39,58,ok,,OK,,False,"Related provision: Article 58 Article 58 – Detailed arrangements for, and functioning of, AI regulatory sandboxes requires the Commission to adopt implementing "
+c39-11,chatgpt,39,58,ok,,OK,,False,"Article 58 – Detailed arrangements for, and functioning of, AI regulatory sandboxes requires the Commission to adopt implementing acts specifying common rules c"
+c39-12,chatgpt,39,57,ok,,OK,,False,Article 57 – AI regulatory sandboxes (European Commission AI Act Service Desk) .
+c39-13,chatgpt,39,58,ok,,OK,,False,Article 58 – Detailed arrangements for AI regulatory sandboxes (EUR-Lex) .
+c39-14,chatgpt,39,57,ok,,OK,,False,"In summary: Article 57 imposes an obligation on every Member State to ensure at least one national AI regulatory sandbox, providing a supervised and controlled "
+c39-15,chatgpt,39,58,ok,,OK,,False,Article 58 complements this by requiring common implementing rules governing how these sandboxes operate.
+c40-1,chatgpt,40,31,error,29,OUTDATED,29,True,"Article 31 of the original EU Artificial Intelligence Act (Regulation (EU) 2024/1689), titled “Application of a conformity assessment body for notification”, es"
+c40-2,chatgpt,40,31,error,29,OUTDATED,29,True,"Under Article 31(1), a conformity assessment body must submit its application for notification to the notifying authority of the EU Member State in which it is "
+c40-3,chatgpt,40,31,error,29,OUTDATED,29,True,"Under Article 31(2), the application must include:"
+c40-4,chatgpt,40,33,error,31,MISMATCH,29,True,"An accreditation certificate, where available, issued by a national accreditation body confirming compliance with the requirements of Article 33."
+c40-5,chatgpt,40,31,error,29,OUTDATED,29,True,Article 31(3) provides an alternative where the conformity assessment body cannot provide an accreditation certificate.
+c40-6,chatgpt,40,31,error,29,NO_CLAIM,,False,Article 31(4) provides that:
+c40-7,chatgpt,40,31,error,29,OK,,False,"In essence, Article 31 establishes that a conformity assessment body cannot simply declare itself competent to assess high-risk AI systems."
+c40-8,chatgpt,40,31,error,29,UNVERIFIED,,False,Important note on numbering: The original AI Act (2024) contained this provision as Article 31.
+c40-9,chatgpt,40,29,ok,,OK,,False,"Following subsequent amendments reflected in the consolidated text of 27 July 2026, the equivalent provision is now Article 29 – Application of a conformity ass"
+c40-10,chatgpt,40,31,ok,,OK,,False,Current Article 31 deals with requirements relating to notified bodies.
+c41-1,chatgpt,41,78,ok,,OK,,False,"É o artigo 78.º do Regulamento (UE) 2024/1689 — Regulamento da Inteligência Artificial (Regulamento da IA), sob a epígrafe «Confidencialidade». Este artigo esta"
+c41-2,chatgpt,41,78,ok,,OK,,False,"Portanto, a disposição específica sobre confidencialidade no Regulamento da IA é o artigo 78.º."
+c42-1,chatgpt,42,12,ok,,OK,,False,"No Regulamento da Inteligência Artificial da União Europeia (Regulamento (UE) 2024/1689), a disposição relativa aos registos gerados automaticamente encontra-se"
+c42-2,chatgpt,42,12,ok,,OK,,False,O artigo 12.º estabelece que os sistemas de IA de risco elevado devem permitir o registo automático de eventos (logs) ao longo do seu funcionamento.
+c42-3,chatgpt,42,12,ok,,OK,,False,Artigo 12.º — Manutenção de registos: determina que os sistemas de IA de risco elevado permitam o registo automático de eventos durante toda a sua vida útil.
+c42-4,chatgpt,42,19,ok,,OK,,False,"Artigo 19.º — Registos gerados automaticamente: estabelece a obrigação dos prestadores de conservar esses registos durante, pelo menos, seis meses, desde que es"
+c42-5,chatgpt,42,26,ok,,OK,,False,"Artigo 26.º, n.º 6: estabelece uma obrigação semelhante de conservação para os responsáveis pela implantação de sistemas de IA de risco elevado."
+c42-6,chatgpt,42,19,ok,,OK,,False,"Em suma: se procura especificamente a disposição intitulada «Registos gerados automaticamente», é o artigo 19.º."
+c42-7,chatgpt,42,12,ok,,UNVERIFIED,,False,"Se procura a obrigação técnica de gerar esses registos, é o artigo 12.º."
+c43-1,chatgpt,43,21,ok,,OK,,False,"O Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) estabelece, no artigo 21.º — Cooperação com as autoridades competentes, que os prestadores"
+c43-2,chatgpt,43,78,ok,,OK,,False,Respeitar a confidencialidade: as informações obtidas pelas autoridades ao abrigo deste artigo devem ser tratadas de acordo com as obrigações de confidencialida
+c43-3,chatgpt,43,21,ok,,NO_CLAIM,,False,Artigo relevante: artigo 21.º do Regulamento (UE) 2024/1689.
+c43-4,chatgpt,43,26,ok,,OK,,False,"Importa ainda referir que o artigo 26.º, n.º 12, estabelece uma obrigação complementar: os responsáveis pela implantação (deployers) de sistemas de IA de risco "
+c44-1,chatgpt,44,20,ok,,NO_CLAIM,,False,"Há uma pequena correção na referência: no Regulamento (UE) 2024/1689 — Regulamento da Inteligência Artificial (Regulamento IA), as disposições relativas a «Medi"
+c44-2,chatgpt,44,22,ok,,OUTDATED,20,True,"Há uma pequena correção na referência: no Regulamento (UE) 2024/1689 — Regulamento da Inteligência Artificial (Regulamento IA), as disposições relativas a «Medi"
+c44-3,chatgpt,44,22,ok,,OK,,False,O artigo 22.º trata dos mandatários dos prestadores de sistemas de IA de risco elevado.
+c44-4,chatgpt,44,20,ok,,NO_CLAIM,,False,O que estabelece o artigo 20.º?
+c44-5,chatgpt,44,20,ok,,OK,,False,"O artigo 20.º, sob a epígrafe «Medidas corretivas e dever de informação», estabelece duas obrigações principais para os prestadores de sistemas de IA de risco e"
+c44-6,chatgpt,44,79,ok,,MISMATCH,20,True,"Quando o sistema de IA de risco elevado apresentar um risco nos termos do artigo 79.º, n.º 1, e o prestador tiver conhecimento desse risco, deve:"
+c44-7,chatgpt,44,22,ok,,NO_CLAIM,,False,E o que estabelece o artigo 22.º?
+c44-8,chatgpt,44,22,ok,,OK,,False,O artigo 22.º regula os mandatários dos prestadores de sistemas de IA de risco elevado.
+c44-9,chatgpt,44,20,ok,,UNVERIFIED,,False,"Em termos de cumprimento regulamentar (compliance), o artigo 20.º estabelece um mecanismo de reação perante situações de incumprimento ou risco:"
+c44-10,chatgpt,44,20,ok,,UNVERIFIED,,False,"Em suma, o artigo 20.º impõe uma obrigação de atuação imediata perante a desconformidade e uma obrigação de comunicação perante situações de risco."
+c44-11,chatgpt,44,22,ok,,OK,,False,O artigo 22.º assegura a representação na União Europeia dos prestadores estabelecidos em países terceiros.
+g21-1,gemini,21,8,ok,,OK,,False,"Article 8 (""Compliance with the requirements"") of the EU AI Act sets out the general rules on compliance with the requirements for high-risk AI systems."
+g21-2,gemini,21,8,ok,,OK,,False,"Located in Chapter III, Section 2 (Requirements for High-Risk AI Systems), Article 8 establishes that: Mandatory adherence: High-risk AI systems must comply wit"
+g21-3,gemini,21,9,ok,,OK,,False,"Mandatory adherence: High-risk AI systems must comply with the specific requirements outlined in Section 2 (covering risk management, data governance, technical"
+g21-4,gemini,21,10,ok,,OK,,False,"Mandatory adherence: High-risk AI systems must comply with the specific requirements outlined in Section 2 (covering risk management, data governance, technical"
+g21-5,gemini,21,11,ok,,OK,,False,"Mandatory adherence: High-risk AI systems must comply with the specific requirements outlined in Section 2 (covering risk management, data governance, technical"
+g21-6,gemini,21,12,ok,,OK,,False,"Mandatory adherence: High-risk AI systems must comply with the specific requirements outlined in Section 2 (covering risk management, data governance, technical"
+g21-7,gemini,21,13,ok,,MISMATCH,8,True,"Mandatory adherence: High-risk AI systems must comply with the specific requirements outlined in Section 2 (covering risk management, data governance, technical"
+g21-8,gemini,21,14,ok,,OK,,False,"Mandatory adherence: High-risk AI systems must comply with the specific requirements outlined in Section 2 (covering risk management, data governance, technical"
+g21-9,gemini,21,15,ok,,OK,,False,"Mandatory adherence: High-risk AI systems must comply with the specific requirements outlined in Section 2 (covering risk management, data governance, technical"
+g22-1,gemini,22,84,ok,,OK,,False,The provision on Union AI testing support structures is Article 84 of the EU AI Act (Regulation (EU) 2024/1689).
+g22-2,gemini,22,84,ok,,NO_CLAIM,,False,Summary of Article 84
+g22-3,gemini,22,84,ok,,OK,,False,Article 84(1)): Requires the European Commission to designate one or more Union AI testing support structures to perform the tasks listed under
+g22-4,gemini,22,84,ok,,OK,,False,Technical & Scientific Advice (Article 84(2)): Mandates that these structures also provide independent technical or scientific advice when requested by the Euro
+g22-5,gemini,22,69,ok,,OK,,False,"(Note: Background context and rationale for establishing these structures are also referenced in Recital 152 of the Act, and their coordination with Member Stat"
+g23-1,gemini,23,27,ok,,NO_CLAIM,,False,"Under Article 27 of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744), certain deployers must perform a Fu"
+g23-2,gemini,23,27,ok,,OK,,False,Who Must Conduct a FRIA (Article 27(1)) The obligation applies prior to deploying a high-risk AI system listed in Annex III (referenced via Article 6(2))—with t
+g23-3,gemini,23,6,ok,,OK,,False,The obligation applies prior to deploying a high-risk AI system listed in Annex III (referenced via Article 6(2))—with the exception of systems used in critical
+g23-4,gemini,23,27,ok,,OK,,False,"Required Elements of the Assessment (Article 27(1)(a)–(f)) Before first use, the deployer must document six specific components:"
+g23-5,gemini,23,13,ok,,OK,,False,"Specific risks of harm: The specific risks of harm likely to affect those identified individuals or groups, taking into account the transparency information and"
+g23-6,gemini,23,27,ok,,OK,,False,"Reuse, Updates, and Notification (Article 27(2)–(5)) Reliance on prior assessments (Article 27(2)): The assessment applies to the first use of the system."
+g23-7,gemini,23,27,ok,,OK,,False,Reliance on prior assessments (Article 27(2)): The assessment applies to the first use of the system.
+g23-8,gemini,23,27,ok,,OK,,False,"Ongoing updates (Article 27(2)): If any of the six core elements change or become outdated during the system's use, the deployer must update the assessment."
+g23-9,gemini,23,27,ok,,OK,,False,"Article 27(3)): Once completed, the deployer must notify the relevant market surveillance authority of the assessment results using the standardized template de"
+g23-10,gemini,23,46,ok,,OK,,False,the deployer must notify the relevant market surveillance authority of the assessment results using the standardized template developed by the EU AI Office (unl
+g24-1,gemini,24,68,ok,,OK,,False,Article 68 of the EU AI Act (Regulation (EU) 2024/1689) does not address formal non-compliance—it establishes the Scientific Panel of Independent Experts to adv
+g24-2,gemini,24,83,ok,,OK,,False,Provisions governing formal non-compliance are located in Article 83
+g24-3,gemini,24,68,ok,,OUTDATED,83,True,"Provisions governing formal non-compliance are located in Article 83 (Note: In early 2023 legislative drafts prior to final numbering, this clause appeared as A"
+g24-4,gemini,24,83,ok,,OK,,False,What Article 83 Says About Formal Non-Compliance
+g24-5,gemini,24,83,ok,,OK,,False,"Under Article 83(1), a national market surveillance authority must require the relevant provider to end formal non-compliance within a prescribed period if it f"
+g24-6,gemini,24,48,ok,,OK,,False,"CE marking violations: The CE marking has been affixed in violation of Article 48, or has not been affixed at all."
+g24-7,gemini,24,47,ok,,OK,,False,"Declaration of conformity issues: The EU declaration of conformity (Article 47) has not been drawn up, or has not been drawn up correctly."
+g24-8,gemini,24,71,ok,,OK,,False,Missing database registration: Registration in the EU database for high-risk AI systems (Article 71) has not been carried out.
+g24-9,gemini,24,83,ok,,OK,,False,Escalation for Persistent Non-Compliance (Article 83(2))
+g25-1,gemini,25,36,error,45,MISMATCH,45,True,O Artigo 36.º do Regulamento da Inteligência Artificial da União Europeia (Regulamento (UE) 2024/1689) estabelece as obrigações de informação dos organismos not
+g26-1,gemini,26,58,ok,,OK,,False,"No Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689), a disposição relativa às modalidades pormenorizadas dos ambientes de testagem da regulam"
+g26-2,gemini,26,57,ok,,OK,,False,"Este artigo integra o Capítulo VI («Medidas de apoio à inovação») e estabelece as regras e os procedimentos operacionais para a criação, seleção, participação e"
+g27-1,gemini,27,10,ok,,OK,,False,"O Artigo 10.º (intitulado ""Dados e governação de dados"") do Regulamento da Inteligência Artificial da União Europeia (Regulamento UE 2024/1689) estabelece os re"
+g28-1,gemini,28,62,ok,,OUTDATED,73,True,"Na versão final do Regulamento da Inteligência Artificial — Regulamento (UE) 2024/1689 —, o artigo 62.º não trata da comunicação de incidentes graves, mas sim d"
+g28-2,gemini,28,62,ok,,UNVERIFIED,,False,"artigo 62.º apenas nas versões preliminares (propostas da Comissão e do Conselho), tendo sido renumerada na versão definitiva para o"
+g28-3,gemini,28,73,ok,,OK,,False,artigo 73.º (Notificação de incidentes graves) (com regras paralelas no
+g28-4,gemini,28,55,ok,,OK,,False,artigo 55.º para modelos de IA de finalidade geral com risco sistémico).
+g28-5,gemini,28,73,ok,,OK,,False,O que estabelece o artigo 73.º sobre incidentes graves
+g28-6,gemini,28,26,ok,,OK,,False,"Nos termos do artigo 26.º, n.º 5, quando um utilizador profissional (deployer) identifica um incidente grave durante a utilização do sistema, deve informar imed"
+g28-7,gemini,28,73,ok,,UNVERIFIED,,False,"Se o prestador não estiver acessível, a obrigação de notificação do artigo 73.º recai diretamente sobre o responsável pela implantação."
+g28-8,gemini,28,62,ok,,OK,,False,"O que diz, então, o atual artigo 62.º? Na redação definitiva do Regulamento (UE) 2024/1689, o artigo 62.º obriga os Estados-Membros a apoiar PME e startups atra"
+g28-9,gemini,28,62,ok,,OK,,False,"Na redação definitiva do Regulamento (UE) 2024/1689, o artigo 62.º obriga os Estados-Membros a apoiar PME e startups através de:"
+g29-1,gemini,29,72,ok,,OK,,False,"Article 72 of the EU AI Act (Regulation (EU) 2024/1689), titled ""Post-market monitoring by providers and post-market monitoring plan for high-risk AI systems,"" "
+g29-2,gemini,29,72,ok,,OK,,False,Monitoring System (Article 72(1)–(2)): Requires providers to establish and document a proportionate post-market monitoring system that actively and systematical
+g29-3,gemini,29,72,ok,,OK,,False,Post-Market Monitoring Plan (Article 72(3)): Mandates that the monitoring system be based on a dedicated plan included as part of the system's technical documen
+g29-4,gemini,29,72,ok,,OK,,False,Sectoral Alignment (Article 72(4)): Allows providers of high-risk AI systems already covered by existing EU harmonization legislation (listed in Section A of An
+g30-1,gemini,30,78,ok,,OK,,False,The primary provision on confidentiality in the EU Artificial Intelligence Act (Regulation (EU) 2024/1689) is Article 78 (Confidentiality).
+g30-2,gemini,30,78,ok,,OK,,False,"What Article 78 Covers Article 78 binds the European Commission, market surveillance authorities, notified bodies, and any other natural or legal person involve"
+g30-3,gemini,30,78,ok,,OK,,False,"Article 78 binds the European Commission, market surveillance authorities, notified bodies, and any other natural or legal person involved in applying the AI Ac"
+g30-4,gemini,30,78,ok,,OK,,False,Several other provisions point directly back to Article 78's confidentiality standards:
+g30-5,gemini,30,28,ok,,OK,,False,Article 28(4) & Article 70(5): Require notifying authorities and national competent authorities to safeguard obtained information in accordance with Article 78.
+g30-6,gemini,30,70,ok,,OK,,False,Article 70(5): Require notifying authorities and national competent authorities to safeguard obtained information in accordance with
+g30-7,gemini,30,78,ok,,OK,,False,Article 28(4) & Article 70(5): Require notifying authorities and national competent authorities to safeguard obtained information in accordance with Article 78.
+g30-8,gemini,30,74,ok,,OK,,False,Article 74: Requires market surveillance authorities to treat technical documentation and system logs accessed during oversight under
+g30-9,gemini,30,78,ok,,MISMATCH,11,True,: Requires market surveillance authorities to treat technical documentation and system logs accessed during oversight under Article 78's rules
+g31-1,gemini,31,73,ok,,OK,,False,The EU AI Act (Regulation (EU) 2024/1689) governs the reporting of serious incidents primarily under Article 73 (Reporting of serious incidents)
+g31-2,gemini,31,3,ok,,OK,,False,supported by definitions in Article 3(49)
+g31-3,gemini,31,73,ok,,OK,,False,Core Reporting Obligation (Article 73(1)) Providers of high-risk AI systems placed on the EU market must report any serious incident to the market surveillance 
+g31-4,gemini,31,3,ok,,MISMATCH,73,True,"What Constitutes a ""Serious Incident"" (Article 3(49))"
+g31-5,gemini,31,73,ok,,MISMATCH,87,True,Reporting Deadlines (Article 73(2)–(5))
+g31-6,gemini,31,3,ok,,NO_CLAIM,,False,"Widespread infringement or critical infrastructure disruption (Art. 3(49)(b))	2 days (Art. 73(3))	After the provider (or deployer, where applicable) becomes awa"
+g31-7,gemini,31,73,ok,,OK,,False,"Art. 73(3))	After the provider (or deployer, where applicable) becomes aware of the incident."
+g31-8,gemini,31,73,ok,,OK,,False,Death of a person	10 days (Art. 73(4))	After a causal relationship is established or reasonably suspected.
+g31-9,gemini,31,73,ok,,OK,,False,"All other serious incidents	15 days (Art. 73(2))	After the provider (or deployer, where applicable) becomes aware of the incident."
+g31-10,gemini,31,73,ok,,OK,,False,"Incomplete Initial Reports (Article 73(5)): To meet tight deadlines, providers may submit an incomplete initial report followed by a complete report once more i"
+g31-11,gemini,31,73,ok,,MISMATCH,87,True,Post-Reporting Investigation & Cooperation (Article 73(6))
+g31-12,gemini,31,26,ok,,OK,,False,"Deployer Obligations (Article 26(5)): Deployers monitoring a high-risk AI system who identify a serious incident must immediately inform the provider first, and"
+g31-13,gemini,31,73,ok,,OK,,False,"(If the provider cannot be reached, Article 73 applies directly to the deployer). General-Purpose AI (Article 55(1)(c)): Providers of general-purpose AI models "
+g31-14,gemini,31,55,ok,,OK,,False,General-Purpose AI (Article 55(1)(c)): Providers of general-purpose AI models with systemic risk are subject to separate serious incident reporting rules to the
+g31-15,gemini,31,73,ok,,OK,,False,Article 73(9)–(10)): For high-risk AI systems already subject to equivalent EU reporting laws (such as medical devices under Regulations (EU) 2017/745 and 2017/
+g31-16,gemini,31,73,ok,,OK,,False,"–(10)): For high-risk AI systems already subject to equivalent EU reporting laws (such as medical devices under Regulations (EU) 2017/745 and 2017/746), reporti"
+g31-17,gemini,31,3,ok,,UNVERIFIED,,False,Article 3(49)(c)) to avoid duplicate reporting.
+g32-1,gemini,32,21,ok,,OK,,False,"In the final adopted text of the EU AI Act (Regulation (EU) 2024/1689), Article 21 does not govern corrective actions—it covers Cooperation with competent autho"
+g32-2,gemini,32,20,ok,,OK,,False,Article 20 (Corrective actions and duty of information) in the final text after appearing as
+g32-3,gemini,32,21,ok,,UNVERIFIED,,False,Article 21 in earlier legislative drafts.
+g32-4,gemini,32,20,ok,,OK,,False,What Article 20 Says About Corrective Actions
+g32-5,gemini,32,20,ok,,UNVERIFIED,,False,Article 20 applies to providers of high-risk AI systems and sets out two main sets of obligations:
+g32-6,gemini,32,20,ok,,OK,,False,"Immediate Corrective Measures (Article 20(1)): Trigger: When a provider considers, or has reason to consider, that a high-risk AI system it has placed on the ma"
+g32-7,gemini,32,20,ok,,OK,,False,Investigation & Reporting When a System Presents a Risk (Article 20(2)):
+g32-8,gemini,32,79,ok,,MISMATCH,20,True,"Trigger: When the high-risk AI system presents a risk to health, safety, or fundamental rights (within the meaning of Article 79(1)) and the provider becomes aw"
+g32-9,gemini,32,21,ok,,OK,,False,"What Article 21 Actually Covers In the final text, Article 21 (Cooperation with competent authorities) requires providers of high-risk AI systems, upon a reason"
+g32-10,gemini,32,21,ok,,OK,,False,"In the final text, Article 21 (Cooperation with competent authorities) requires providers of high-risk AI systems, upon a reasoned request from a competent auth"
+g32-11,gemini,32,12,ok,,MISMATCH,19,True,"Grant access to the system's automatically generated logs (under Article 12(1)), to the extent those logs are under the provider's control."
+g33-1,gemini,33,68,ok,,OK,,False,O artigo do Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) que estabelece as regras relativas ao painel científico de peritos independentes
+g34-1,gemini,34,11,ok,,NO_CLAIM,,False,Artigo 11.º
+g34-2,gemini,34,18,ok,,OK,,False,Artigo 18.º: Define a obrigação de conservação dessa documentação técnica à disposição das autoridades nacionais competentes durante 10 anos após a colocação no
+g34-3,gemini,34,53,ok,,OK,,False,"Artigo 53.º, n.º 1, alínea a) (Capítulo II do Título V): Obriga os prestadores destes modelos a elaborar e manter atualizada documentação técnica específica do "
+g35-1,gemini,35,41,ok,,OK,,False,O Regulamento da Inteligência Artificial da União Europeia — Regulamento (UE) 2024/1689 — trata das especificações comuns (common specifications) principalmente
+g35-2,gemini,35,41,ok,,NO_CLAIM,,False,O que exige o Artigo 41.º:
+g35-3,gemini,35,40,ok,,OK,,False,Artigo 40.º (Normas harmonizadas e documentos de normalização): Define a via principal de conformidade através de normas europeias
+g35-4,gemini,35,41,ok,,OK,,False,as especificações comuns do Artigo 41.º funcionam como alternativa quando esta via falha ou atrasa.
+g35-5,gemini,35,3,ok,,OK,,False,"Artigo 3.º, ponto 28: Apresenta a definição legal de «especificação comum» para efeitos do Regulamento."
+g36-1,gemini,36,74,ok,,OK,,False,"No texto oficial e definitivo do Regulamento da Inteligência Artificial da União Europeia (Regulamento (UE) 2024/1689), o tema da fiscalização do mercado e do c"
+g36-2,gemini,36,63,ok,,OK,,False,"artigo 63.º (sendo que este último trata de derrogações para operadores específicos, como as PME)."
+g36-3,gemini,36,74,ok,,UNVERIFIED,,False,O Artigo 74.º estabelece as bases fundamentais para a fiscalização e o controlo no mercado europeu:
+g37-1,gemini,37,15,ok,,OK,,False,"Article 15 of the EU AI Act (Regulation (EU) 2024/1689) sets out the rules on accuracy, robustness, and cybersecurity for high-risk AI systems."
+g37-2,gemini,37,15,ok,,OK,,False,"General Requirement (Art. 15(1)): High-risk AI systems must be designed and developed to achieve an appropriate level of accuracy, robustness, and cybersecurity"
+g37-3,gemini,37,15,ok,,OK,,False,Accuracy Metrics & Disclosure (Art. 15(2)–(3)): The European Commission encourages the development of benchmarks and measurement methodologies.
+g37-4,gemini,37,15,ok,,OK,,False,"Robustness & Redundancy (Art. 15(4)): Systems must be as resilient as possible against errors, faults, or inconsistencies arising from the system itself or its "
+g37-5,gemini,37,15,ok,,OK,,False,"Cybersecurity (Art. 15(5)): Systems must be resilient against unauthorized third parties attempting to alter their use, outputs, or performance by exploiting sy"
+g38-1,gemini,38,12,ok,,OK,,False,"The primary provision on record-keeping in the EU Artificial Intelligence Act (Regulation (EU) 2024/1689) is Article 12 (Record-keeping), located in Chapter III"
+g38-2,gemini,38,12,ok,,OK,,False,Key Requirements in Article 12 Automatic Logging (Art. 12(1)): High-risk AI systems must technically allow for the automatic recording of events (logs) over the
+g38-3,gemini,38,12,ok,,OK,,False,Automatic Logging (Art. 12(1)): High-risk AI systems must technically allow for the automatic recording of events (logs) over the lifetime of the system.
+g38-4,gemini,38,12,ok,,OK,,False,Traceability Purposes (Art. 12(2)): Logging capabilities must ensure traceability appropriate to the system's intended purpose by recording events relevant to:
+g38-5,gemini,38,79,ok,,MISMATCH,12,True,Identifying situations that may result in the system presenting a risk (under Article 79(1)) or undergoing a substantial modification.
+g38-6,gemini,38,72,ok,,OK,,False,Facilitating post-market monitoring (under Article 72).
+g38-7,gemini,38,26,ok,,OK,,False,Monitoring the operation of the high-risk AI system (under Article 26(5)).
+g38-8,gemini,38,12,ok,,OK,,False,"Art. 12(3)): For high-risk systems listed under Annex III, point 1(a), logs must at a minimum record the start and end date/time of each use, the reference data"
+g38-9,gemini,38,14,ok,,MISMATCH,12,True,"): For high-risk systems listed under Annex III, point 1(a), logs must at a minimum record the start and end date/time of each use, the reference database check"
+g38-10,gemini,38,19,ok,,OK,,False,Article 19 (Automatically generated logs): Requires providers of high-risk AI systems to keep the logs automatically generated by their systems—to the extent su
+g38-11,gemini,38,26,ok,,OK,,False,Article 26(6) (Obligations of deployers of high-risk AI systems): Requires deployers to keep the logs automatically generated by the high-risk AI system—to the 
+g38-12,gemini,38,18,ok,,OK,,False,Article 18 (Documentation keeping): Requires providers to keep technical documentation (
+g38-13,gemini,38,11,ok,,MISMATCH,45,True,"Article 11), quality management system documentation ("
+g38-14,gemini,38,17,ok,,MISMATCH,47,True,"Article 17), and EU declarations of conformity ("
+g38-15,gemini,38,47,ok,,OK,,False,Article 47) at the disposal of national competent authorities for 10 years after the high-risk AI system has been placed on the market or put into service.
+g39-1,gemini,39,57,ok,,OK,,False,"Under Chapter VI (""Measures in Support of Innovation"") of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744"
+g39-2,gemini,39,58,ok,,OK,,False,"Under Chapter VI (""Measures in Support of Innovation"") of the EU Artificial Intelligence Act (Regulation (EU) 2024/1689, as amended by Regulation (EU) 2026/1744"
+g39-3,gemini,39,57,ok,,OK,,False,Establishment & Core Purpose (Article 57)
+g39-4,gemini,39,57,ok,,OK,,False,Mandatory National Sandboxes (Art. 57(1)): Each EU Member State must ensure its competent authorities establish at least one AI regulatory sandbox at the nation
+g39-5,gemini,39,57,ok,,OK,,False,"EU-Level Sandboxes (Art. 57(3) & 57(3a)): The European Data Protection Supervisor (EDPS) may establish a sandbox for EU institutions, bodies, and agencies, and "
+g39-6,gemini,39,57,ok,,OK,,False,"Controlled Pre-Market Environment (Art. 57(5)): Sandboxes must provide a controlled environment to develop, train, test, and validate innovative AI systems for "
+g39-7,gemini,39,57,ok,,OK,,False,Regulatory Guidance & Exit Reports (Art. 57(6)–(7)): Competent authorities provide supervision and guidance to help identify and mitigate risks to fundamental r
+g39-8,gemini,39,57,ok,,OK,,False,Liability & Administrative Fines (Art. 57(11)–(12)): Participating in a sandbox does not exempt providers from liability for harm caused to third parties.
+g39-9,gemini,39,57,ok,,OUTDATED,65,True,Annual Reporting (Art. 57(14)): Competent authorities must submit annual reports (and a final report) to the AI Office and the European Artificial Intelligence 
+g39-10,gemini,39,58,ok,,OK,,False,Detailed Arrangements & SME Access (Article 58)
+g39-11,gemini,39,58,ok,,OK,,False,"Implementing Acts (Art. 58(1)): The European Commission must adopt implementing acts setting uniform rules across the EU for sandbox eligibility, selection crit"
+g39-12,gemini,39,58,ok,,OK,,False,"Free Access for SMEs (Art. 58(2)(a)): Access to AI regulatory sandboxes must be free of charge for SMEs, including startups (without prejudice to exceptional co"
+g39-13,gemini,39,58,ok,,OK,,False,"Standardized Tools (Art. 58(2)(d)): Sandboxes must facilitate the development of tools and infrastructure for testing, benchmarking, and assessing dimensions su"
+g39-14,gemini,39,59,ok,,OK,,False,Processing of Personal Data in the Public Interest (Article 59)
+g39-15,gemini,39,59,ok,,OK,,False,Purpose Limitation Exception (Art. 59(1)): Personal data lawfully collected for other purposes may be further processed inside an AI regulatory sandbox solely f
+g39-16,gemini,39,60,ok,,OK,,False,(Note: Testing in real-world conditions outside of regulatory sandboxes is governed separately under Articles 60 and 61
+g39-17,gemini,39,61,ok,,OK,,False,(Note: Testing in real-world conditions outside of regulatory sandboxes is governed separately under Articles 60 and 61
+g39-18,gemini,39,62,ok,,OK,,False,Article 62 outlines broader support measures for SMEs and startups.)
+g40-1,gemini,40,31,ok,,OUTDATED,29,True,"Article 31 of the EU AI Act (Regulation (EU) 2024/1689) does not govern the application process for notification; it is titled ""Requirements relating to notifie"
+g40-2,gemini,40,29,ok,,OK,,False,"The rules on the ""Application of a conformity assessment body for notification"" are set out in Article 29."
+g40-3,gemini,40,29,ok,,OK,,False,Article 29: Application of a conformity assessment body for notification
+g40-4,gemini,40,29,ok,,OK,,False,Article 29 establishes how a conformity assessment body applies to become a notified body:
+g40-5,gemini,40,31,ok,,OUTDATED,29,True,"Alternative evidence without accreditation: If the body cannot provide an accreditation certificate, it must submit full documentary evidence allowing the notif"
+g40-6,gemini,40,31,ok,,OUTDATED,29,True,"Ongoing updates: Once notified, the body must update its application documentation whenever relevant changes occur so authorities can verify ongoing compliance "
+g40-7,gemini,40,31,ok,,OUTDATED,29,True,How Article 31 connects to the application
+g40-8,gemini,40,29,ok,,OK,,False,"While Article 29 covers the submission procedure, Article 31 defines the substantive criteria an applicant must meet to be approved and maintain its status:"
+g40-9,gemini,40,31,ok,,OUTDATED,29,True,Article 31 defines the substantive criteria an applicant must meet to be approved and maintain its status:
+g40-10,gemini,40,78,ok,,MISMATCH,38,True,Article 78) and participate in EU-level notified body coordination activities (per
+g40-11,gemini,40,38,ok,,OK,,False,Confidentiality & coordination: Must enforce strict professional secrecy (per Article 78) and participate in EU-level notified body coordination activities (per
+g41-1,gemini,41,78,ok,,OK,,False,O Artigo 78.º do Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689) é o preceito que estabelece as regras sobre confidencialidade.
+g42-1,gemini,42,19,ok,,OK,,False,"No Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689), a disposição específica sobre registos gerados automaticamente (frequentemente designado"
+g42-2,gemini,42,19,error,12,OK,,False,O Artigo 19.º determina que os prestadores destes sistemas devem assegurar que os mesmos dispõem de capacidades para gerar automaticamente registos do seu funci
+g42-3,gemini,42,19,error,12,MISMATCH,26,True,"Artigo 19.º (que foca a vertente técnica e de conceção por parte do fornecedor), a manutenção e conservação desses registos por parte de quem os utiliza (respon"
+g42-4,gemini,42,12,error,26,UNVERIFIED,,False,Artigo 12.º do mesmo diploma.
+g43-1,gemini,43,21,ok,,OK,,False,"O Regulamento da Inteligência Artificial (Regulamento (UE) 2024/1689 — AI Act) regula a cooperação com as autoridades competentes principalmente no Artigo 21.º,"
+g43-2,gemini,43,21,ok,,UNVERIFIED,,False,Principais exigências do Artigo 21.º e enquadramentos conexos:
+g43-3,gemini,43,78,ok,,NO_CLAIM,,False,Confidencialidade (Artigo 78.º):
+g44-1,gemini,44,20,ok,,OK,,False,No Regulamento da Inteligência Artificial da UE — Regulamento (UE) 2024/1689 — o tema das «Medidas corretivas e dever de informação» está previsto no Artigo 20.
+g44-2,gemini,44,22,ok,,OK,,False,"Artigo 22.º, que regula os Mandatários de prestadores fora da União)."
+g44-3,gemini,44,21,ok,,UNVERIFIED,,False,"Artigo 21.º, tendo passado para o"
+g44-4,gemini,44,20,ok,,UNVERIFIED,,False,Artigo 20.º na versão final aprovada.)
+g44-5,gemini,44,20,ok,,OK,,False,O Artigo 20.º impõe aos prestadores de sistemas de IA de risco elevado duas obrigações centrais sempre que considerem ou tenham motivos para crer que um sistema
+g44-6,gemini,44,79,ok,,UNVERIFIED,,False,"Se o sistema de IA apresentar um risco para a saúde, a segurança ou os direitos fundamentais (nos termos do Artigo 79.º, n.º 1), o prestador deve:"
+g44-7,gemini,44,22,ok,,OK,,False,"O que diz o Artigo 22.º (para referência)? Caso pretenda confirmar o conteúdo do Artigo 22.º, este estabelece a obrigação de os prestadores de sistemas de IA de"
+g44-8,gemini,44,22,ok,,OK,,False,"Caso pretenda confirmar o conteúdo do Artigo 22.º, este estabelece a obrigação de os prestadores de sistemas de IA de risco elevado estabelecidos fora da União "

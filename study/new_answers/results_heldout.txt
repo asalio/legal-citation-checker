@@ -1,0 +1,35 @@
+
+== released (2.1) ==  verdicts {'OK': 221, 'UNVERIFIED': 38, 'MISMATCH': 21, 'NO_CLAIM': 24, 'OUTDATED': 21}
+ citations 325 | wrong (hand label) 12/325 = 3.7% (95% CI 2.1 to 6.3)
+ flags 42 | on wrong citations 7 | precision 7/42 = 16.7% (95% CI 8.3 to 30.6)
+ wrong citations flagged (recall) 7/12 = 58.3% (95% CI 32.0 to 80.7) | right article suggested 5/7
+ false alarms on correct citations 35/313 = 11.2% (95% CI 8.2 to 15.2)
+ answers with a wrong citation: 3 | of which flagged at least once: 3
+
+== candidate ==  verdicts {'OK': 212, 'UNVERIFIED': 45, 'MISMATCH': 15, 'NO_CLAIM': 41, 'OUTDATED': 12}
+ citations 325 | wrong (hand label) 12/325 = 3.7% (95% CI 2.1 to 6.3)
+ flags 27 | on wrong citations 7 | precision 7/27 = 25.9% (95% CI 13.2 to 44.7)
+ wrong citations flagged (recall) 7/12 = 58.3% (95% CI 32.0 to 80.7) | right article suggested 5/7
+ false alarms on correct citations 20/313 = 6.4% (95% CI 4.2 to 9.7)
+ answers with a wrong citation: 3 | of which flagged at least once: 3
+
+Paired, correct citations: flagged by released only 16, by candidate only 1; exact McNemar p = 0.0003
+Wrong citations: flagged by released only 0 | by candidate only 0
+bootstrap over questions, wrong-citation rate: 95% CI 0.0 to 9.4 points
+bootstrap over questions, false-alarm rate, released: 95% CI 6.5 to 16.3 points
+bootstrap over questions, false-alarm rate, candidate: 95% CI 3.1 to 10.2 points
+bootstrap over questions, difference in false-alarm rate (released minus candidate): 95% CI 1.2 to 9.1 points
+
+Wrong citations and what each version said:
+  c40-1 31 -> 29 | released: OUTDATED 29 | candidate: OUTDATED 29
+  c40-2 31 -> 29 | released: OUTDATED 29 | candidate: OUTDATED 29
+  c40-3 31 -> 29 | released: OUTDATED 29 | candidate: OUTDATED 29
+  c40-4 33 -> 31 | released: MISMATCH 29 | candidate: MISMATCH 29
+  c40-5 31 -> 29 | released: OUTDATED 29 | candidate: OUTDATED 29
+  c40-6 31 -> 29 | released: NO_CLAIM  | candidate: NO_CLAIM 
+  c40-7 31 -> 29 | released: OK  | candidate: OK 
+  c40-8 31 -> 29 | released: UNVERIFIED  | candidate: UNVERIFIED 
+  g25-1 36 -> 45 | released: MISMATCH 45 | candidate: MISMATCH 45
+  g42-2 19 -> 12 | released: OK  | candidate: OK 
+  g42-3 19 -> 12 | released: MISMATCH 26 | candidate: MISMATCH 26
+  g42-4 12 -> 26 | released: UNVERIFIED  | candidate: UNVERIFIED 

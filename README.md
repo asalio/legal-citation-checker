@@ -18,13 +18,13 @@
 
 ---
 
-AI assistants cite the law with confidence, but they can be wrong. They mix up neighbouring articles, use numbers from an old draft, or invent articles that do not exist. The AI Act is a clear case: the 2021 proposal had 85 articles, the adopted Regulation has 113, and many of them moved. This tool reads a text, finds every citation, and compares each claim with the official text of the article it cites. Then it tells you, in plain words, which citations to trust.
+AI assistants cite the law with confidence, but they can be wrong. They mix up neighbouring articles, use numbers from an old draft, or invent articles that do not exist. The AI Act is a clear case: the 2021 proposal had 85 articles, the adopted Regulation has 113, and many of them moved. This tool reads a text, finds every citation, and compares each claim with the official text of the article it cites. Then it shows you, in plain words, where to start reading.
 
 ## Why the check is needed
 
 - **The risk stays with the professional.** The new Product Liability Directive covers software, but not the pure economic loss caused by wrong advice, and the proposed AI Liability Directive was withdrawn. A client harmed by a wrong article sues the lawyer, not the provider of the chatbot.
 - **Courts have stopped accepting it.** In the United States (*Mata v. Avianca*, 2023) and in England and Wales (*Ayinde v Haringey*, 2025), courts sanctioned lawyers, or referred them to their regulators, for filing AI-generated citations they had not checked.
-- **Diligence has to be shown.** In Portugal, a lawyer whose advice turns out to be wrong may have to show that the failure was not his or her fault (Civil Code, Art. 799). A dated record of what was checked, against which text, is that evidence.
+- **Diligence has to be shown.** In Portugal, a lawyer whose advice turns out to be wrong may have to show that the failure was not his or her fault (Civil Code, Art. 799). A dated record of what was checked, against which text, is the best evidence of it. The report proposes such a record as good practice, not as a legal duty.
 - **The AI Act asks users to stay critical.** Firms and courts that use AI must take measures to support the AI literacy of their staff (Art. 4, as amended in 2026), and for high-risk systems human oversight must guard against over-relying on AI output (Art. 14(4)(b)). Every finding shows the official passage, and nothing changes without a human decision.
 - **Client secrets cannot go to a chatbot.** Professional secrecy rules out pasting client documents into a public AI service. This check runs on your own computer.
 - **The law keeps moving.** The AI Act went from 85 articles in the proposal to 113 in the adopted text, and was amended again in 2026. Assistants answer from whatever version they learnt; the check names the version it used. Only the Official Journal is authentic, so the record says which text was checked.
@@ -89,6 +89,22 @@ A check on 284 constructed citations (`tests/pipeline_check.py`):
 
 > These sentences were built from the article titles the tool itself uses. The figures show that the software behaves as designed. They are **not** an estimate of its accuracy on real AI answers, which is what the study in the report measures.
 
+### On real AI answers
+
+On 15 December 2026, ChatGPT and Gemini (free web apps, with web search) answered questions generated from the article titles, under written protocols fixed before collection. The tool (version 2.1) was frozen before the test answers were collected. Full figures and limits are in the report (Section VI and Annex X); the data and scripts are in [`study/`](study/).
+
+| Sample | Measure | Result |
+|---|---|---|
+| First wave: 120 answers, 847 citations (EN and PT) | Wrong article | 1 of 847 (0.1%) |
+| First wave: 30 answers to a question using a 2021 number | Outdated number corrected | 29 of 30 |
+| New answers: 48 answers, 325 citations | Wrong article | 12 of 325, all in three answers |
+| Provisions changed in 2026: 16 answers | Value in force given first | 15 of 16 |
+| Tool, both test samples: 13 wrong citations | Caught | **7 of 13** |
+| Tool, both test samples: 1,159 correct citations | False alarms | **159 (13.7%)** |
+| Tool, both test samples: 166 flags | Flag was right | 7 (4.2%) |
+
+With web search and simple questions, wrong articles were rare. The tool catches about half of them and raises many false alarms, so use it to see where to start reading, not to replace reading. The labels were prepared with an AI model and confirmed by the author; there is no independent second annotator yet.
+
 ## Privacy
 
 Everything runs on your computer. Documents are read locally and the matching needs no internet connection. Only two things go online: the daily check for new versions of the law, and the optional grounded AI check, which sends only the claim and the public text of the cited article. You need an Anthropic API key for it, entered in the sidebar or set as `ANTHROPIC_API_KEY`. The model can be changed with `AIACT_MODEL`.
@@ -149,6 +165,7 @@ The optional meaning model (`pip install -r requirements-ai.txt`, about 1 GB) ca
 | `tests/question_pool_ai_act_en_sample.csv` | Stratified sample of 60 for the study |
 | `tests/fixture_*` | A short **paraphrased** test text used to test the parser and matcher (not the official text) |
 | `RELATED_WORK.md` | Related tools and benchmarks, and the gap this project fills |
+| `study/` | The study as run on 15 December 2026: protocols, questions, raw answers, confirmed labels, tool output and evaluation scripts for the pilot, the new answers, the first wave and the test on provisions changed in 2026 |
 | `web/` | A lighter version that runs in the browser with no installation (AI Act, article titles), and the project page |
 | `docs/` | Screenshot for this page and notes on ideas for later |
 </details>
@@ -164,6 +181,8 @@ The optional meaning model (`pip install -r requirements-ai.txt`, about 1 GB) ca
 4. **Agreement.** A second annotator labels 25%: `python evaluate.py agree A.csv B.csv` (Cohen's kappa and the disagreements to resolve).
 5. **Hold out.** `python evaluate.py split annotation.csv --dev 0.3 --seed 1`. Look at errors only in the development file.
 6. **Score.** `python evaluate.py score annotation_test.csv results.md` and `python evaluate.py stability annotation.csv`: per-citation and per-answer rates with 95% intervals, by assistant, language and condition; the checker's recall, precision and correction accuracy; the AI check's performance; review time.
+
+The samples actually collected for the report, with their protocols and scripts, are in `study/`; each folder has its own results file.
 
 `python evaluate.py demo` runs the pipeline on **synthetic** answers written by the tool's author. Its figures are not findings.
 </details>
